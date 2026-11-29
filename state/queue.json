@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "4f6ee796",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Stainless Steel Vegetable Grater",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 229,
-    "was": 0,
-    "feats": [
-     "Apex Premium Stainless Steel"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Stainless Steel Vegetable Grater | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Stainless Steel Vegetable Grater"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Vegetable Grater\n✔ Apex Premium Stainless Steel\n\nOnly ₹229. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Stainless Steel Vegetable Grater",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795606262.4541528,
-     "id": "1428352113685678_122121078447501659",
-     "dry": false
-    }
-   },
-   "created": 1795606248.282857,
-   "after": 0,
-   "handle": "apex-premium-stainless-steel-vegetable-grater-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/apex-premium-stainless-steel-vegetable-grater-1-pc",
-   "file": "4f6ee796.jpg",
-   "thumb": "4f6ee796.jpg"
-  },
-  {
    "id": "ff9550ba",
    "status": "scheduled",
    "kind": "reel",
@@ -4571,12 +4523,60 @@
      "id": "2050180232294486"
     }
    }
+  },
+  {
+   "id": "8fb5bf3e",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Stainless Steel Potato Masher 17cm",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 149,
+    "was": 0,
+    "feats": [
+     "Premium food-grade stainless",
+     "Wide mashing plate",
+     "Ergonomic handle with anti-slip"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Stainless Steel Potato Masher 17cm | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Stainless Steel Potato Masher 17cm"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Potato Masher 17cm\n✔ Premium food-grade stainless\n✔ Wide mashing plate\n✔ Ergonomic handle with anti-slip\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Stainless Steel Potato Masher 17cm",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1795941063.0606875,
+     "id": "1428352113685678_122122039923501659",
+     "dry": false
+    }
+   },
+   "created": 1795941048.6072161,
+   "after": 0,
+   "handle": "stainless-steel-potato-masher-with-ergonomic-handle-17cm-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/stainless-steel-potato-masher-with-ergonomic-handle-17cm-1-pc",
+   "file": "8fb5bf3e.jpg",
+   "thumb": "8fb5bf3e.jpg"
   }
  ],
- "last_post": 1795939281.6736972,
+ "last_post": 1795941063.0606875,
  "log": [
-  "15:25:08 READY 0f65ef0f Oil and Juice Pourer Dispenser Bottle 1000ml (auto-approved)",
-  "15:25:13 POSTED facebook@Vinzap-Finds 0f65ef0f: 1428352113685678_122121297747501659",
   "15:25:17 POSTED facebook@Vijayendra-Singh 0f65ef0f: 1317760538089559_122133640239480728",
   "16:01:21 READY 3b6e4753 Electric Popper Maker Machine | Home Decor Ideas (auto-approved)",
   "16:01:26 POSTED facebook@Vinzap-Finds 3b6e4753: 1489616913108930",
@@ -4774,13 +4774,15 @@
   "13:31:27 POSTED facebook@Vinzap-Finds 7c0c5399: 1685038916445094",
   "13:31:32 POSTED facebook@Vijayendra-Singh 7c0c5399: 1534017808548215",
   "13:31:39 STORY POSTED facebook@Vinzap-Finds 7c0c5399",
-  "13:31:46 STORY POSTED facebook@Vijayendra-Singh 7c0c5399"
+  "13:31:46 STORY POSTED facebook@Vijayendra-Singh 7c0c5399",
+  "14:01:03 READY 8fb5bf3e Stainless Steel Potato Masher 17cm (auto-approved)",
+  "14:01:09 POSTED facebook@Vinzap-Finds 8fb5bf3e: 1428352113685678_122122039923501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1795939281.6736972,
+  "facebook@Vinzap-Finds": 1795941063.0606875,
   "facebook@Vijayendra-Singh": 1795939281.6736972,
   "youtube": 1795935675.5957055
  },
- "n": 885
+ "n": 886
 }
