@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "3ecc0c69",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Adjustable Vegetable and Fruit Slicer",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 469,
-    "was": 0,
-    "feats": [
-     "Adjustable Thickness: Easily",
-     "High-Quality Blade: Razor-sharp",
-     "Ergonomic Design: Comfortable"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Adjustable Vegetable and Fruit Slicer | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Adjustable Vegetable and Fruit Slicer"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nAdjustable Vegetable and Fruit Slicer\n✔ Adjustable Thickness: Easily\n✔ High-Quality Blade: Razor-sharp\n✔ Ergonomic Design: Comfortable\n\nOnly ₹469. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Adjustable Vegetable and Fruit Slicer",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795682771.732631,
-     "id": "1428352113685678_122121285399501659",
-     "dry": false
-    }
-   },
-   "created": 1795682756.957347,
-   "after": 0,
-   "handle": "premium-adjustable-vegetable-fruit-slicer-with-sharp-stainless-steel-blade",
-   "product_url": "https://www.vinzapstore.in/products/premium-adjustable-vegetable-fruit-slicer-with-sharp-stainless-steel-blade",
-   "file": "3ecc0c69.jpg",
-   "thumb": "3ecc0c69.jpg"
-  },
-  {
    "id": "ddbeae31",
    "status": "scheduled",
    "kind": "reel",
@@ -4565,12 +4515,60 @@
      "id": "1775960890137516"
     }
    }
+  },
+  {
+   "id": "aea55512",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Finger Guard Protector",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 49,
+    "was": 0,
+    "feats": [
+     "Protects your fingers from cuts",
+     "Sturdy shield design guards",
+     "Comfortable to hold and works"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Finger Guard Protector | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Finger Guard Protector"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nFinger Guard Protector\n✔ Protects your fingers from cuts\n✔ Sturdy shield design guards\n✔ Comfortable to hold and works\n\nOnly ₹49. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "Finger Guard Protector",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1795969858.8604324,
+     "id": "1428352113685678_122122123803501659",
+     "dry": false
+    }
+   },
+   "created": 1795969844.1986127,
+   "after": 0,
+   "handle": "finger-guard-protector-kitchen-cutting-chopping-safety-tool-mixed-color-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/finger-guard-protector-kitchen-cutting-chopping-safety-tool-mixed-color-1-pc",
+   "file": "aea55512.jpg",
+   "thumb": "aea55512.jpg"
   }
  ],
- "last_post": 1795968093.5101855,
+ "last_post": 1795969858.8604324,
  "log": [
-  "12:01:32 POSTED youtube 8d396682: 22ApET8jmIk",
-  "12:01:43 STORY POSTED facebook@Vinzap-Finds 8d396682",
   "12:01:51 STORY POSTED facebook@Vijayendra-Singh 8d396682",
   "12:31:34 READY 763e3731 4 Compartment Plastic Food Storage Container (auto-approved)",
   "12:31:40 POSTED facebook@Vinzap-Finds 763e3731: 1428352113685678_122121583593501659",
@@ -4768,13 +4766,15 @@
   "21:31:33 READY 25ffb979 Stylish Plastic Kitchen Dustbin | Trending Shorts (auto-approved)",
   "21:31:37 POSTED facebook@Vinzap-Finds 25ffb979: 4151984198444102",
   "21:31:41 POSTED youtube 25ffb979: 38UeMGsukfU",
-  "21:31:49 STORY POSTED facebook@Vinzap-Finds 25ffb979"
+  "21:31:49 STORY POSTED facebook@Vinzap-Finds 25ffb979",
+  "22:00:58 READY aea55512 Finger Guard Protector (auto-approved)",
+  "22:01:02 POSTED facebook@Vinzap-Finds aea55512: 1428352113685678_122122123803501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1795968093.5101855,
+  "facebook@Vinzap-Finds": 1795969858.8604324,
   "facebook@Vijayendra-Singh": 1795966258.5721507,
   "youtube": 1795968093.5101855
  },
- "n": 901
+ "n": 902
 }
