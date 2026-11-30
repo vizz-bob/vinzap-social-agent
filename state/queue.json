@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "ab0c4650",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Chenille Hanging Hand Towel",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 319,
-    "was": 0,
-    "feats": [
-     "Soft microfiber chenille strands",
-     "Dense fibre texture helps absorb",
-     "Integrated hanging loop offers"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Microfiber Chenille Hanging Hand Towel | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Chenille Hanging Hand Towel"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nMicrofiber Chenille Hanging Hand Towel\n✔ Soft microfiber chenille strands\n✔ Dense fibre texture helps absorb\n✔ Integrated hanging loop offers\n\nOnly ₹319. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #homedecorideas #trendingshorts",
-   "title": "Microfiber Chenille Hanging Hand Towel | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795707244.3816526,
-     "id": "1693887842092127",
-     "dry": false
-    }
-   },
-   "created": 1795707210.3697608,
-   "after": 0,
-   "handle": "microfiber-chenille-hanging-hand-towel-for-bathroom-and-kitchen-cleaning-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/microfiber-chenille-hanging-hand-towel-for-bathroom-and-kitchen-cleaning-1-pc",
-   "file": "ab0c4650.mp4",
-   "thumb": "ab0c4650_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1876944553731201"
-    }
-   }
-  },
-  {
    "id": "24fcac06",
    "status": "posted",
    "kind": "image",
@@ -4577,13 +4520,67 @@
    "product_url": "https://www.vinzapstore.in/products/apex-stainless-steel-blade-potato-peeler-1-pc",
    "file": "f109dbc3.jpg",
    "thumb": "f109dbc3.jpg"
+  },
+  {
+   "id": "0993bd3b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Cute Cartoon Double Layer Lunch Box",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 1999,
+    "was": 0,
+    "feats": [
+     "Double layer for separate food",
+     "Cartoon-themed look",
+     "Side locks and a carry handle"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Cute Cartoon Double Layer Lunch Box | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Cute Cartoon Double Layer Lunch Box"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nCute Cartoon Double Layer Lunch Box\n✔ Double layer for separate food\n✔ Cartoon-themed look\n✔ Side locks and a carry handle\n\nOnly ₹1999. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #lunchbox #tiffin #kitchenorganization #cooking",
+   "title": "Cute Cartoon Double Layer Lunch Box | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796040093.8689759,
+     "id": "4714229928792180",
+     "dry": false
+    }
+   },
+   "created": 1796040060.053935,
+   "after": 0,
+   "handle": "cute-cartoon-double-layer-lunch-box-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/cute-cartoon-double-layer-lunch-box-1-pc",
+   "file": "0993bd3b.mp4",
+   "thumb": "0993bd3b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2328628661320275"
+    }
+   }
   }
  ],
- "last_post": 1796038261.2301767,
+ "last_post": 1796040093.8689759,
  "log": [
-  "18:31:09 POSTED facebook@Vinzap-Finds 129c8bb9: 1428352113685678_122121651525501659",
-  "19:01:23 READY d98c4304 Reusable Plastic Dessert Knife Set of 24 | Home Decor Ideas (auto-approved)",
-  "19:01:26 POSTED facebook@Vinzap-Finds d98c4304: 893112230527981",
   "19:01:36 STORY POSTED facebook@Vinzap-Finds d98c4304",
   "19:31:34 READY 9bc06b8f Skull Shape Ice Cube Tray 8 Grid (auto-approved)",
   "19:31:38 POSTED facebook@Vinzap-Finds 9bc06b8f: 1428352113685678_122121662853501659",
@@ -4780,13 +4777,16 @@
   "16:31:42 STORY POSTED facebook@Vinzap-Finds 27102b1a",
   "16:31:49 STORY POSTED facebook@Vijayendra-Singh 27102b1a",
   "17:01:01 READY f109dbc3 Stainless Steel Potato Peeler (auto-approved)",
-  "17:01:04 POSTED facebook@Vinzap-Finds f109dbc3: 1428352113685678_122122278549501659"
+  "17:01:04 POSTED facebook@Vinzap-Finds f109dbc3: 1428352113685678_122122278549501659",
+  "17:31:33 READY 0993bd3b Cute Cartoon Double Layer Lunch Box | Kitchen Organization (auto-approved)",
+  "17:31:38 POSTED facebook@Vinzap-Finds 0993bd3b: 4714229928792180",
+  "17:31:47 STORY POSTED facebook@Vinzap-Finds 0993bd3b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796038261.2301767,
+  "facebook@Vinzap-Finds": 1796040093.8689759,
   "facebook@Vijayendra-Singh": 1796036489.1675549,
   "youtube": 1796032967.6161444
  },
- "n": 914
+ "n": 915
 }
