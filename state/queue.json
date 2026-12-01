@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "d5bd8c9d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Silicone Ice Cube Tray 24 Cavity Multicolour",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 291,
-    "was": 0,
-    "feats": [
-     "The trays are made of lightweight",
-     "Easy to use",
-     "Convenient storage"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Silicone Ice Cube Tray 24 Cavity Multicolour | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Silicone Ice Cube Tray 24 Cavity Multicolour"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nSilicone Ice Cube Tray 24 Cavity Multicolour\n✔ The trays are made of lightweight\n✔ Easy to use\n✔ Convenient storage\n\nOnly ₹291. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Silicone Ice Cube Tray 24 Cavity Multicolour | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795852884.6239192,
-     "id": "2366352567482726",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1795852884.6239192,
-     "id": "1848935586414854",
-     "dry": false
-    }
-   },
-   "created": 1795852857.2103276,
-   "after": 0,
-   "handle": "1144-silicone-ice-cube-trays-24-cavity-per-ice-tray-multicolour",
-   "product_url": "https://www.vinzapstore.in/products/1144-silicone-ice-cube-trays-24-cavity-per-ice-tray-multicolour",
-   "file": "d5bd8c9d.mp4",
-   "thumb": "d5bd8c9d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1112936061805801"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1132375729767726"
-    }
-   }
-  },
-  {
    "id": "b2e1592a",
    "status": "scheduled",
    "kind": "image",
@@ -4585,13 +4518,67 @@
    "product_url": "https://www.vinzapstore.in/products/decorative-silver-serving-tray-elegant-round-floral-design",
    "file": "c2a6e5f0.jpg",
    "thumb": "c2a6e5f0.jpg"
+  },
+  {
+   "id": "8652f57d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Kitchen Dishwashing Glove",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 149,
+    "was": 0,
+    "feats": [
+     "Reusable design supports repeated",
+     "Mitten-style construction",
+     "Textured exterior supports secure"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Kitchen Dishwashing Glove | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Kitchen Dishwashing Glove"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nKitchen Dishwashing Glove\n✔ Reusable design supports repeated\n✔ Mitten-style construction\n✔ Textured exterior supports secure\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Kitchen Dishwashing Glove | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796137535.2481728,
+     "id": "3013408225661798",
+     "dry": false
+    }
+   },
+   "created": 1796137505.5814106,
+   "after": 0,
+   "handle": "kitchen-dishwashing-cleaning-glove-for-cooking-baking-and-household-tasks-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/kitchen-dishwashing-cleaning-glove-for-cooking-baking-and-household-tasks-1-pc",
+   "file": "8652f57d.mp4",
+   "thumb": "8652f57d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1042158252261031"
+    }
+   }
   }
  ],
- "last_post": 1796135625.5304878,
+ "last_post": 1796137535.2481728,
  "log": [
-  "22:46:15 POSTED facebook@Vinzap-Finds 5ed5ff3d: 2543805036146985",
-  "22:46:19 POSTED facebook@Vijayendra-Singh 5ed5ff3d: 1908828380000179",
-  "22:46:28 STORY POSTED facebook@Vinzap-Finds 5ed5ff3d",
   "22:46:34 STORY POSTED facebook@Vijayendra-Singh 5ed5ff3d",
   "12:00:56 READY 325fb6c2 Chalkboard Sticker Labels (auto-approved)",
   "12:01:00 POSTED facebook@Vinzap-Finds 325fb6c2: 1428352113685678_122122020369501659",
@@ -4788,13 +4775,16 @@
   "19:32:38 STORY POSTED facebook@Vinzap-Finds 2183d184",
   "19:32:47 STORY POSTED facebook@Vijayendra-Singh 2183d184",
   "20:03:45 READY c2a6e5f0 Decorative Silver Serving Tray (auto-approved)",
-  "20:03:49 POSTED facebook@Vinzap-Finds c2a6e5f0: 1428352113685678_122122540233501659"
+  "20:03:49 POSTED facebook@Vinzap-Finds c2a6e5f0: 1428352113685678_122122540233501659",
+  "20:35:35 READY 8652f57d Kitchen Dishwashing Glove | Cooking (auto-approved)",
+  "20:35:40 POSTED facebook@Vinzap-Finds 8652f57d: 3013408225661798",
+  "20:35:49 STORY POSTED facebook@Vinzap-Finds 8652f57d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796135625.5304878,
+  "facebook@Vinzap-Finds": 1796137535.2481728,
   "facebook@Vijayendra-Singh": 1796133739.669121,
   "youtube": 1796130097.5662894
  },
- "n": 942
+ "n": 943
 }
