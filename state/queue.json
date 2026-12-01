@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "26eca1a1",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Natural Wood Chopping Board",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 459,
-    "was": 0,
-    "feats": [
-     "Wooden cutting board is made from",
-     "It is Ideal for chopping",
-     "Thick Bamboo that can withstand"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Natural Wood Chopping Board | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Natural Wood Chopping Board"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nNatural Wood Chopping Board\n✔ Wooden cutting board is made from\n✔ It is Ideal for chopping\n✔ Thick Bamboo that can withstand\n\nOnly ₹459. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Natural Wood Chopping Board | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795789872.9128494,
-     "id": "1387000566671138",
-     "dry": false
-    }
-   },
-   "created": 1795789844.169247,
-   "after": 0,
-   "handle": "2193-natural-wood-chopping-cutting-board-for-kitchen-vegetables-fruits-cheese-bpa-free",
-   "product_url": "https://www.vinzapstore.in/products/2193-natural-wood-chopping-cutting-board-for-kitchen-vegetables-fruits-cheese-bpa-free",
-   "file": "26eca1a1.mp4",
-   "thumb": "26eca1a1_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1935446990775262"
-    }
-   }
-  },
-  {
    "id": "1be97f38",
    "status": "scheduled",
    "kind": "image",
@@ -4579,15 +4522,77 @@
    "product_url": "https://www.vinzapstore.in/products/stainless-steel-tea-strainer-3-piece-set",
    "file": "9e362316.jpg",
    "thumb": "9e362316.jpg"
+  },
+  {
+   "id": "f3fa41f6",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Disposable Square Serving Trays",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 99,
+    "was": 0,
+    "feats": [
+     "disposable food serving tray",
+     "square shape for neat food",
+     "suitable for snacks"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Disposable Square Serving Trays | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Disposable Square Serving Trays"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nDisposable Square Serving Trays\n✔ disposable food serving tray\n✔ square shape for neat food\n✔ suitable for snacks\n\nOnly ₹99. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Disposable Square Serving Trays | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796122892.6303203,
+     "id": "1645413686579455",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796122892.6303203,
+     "id": "2236554767214792",
+     "dry": false
+    }
+   },
+   "created": 1796122858.6518579,
+   "after": 0,
+   "handle": "disposable-square-food-serving-tray-set-10-pc",
+   "product_url": "https://www.vinzapstore.in/products/disposable-square-food-serving-tray-set-10-pc",
+   "file": "f3fa41f6.mp4",
+   "thumb": "f3fa41f6_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1627934445146580"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1450257193842489"
+    }
+   }
   }
  ],
- "last_post": 1796121079.3152618,
+ "last_post": 1796122892.6303203,
  "log": [
-  "18:31:23 READY 8d3fbe16 USB Rechargeable Electric Water Dispenser | Kitchen Organization (auto-approved)",
-  "18:31:34 POSTED facebook@Vinzap-Finds 8d3fbe16: 2017665405858662",
-  "18:31:39 POSTED youtube 8d3fbe16: hfYrUzHljhY",
-  "18:31:48 STORY POSTED facebook@Vinzap-Finds 8d3fbe16",
-  "19:00:57 READY ba37db01 Electric Kettle 2.3 Litre Fast Boiling (auto-approved)",
   "19:01:03 POSTED facebook@Vinzap-Finds ba37db01: 1428352113685678_122121879411501659",
   "19:46:36 READY 2a70c0ab Large Stainless Steel Chopping Board | Kitchen Hacks (auto-approved)",
   "19:46:41 POSTED facebook@Vinzap-Finds 2a70c0ab: 1657370332791959",
@@ -4782,13 +4787,18 @@
   "15:31:39 POSTED youtube 936fa1d6: evdP6olFyKo",
   "15:31:48 STORY POSTED facebook@Vinzap-Finds 936fa1d6",
   "16:01:19 READY 9e362316 Stainless Steel Tea Strainer Set (auto-approved)",
-  "16:01:22 POSTED facebook@Vinzap-Finds 9e362316: 1428352113685678_122122498551501659"
+  "16:01:22 POSTED facebook@Vinzap-Finds 9e362316: 1428352113685678_122122498551501659",
+  "16:31:32 READY f3fa41f6 Disposable Square Serving Trays | Cooking (auto-approved)",
+  "16:31:37 POSTED facebook@Vinzap-Finds f3fa41f6: 1645413686579455",
+  "16:31:43 POSTED facebook@Vijayendra-Singh f3fa41f6: 2236554767214792",
+  "16:31:51 STORY POSTED facebook@Vinzap-Finds f3fa41f6",
+  "16:31:58 STORY POSTED facebook@Vijayendra-Singh f3fa41f6"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796121079.3152618,
-  "facebook@Vijayendra-Singh": 1796117467.1924005,
+  "facebook@Vinzap-Finds": 1796122892.6303203,
+  "facebook@Vijayendra-Singh": 1796122892.6303203,
   "youtube": 1796119290.0790958
  },
- "n": 934
+ "n": 935
 }
