@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "8d3fbe16",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "USB Rechargeable Electric Water Dispenser",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 699,
-    "was": 0,
-    "feats": [
-     "Automatic electric pump",
-     "Includes remote control",
-     "USB rechargeable built-in battery"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "USB Rechargeable Electric Water Dispenser | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "USB Rechargeable Electric Water Dispenser"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nUSB Rechargeable Electric Water Dispenser\n✔ Automatic electric pump\n✔ Includes remote control\n✔ USB rechargeable built-in battery\n\nOnly ₹699. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #kitchenorganization #cooking",
-   "title": "USB Rechargeable Electric Water Dispenser | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795870883.9809697,
-     "id": "2017665405858662",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1795870883.9809697,
-     "id": "hfYrUzHljhY",
-     "dry": false
-    }
-   },
-   "created": 1795870849.3792126,
-   "after": 0,
-   "handle": "usb-rechargeable-electric-water-dispenser-pump-with-remote-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/usb-rechargeable-electric-water-dispenser-pump-with-remote-1-pc",
-   "file": "8d3fbe16.mp4",
-   "thumb": "8d3fbe16_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "3002538240107997"
-    }
-   }
-  },
-  {
    "id": "ba37db01",
    "status": "scheduled",
    "kind": "image",
@@ -4589,13 +4526,65 @@
    "product_url": "https://www.vinzapstore.in/products/disposable-clear-plastic-gloves-100-pc-large-1",
    "file": "57b64ed2.jpg",
    "thumb": "57b64ed2.jpg"
+  },
+  {
+   "id": "4dfe9eb1",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Supermom Premium Curve Garlic Press Crusher",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 199,
+    "was": 0,
+    "feats": [
+     "Supermom Premium Curve Garlic"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Supermom Premium Curve Garlic Press Crusher | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Supermom Premium Curve Garlic Press Crusher"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSupermom Premium Curve Garlic Press Crusher\n✔ Supermom Premium Curve Garlic\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Supermom Premium Curve Garlic Press Crusher | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796202094.17637,
+     "id": "2237511856844859",
+     "dry": false
+    }
+   },
+   "created": 1796202055.8988779,
+   "after": 0,
+   "handle": "supermom-premium-curve-garlic-press-crusher-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/supermom-premium-curve-garlic-press-crusher-1-pc",
+   "file": "4dfe9eb1.mp4",
+   "thumb": "4dfe9eb1_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1149863217533056"
+    }
+   }
   }
  ],
- "last_post": 1796200273.225072,
+ "last_post": 1796202094.17637,
  "log": [
-  "16:31:31 POSTED facebook@Vinzap-Finds 35b4980a: 3050064092011500",
-  "16:31:35 POSTED facebook@Vijayendra-Singh 35b4980a: 1137096819170626",
-  "16:31:44 STORY POSTED facebook@Vinzap-Finds 35b4980a",
   "16:31:55 STORY POSTED facebook@Vijayendra-Singh 35b4980a",
   "17:01:03 READY d6111713 Electric Lunch Box (auto-approved)",
   "17:01:07 POSTED facebook@Vinzap-Finds d6111713: 1428352113685678_122122071669501659",
@@ -4792,13 +4781,16 @@
   "13:31:40 STORY POSTED facebook@Vinzap-Finds 25d5f0f1",
   "13:31:47 STORY POSTED facebook@Vijayendra-Singh 25d5f0f1",
   "14:01:13 READY 57b64ed2 Disposable Clear Plastic Gloves Large (auto-approved)",
-  "14:01:17 POSTED facebook@Vinzap-Finds 57b64ed2: 1428352113685678_122122710099501659"
+  "14:01:17 POSTED facebook@Vinzap-Finds 57b64ed2: 1428352113685678_122122710099501659",
+  "14:31:34 READY 4dfe9eb1 Supermom Premium Curve Garlic Press Crusher | Home Decor (auto-approved)",
+  "14:31:37 POSTED facebook@Vinzap-Finds 4dfe9eb1: 2237511856844859",
+  "14:31:45 STORY POSTED facebook@Vinzap-Finds 4dfe9eb1"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796200273.225072,
+  "facebook@Vinzap-Finds": 1796202094.17637,
   "facebook@Vijayendra-Singh": 1796198482.8440847,
   "youtube": 1796194887.3321707
  },
- "n": 952
+ "n": 953
 }
