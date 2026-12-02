@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "e8a64e47",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Disposable Plastic Fruit Fork",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "Clear transparent plastic fruit",
-     "2-tine design for easy fruit",
-     "Decorative beaded handle"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Disposable Plastic Fruit Fork | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Disposable Plastic Fruit Fork"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nDisposable Plastic Fruit Fork\n✔ Clear transparent plastic fruit\n✔ 2-tine design for easy fruit\n✔ Decorative beaded handle\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Disposable Plastic Fruit Fork",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795880751.2090685,
-     "id": "1428352113685678_122121902649501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1795880751.2090685,
-     "id": "1317760538089559_122134504317480728",
-     "dry": false
-    }
-   },
-   "created": 1795880736.6718152,
-   "after": 0,
-   "handle": "mini-disposable-plastic-fruit-fork-for-parties-snacks-and-desserts-1-pack",
-   "product_url": "https://www.vinzapstore.in/products/mini-disposable-plastic-fruit-fork-for-parties-snacks-and-desserts-1-pack",
-   "file": "e8a64e47.jpg",
-   "thumb": "e8a64e47.jpg"
-  },
-  {
    "id": "550d86ad",
    "status": "scheduled",
    "kind": "reel",
@@ -4595,12 +4539,60 @@
      "id": "1932703624758388"
     }
    }
+  },
+  {
+   "id": "eb2b3186",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Unbreakable Plastic Drinking Glass",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 99,
+    "was": 0,
+    "feats": [
+     "Unbreakable plastic construction",
+     "Lightweight and easy to handle",
+     "Transparent design"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Unbreakable Plastic Drinking Glass | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Unbreakable Plastic Drinking Glass"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nUnbreakable Plastic Drinking Glass\n✔ Unbreakable plastic construction\n✔ Lightweight and easy to handle\n✔ Transparent design\n\nOnly ₹99. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Unbreakable Plastic Drinking Glass",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796211060.6060421,
+     "id": "1428352113685678_122122739649501659",
+     "dry": false
+    }
+   },
+   "created": 1796211046.4801724,
+   "after": 0,
+   "handle": "premium-unbreakable-plastic-drinking-glass-1-pc-mix-design",
+   "product_url": "https://www.vinzapstore.in/products/premium-unbreakable-plastic-drinking-glass-1-pc-mix-design",
+   "file": "eb2b3186.jpg",
+   "thumb": "eb2b3186.jpg"
   }
  ],
- "last_post": 1796209291.914932,
+ "last_post": 1796211060.6060421,
  "log": [
-  "19:01:10 POSTED facebook@Vinzap-Finds 2620d286: 1428352113685678_122122091181501659",
-  "19:31:21 READY 2f8c15f1 5-in-1 Stainless Steel Grater and Slicer | Kitchen Hacks (auto-approved)",
   "19:31:26 POSTED facebook@Vinzap-Finds 2f8c15f1: 1956016609106141",
   "19:31:30 POSTED facebook@Vijayendra-Singh 2f8c15f1: 1713285957084510",
   "19:31:39 STORY POSTED facebook@Vinzap-Finds 2f8c15f1",
@@ -4798,13 +4790,15 @@
   "16:31:35 POSTED facebook@Vinzap-Finds 9c75044e: 1806276394003326",
   "16:31:39 POSTED facebook@Vijayendra-Singh 9c75044e: 2037941624315317",
   "16:31:50 STORY POSTED facebook@Vinzap-Finds 9c75044e",
-  "16:32:01 STORY POSTED facebook@Vijayendra-Singh 9c75044e"
+  "16:32:01 STORY POSTED facebook@Vijayendra-Singh 9c75044e",
+  "17:01:00 READY eb2b3186 Unbreakable Plastic Drinking Glass (auto-approved)",
+  "17:01:03 POSTED facebook@Vinzap-Finds eb2b3186: 1428352113685678_122122739649501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796209291.914932,
+  "facebook@Vinzap-Finds": 1796211060.6060421,
   "facebook@Vijayendra-Singh": 1796209291.914932,
   "youtube": 1796205689.7652886
  },
- "n": 957
+ "n": 958
 }
