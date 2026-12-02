@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "7c0c5399",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Unbreakable Plastic Serving Bowl Set of 6",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 299,
-    "was": 0,
-    "feats": [
-     "Set of 6 plastic serving bowls",
-     "Glossy finish with an attractive",
-     "Lightweight yet strong"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Unbreakable Plastic Serving Bowl Set of 6 | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Unbreakable Plastic Serving Bowl Set of 6"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nUnbreakable Plastic Serving Bowl Set of 6\n✔ Set of 6 plastic serving bowls\n✔ Glossy finish with an attractive\n✔ Lightweight yet strong\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Unbreakable Plastic Serving Bowl Set of 6 | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795939281.6736972,
-     "id": "1685038916445094",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1795939281.6736972,
-     "id": "1534017808548215",
-     "dry": false
-    }
-   },
-   "created": 1795939247.9851627,
-   "after": 0,
-   "handle": "plastic-serving-bowl-set-multicolour-unbreakable-kitchen-bowls-6-pc-set",
-   "product_url": "https://www.vinzapstore.in/products/plastic-serving-bowl-set-multicolour-unbreakable-kitchen-bowls-6-pc-set",
-   "file": "7c0c5399.mp4",
-   "thumb": "7c0c5399_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1048679051598425"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2050180232294486"
-    }
-   }
-  },
-  {
    "id": "8fb5bf3e",
    "status": "scheduled",
    "kind": "image",
@@ -4583,13 +4516,67 @@
    "product_url": "https://www.vinzapstore.in/products/576-multi-function-collapsible-self-defense-stick-extended",
    "file": "0d606fce.jpg",
    "thumb": "0d606fce.jpg"
+  },
+  {
+   "id": "1ec6cf1d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3 Section Snack Serving Tray",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 599,
+    "was": 0,
+    "feats": [
+     "3-section design for separating",
+     "Individual lids to keep contents",
+     "Multipurpose use for snacks"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "3 Section Snack Serving Tray | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3 Section Snack Serving Tray"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\n3 Section Snack Serving Tray\n✔ 3-section design for separating\n✔ Individual lids to keep contents\n✔ Multipurpose use for snacks\n\nOnly ₹599. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "3 Section Snack Serving Tray | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796223822.207131,
+     "id": "1628146505293032",
+     "dry": false
+    }
+   },
+   "created": 1796223782.5818653,
+   "after": 0,
+   "handle": "multipurpose-3-section-snack-serving-tray-with-lid-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/multipurpose-3-section-snack-serving-tray-with-lid-1-pc",
+   "file": "1ec6cf1d.mp4",
+   "thumb": "1ec6cf1d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1035433972954190"
+    }
+   }
   }
  ],
- "last_post": 1796221861.379387,
+ "last_post": 1796223822.207131,
  "log": [
-  "22:31:27 POSTED facebook@Vinzap-Finds 1713b2b6: 1480590677415327",
-  "22:31:31 POSTED facebook@Vijayendra-Singh 1713b2b6: 1564011458986454",
-  "22:31:39 STORY POSTED facebook@Vinzap-Finds 1713b2b6",
   "22:31:45 STORY POSTED facebook@Vijayendra-Singh 1713b2b6",
   "12:01:00 READY caa27af4 Stainless Steel Dough Scraper Cutter Large (auto-approved)",
   "12:01:03 POSTED facebook@Vinzap-Finds caa27af4: 1428352113685678_122122224729501659",
@@ -4786,13 +4773,16 @@
   "19:31:51 STORY POSTED facebook@Vinzap-Finds c7f8dea6",
   "19:32:02 STORY POSTED facebook@Vijayendra-Singh c7f8dea6",
   "20:01:01 READY 0d606fce Multifunction Collapsible Extendable Stick (auto-approved)",
-  "20:01:06 POSTED facebook@Vinzap-Finds 0d606fce: 1428352113685678_122122772979501659"
+  "20:01:06 POSTED facebook@Vinzap-Finds 0d606fce: 1428352113685678_122122772979501659",
+  "20:33:42 READY 1ec6cf1d 3 Section Snack Serving Tray | Cooking (auto-approved)",
+  "20:33:45 POSTED facebook@Vinzap-Finds 1ec6cf1d: 1628146505293032",
+  "20:33:53 STORY POSTED facebook@Vinzap-Finds 1ec6cf1d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796221861.379387,
+  "facebook@Vinzap-Finds": 1796223822.207131,
   "facebook@Vijayendra-Singh": 1796220089.5012822,
   "youtube": 1796216526.5638516
  },
- "n": 964
+ "n": 965
 }
