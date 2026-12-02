@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "2a70c0ab",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Large Stainless Steel Chopping Board",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 469,
-    "was": 0,
-    "feats": [
-     "Large Stainless Steel Chopping"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Large Stainless Steel Chopping Board | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Large Stainless Steel Chopping Board"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nLarge Stainless Steel Chopping Board\n✔ Large Stainless Steel Chopping\n\nOnly ₹469. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Large Stainless Steel Chopping Board | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795875396.038494,
-     "id": "1657370332791959",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1795875396.038494,
-     "id": "1908506407258556",
-     "dry": false
-    }
-   },
-   "created": 1795875364.6727173,
-   "after": 0,
-   "handle": "large-stainless-steel-chopping-cutting-board-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/large-stainless-steel-chopping-cutting-board-1-pc",
-   "file": "2a70c0ab.mp4",
-   "thumb": "2a70c0ab_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1186952690348122"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2706828593105792"
-    }
-   }
-  },
-  {
    "id": "5d3ee022",
    "status": "scheduled",
    "kind": "image",
@@ -4587,14 +4522,73 @@
    "product_url": "https://www.vinzapstore.in/products/manual-juicer-modern-plastic-fruit-and-vegetable-juicer-1-pc-bowl-not-included",
    "file": "3d9d9b0d.jpg",
    "thumb": "3d9d9b0d.jpg"
+  },
+  {
+   "id": "e0e1902e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Microfiber Soft Cleaning Towel 28x28cm",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 149,
+    "was": 0,
+    "feats": [
+     "Size: 28 x 28 cm",
+     "Dense microfiber pile that",
+     "Lint-free"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Microfiber Soft Cleaning Towel 28x28cm"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nMicrofiber Soft Cleaning Towel 28x28cm\n✔ Size: 28 x 28 cm\n✔ Dense microfiber pile that\n✔ Lint-free\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #kitchenhacks #homeessentials",
+   "title": "Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796205689.7652886,
+     "id": "1483010960472131",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1796205689.7652886,
+     "id": "z0w2UBC0QpQ",
+     "dry": false
+    }
+   },
+   "created": 1796205655.6000679,
+   "after": 0,
+   "handle": "microfiber-soft-cleaning-towel-absorbent-kitchen-wipe-cloth-28x28-cm-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/microfiber-soft-cleaning-towel-absorbent-kitchen-wipe-cloth-28x28-cm-1-pc",
+   "file": "e0e1902e.mp4",
+   "thumb": "e0e1902e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2648822168923403"
+    }
+   }
   }
  ],
- "last_post": 1796203920.1442137,
+ "last_post": 1796205689.7652886,
  "log": [
-  "17:31:47 READY 37e4d8b2 Foldable Collapsible Utility Basket 23x21cm | Kitchen Organization (auto-approved)",
-  "17:31:52 POSTED facebook@Vinzap-Finds 37e4d8b2: 1190826940189660",
-  "17:32:04 STORY POSTED facebook@Vinzap-Finds 37e4d8b2",
-  "18:00:58 READY 45b0e300 Panda Design Kids Lunch Box (auto-approved)",
   "18:01:04 POSTED facebook@Vinzap-Finds 45b0e300: 1428352113685678_122122080351501659",
   "18:01:09 POSTED facebook@Vijayendra-Singh 45b0e300: 1317760538089559_122134788645480728",
   "18:31:27 READY 3dd83bb5 Reusable Pizza Storage Container | Home Decor Ideas (auto-approved)",
@@ -4790,13 +4784,17 @@
   "14:31:45 STORY POSTED facebook@Vinzap-Finds 4dfe9eb1",
   "15:02:00 READY 3d9d9b0d Manual Plastic Fruit and Vegetable Juicer (auto-approved)",
   "15:02:03 POSTED facebook@Vinzap-Finds 3d9d9b0d: 1428352113685678_122122720101501659",
-  "15:02:05 POSTED facebook@Vijayendra-Singh 3d9d9b0d: 1317760538089559_122135830845480728"
+  "15:02:05 POSTED facebook@Vijayendra-Singh 3d9d9b0d: 1317760538089559_122135830845480728",
+  "15:31:29 READY e0e1902e Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks (auto-approved)",
+  "15:31:35 POSTED facebook@Vinzap-Finds e0e1902e: 1483010960472131",
+  "15:31:41 POSTED youtube e0e1902e: z0w2UBC0QpQ",
+  "15:31:50 STORY POSTED facebook@Vinzap-Finds e0e1902e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796203920.1442137,
+  "facebook@Vinzap-Finds": 1796205689.7652886,
   "facebook@Vijayendra-Singh": 1796203920.1442137,
-  "youtube": 1796194467.3321707
+  "youtube": 1796205689.7652886
  },
- "n": 954
+ "n": 955
 }
