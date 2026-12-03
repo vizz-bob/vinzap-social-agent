@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "402e352e",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Reusable Bamboo Chopsticks",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 49,
-    "was": 0,
-    "feats": [
-     "Set of 2 premium reusable bamboo",
-     "Made from eco-friendly natural",
-     "Smooth polished bamboo lower"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Reusable Bamboo Chopsticks | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Reusable Bamboo Chopsticks"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nReusable Bamboo Chopsticks\n✔ Set of 2 premium reusable bamboo\n✔ Made from eco-friendly natural\n✔ Smooth polished bamboo lower\n\nOnly ₹49. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Reusable Bamboo Chopsticks | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795964492.145168,
-     "id": "1469065502105379",
-     "dry": false
-    }
-   },
-   "created": 1795964452.6413925,
-   "after": 0,
-   "handle": "reusable-bamboo-chopsticks-with-blue-chinese-print-design-2-pc",
-   "product_url": "https://www.vinzapstore.in/products/reusable-bamboo-chopsticks-with-blue-chinese-print-design-2-pc",
-   "file": "402e352e.mp4",
-   "thumb": "402e352e_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2315103392608530"
-    }
-   }
-  },
-  {
    "id": "dfff9684",
    "status": "posted",
    "kind": "image",
@@ -4583,15 +4526,77 @@
    "product_url": "https://www.vinzapstore.in/products/wall-mount-wifi-router-bracket-holder-stand-shelf-for-set-top-box-1-pc",
    "file": "2b318b39.jpg",
    "thumb": "2b318b39.jpg"
+  },
+  {
+   "id": "4b0e0461",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Transparent Plastic Cup",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 299,
+    "was": 0,
+    "feats": [
+     "Transparent body lets you see",
+     "Comfortable side handle",
+     "Anti-slip grip band around"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Transparent Plastic Cup | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Transparent Plastic Cup"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nTransparent Plastic Cup\n✔ Transparent body lets you see\n✔ Comfortable side handle\n✔ Anti-slip grip band around\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #trendingshorts #kitchenhacks",
+   "title": "Transparent Plastic Cup | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796295714.6860993,
+     "id": "1193842566549511",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796295714.6860993,
+     "id": "1824027535498978",
+     "dry": false
+    }
+   },
+   "created": 1796295682.6859763,
+   "after": 0,
+   "handle": "transparent-plastic-cup-with-handle-reusable-water-tea-and-coffee-mug-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/transparent-plastic-cup-with-handle-reusable-water-tea-and-coffee-mug-1-pc",
+   "file": "4b0e0461.mp4",
+   "thumb": "4b0e0461_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2659896087850131"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1209033702075202"
+    }
+   }
   }
  ],
- "last_post": 1796293873.6919491,
+ "last_post": 1796295714.6860993,
  "log": [
-  "18:31:32 READY 9fda9d02 Collapsible Electric Kettle 600ml, Foldable | Kitchen Gadgets (auto-approved)",
-  "18:31:35 POSTED facebook@Vinzap-Finds 9fda9d02: 1453557439707359",
-  "18:31:42 POSTED youtube 9fda9d02: 64Zghatk00E",
-  "18:31:49 STORY POSTED facebook@Vinzap-Finds 9fda9d02",
-  "19:01:21 READY aa271642 Flexible Plastic Funnel (auto-approved)",
   "19:01:25 POSTED facebook@Vinzap-Finds aa271642: 1428352113685678_122122298901501659",
   "19:31:34 READY 50d04728 Reusable Airtight Mason Jar Zipper Pouch | Home Decor Ideas (auto-approved)",
   "19:31:41 POSTED facebook@Vinzap-Finds 50d04728: 1025388237280282",
@@ -4786,13 +4791,18 @@
   "15:32:01 POSTED youtube 32e07802: vYgN8_2wG70",
   "15:32:09 STORY POSTED facebook@Vinzap-Finds 32e07802",
   "16:01:13 READY 2b318b39 Wall Mount WiFi Router Holder Shelf (auto-approved)",
-  "16:01:18 POSTED facebook@Vinzap-Finds 2b318b39: 1428352113685678_122123014029501659"
+  "16:01:18 POSTED facebook@Vinzap-Finds 2b318b39: 1428352113685678_122123014029501659",
+  "16:31:54 READY 4b0e0461 Transparent Plastic Cup | Trending Shorts (auto-approved)",
+  "16:31:59 POSTED facebook@Vinzap-Finds 4b0e0461: 1193842566549511",
+  "16:32:04 POSTED facebook@Vijayendra-Singh 4b0e0461: 1824027535498978",
+  "16:32:12 STORY POSTED facebook@Vinzap-Finds 4b0e0461",
+  "16:32:19 STORY POSTED facebook@Vijayendra-Singh 4b0e0461"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796293873.6919491,
-  "facebook@Vijayendra-Singh": 1796290304.6711285,
+  "facebook@Vinzap-Finds": 1796295714.6860993,
+  "facebook@Vijayendra-Singh": 1796295714.6860993,
   "youtube": 1796292112.5668004
  },
- "n": 978
+ "n": 979
 }
