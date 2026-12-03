@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "aea55512",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Finger Guard Protector",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 49,
-    "was": 0,
-    "feats": [
-     "Protects your fingers from cuts",
-     "Sturdy shield design guards",
-     "Comfortable to hold and works"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Finger Guard Protector | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Finger Guard Protector"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nFinger Guard Protector\n✔ Protects your fingers from cuts\n✔ Sturdy shield design guards\n✔ Comfortable to hold and works\n\nOnly ₹49. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Finger Guard Protector",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1795969858.8604324,
-     "id": "1428352113685678_122122123803501659",
-     "dry": false
-    }
-   },
-   "created": 1795969844.1986127,
-   "after": 0,
-   "handle": "finger-guard-protector-kitchen-cutting-chopping-safety-tool-mixed-color-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/finger-guard-protector-kitchen-cutting-chopping-safety-tool-mixed-color-1-pc",
-   "file": "aea55512.jpg",
-   "thumb": "aea55512.jpg"
-  },
-  {
    "id": "1713b2b6",
    "status": "scheduled",
    "kind": "reel",
@@ -4581,13 +4531,66 @@
      "id": "4896586757328489"
     }
    }
+  },
+  {
+   "id": "82857107",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Smiley Face Glass Water Bottle 400ml",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 299,
+    "was": 0,
+    "feats": [
+     "Cute smiley face printed silicone",
+     "Pure glass body keeps water fresh",
+     "Protective soft silicone sleeve"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Smiley Face Glass Water Bottle 400ml | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Smiley Face Glass Water Bottle 400ml"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSmiley Face Glass Water Bottle 400ml\n✔ Cute smiley face printed silicone\n✔ Pure glass body keeps water fresh\n✔ Protective soft silicone sleeve\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #homedecorideas #trendingshorts",
+   "title": "Smiley Face Glass Water Bottle 400ml",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796301055.0164933,
+     "id": "1428352113685678_122123037063501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796301055.0164933,
+     "id": "1317760538089559_122136218109480728",
+     "dry": false
+    }
+   },
+   "created": 1796301040.3808646,
+   "after": 0,
+   "handle": "400-ml-smiley-face-glass-water-bottle-with-silicone-sleeve-for-office-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/400-ml-smiley-face-glass-water-bottle-with-silicone-sleeve-for-office-1-pc",
+   "file": "82857107.jpg",
+   "thumb": "82857107.jpg"
   }
  ],
- "last_post": 1796299286.5348275,
+ "last_post": 1796301055.0164933,
  "log": [
-  "19:32:02 STORY POSTED facebook@Vijayendra-Singh 50d04728",
-  "20:15:54 READY 24adfe6d Stainless Steel Lemon Squeezer, Heavy Duty (auto-approved)",
-  "20:15:58 POSTED facebook@Vinzap-Finds 24adfe6d: 1428352113685678_122122310337501659",
   "20:46:10 READY fe23d66b 2 in 1 Fruit Scooper and Cutter Tool | Home Decor (auto-approved)",
   "20:46:13 POSTED facebook@Vinzap-Finds fe23d66b: 1878554739939325",
   "20:46:21 STORY POSTED facebook@Vinzap-Finds fe23d66b",
@@ -4784,13 +4787,16 @@
   "17:01:14 POSTED facebook@Vinzap-Finds 3bf75e7a: 1428352113685678_122123023971501659",
   "17:31:26 READY ee497aa9 Insulated Tiffin Lunch Box Keeps Food Warm | Home Decor Ideas (auto-approved)",
   "17:31:32 POSTED facebook@Vinzap-Finds ee497aa9: 1857269365309056",
-  "17:31:40 STORY POSTED facebook@Vinzap-Finds ee497aa9"
+  "17:31:40 STORY POSTED facebook@Vinzap-Finds ee497aa9",
+  "18:00:55 READY 82857107 Smiley Face Glass Water Bottle 400ml (auto-approved)",
+  "18:00:58 POSTED facebook@Vinzap-Finds 82857107: 1428352113685678_122123037063501659",
+  "18:01:01 POSTED facebook@Vijayendra-Singh 82857107: 1317760538089559_122136218109480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796299286.5348275,
-  "facebook@Vijayendra-Singh": 1796295714.6860993,
-  "youtube": 1796292112.5668004
+  "facebook@Vinzap-Finds": 1796301055.0164933,
+  "facebook@Vijayendra-Singh": 1796301055.0164933,
+  "youtube": 1796291692.5668004
  },
- "n": 981
+ "n": 982
 }
