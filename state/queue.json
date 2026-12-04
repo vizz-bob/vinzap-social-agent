@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "27102b1a",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Black Coffee Mug Custom Printed",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 432,
-    "was": 0,
-    "feats": [
-     "Material: glossy ceramic",
-     "Capacity: 11 oz",
-     "Clean black finish"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Black Coffee Mug Custom Printed | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Black Coffee Mug Custom Printed"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nBlack Coffee Mug Custom Printed\n✔ Material: glossy ceramic\n✔ Capacity: 11 oz\n✔ Clean black finish\n\nOnly ₹432. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #mug #giftideas #festivegifts #kitchenhacks #homeessentials",
-   "title": "Black Coffee Mug Custom Printed | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796036489.1675549,
-     "id": "1889381895842445",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796036489.1675549,
-     "id": "1183692831280698",
-     "dry": false
-    }
-   },
-   "created": 1796036452.0464594,
-   "after": 0,
-   "handle": "black-coffee-mug",
-   "product_url": "https://www.vinzapstore.in/products/black-coffee-mug",
-   "file": "27102b1a.mp4",
-   "thumb": "27102b1a_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1724768912577951"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1171199645458759"
-    }
-   }
-  },
-  {
    "id": "f109dbc3",
    "status": "scheduled",
    "kind": "image",
@@ -4585,14 +4518,73 @@
    "product_url": "https://www.vinzapstore.in/products/apex-mocktail-mug-glass-2-pc-set-400-ml",
    "file": "d9fa9532.jpg",
    "thumb": "d9fa9532.jpg"
+  },
+  {
+   "id": "a6d2a36d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Ice Cream Scooper",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 199,
+    "was": 0,
+    "feats": [
+     "High-quality material: Made",
+     "Unique design: Each shovel has",
+     "【Package Includes】1 spoons"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Plastic Ice Cream Scooper | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Ice Cream Scooper"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nPlastic Ice Cream Scooper\n✔ High-quality material: Made\n✔ Unique design: Each shovel has\n✔ 【Package Includes】1 spoons\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Plastic Ice Cream Scooper | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796367690.804281,
+     "id": "1097568640006752",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1796367690.804281,
+     "id": "K5reOK-aXls",
+     "dry": false
+    }
+   },
+   "created": 1796367653.1387892,
+   "after": 0,
+   "handle": "1-piece-plastic-ice-cream-watermelon-scooper-with-trigger-dipper",
+   "product_url": "https://www.vinzapstore.in/products/1-piece-plastic-ice-cream-watermelon-scooper-with-trigger-dipper",
+   "file": "a6d2a36d.mp4",
+   "thumb": "a6d2a36d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4714807875507915"
+    }
+   }
   }
  ],
- "last_post": 1796365894.8249383,
+ "last_post": 1796367690.804281,
  "log": [
-  "14:31:55 READY 2ab980ee Stainless Steel Lunch Box Set | Kitchen Gadgets (auto-approved)",
-  "14:32:00 POSTED facebook@Vinzap-Finds 2ab980ee: 1184142351096615",
-  "14:32:08 STORY POSTED facebook@Vinzap-Finds 2ab980ee",
-  "15:01:07 READY 0981556c Metal Sink Drain Mesh Strainer Basket (auto-approved)",
   "15:01:11 POSTED facebook@Vinzap-Finds 0981556c: 1428352113685678_122122488249501659",
   "15:01:14 POSTED facebook@Vijayendra-Singh 0981556c: 1317760538089559_122135424105480728",
   "15:31:30 READY 936fa1d6 Premium Non-Stick Rice Serving Spoon | Kitchen Hacks (auto-approved)",
@@ -4788,13 +4780,17 @@
   "22:32:05 STORY POSTED facebook@Vijayendra-Singh 8c50f6f4",
   "12:01:34 READY d9fa9532 Apex Mocktail Mug Glass Set of 2, 400ml (auto-approved)",
   "12:01:39 POSTED facebook@Vinzap-Finds d9fa9532: 1428352113685678_122123309577501659",
-  "12:01:43 POSTED facebook@Vijayendra-Singh d9fa9532: 1317760538089559_122136456363480728"
+  "12:01:43 POSTED facebook@Vijayendra-Singh d9fa9532: 1317760538089559_122136456363480728",
+  "12:31:30 READY a6d2a36d Plastic Ice Cream Scooper | Home Essentials (auto-approved)",
+  "12:31:34 POSTED facebook@Vinzap-Finds a6d2a36d: 1097568640006752",
+  "12:31:39 POSTED youtube a6d2a36d: K5reOK-aXls",
+  "12:31:48 STORY POSTED facebook@Vinzap-Finds a6d2a36d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796365894.8249383,
+  "facebook@Vinzap-Finds": 1796367690.804281,
   "facebook@Vijayendra-Singh": 1796365894.8249383,
-  "youtube": 1796313270.7188807
+  "youtube": 1796367690.804281
  },
- "n": 992
+ "n": 993
 }
