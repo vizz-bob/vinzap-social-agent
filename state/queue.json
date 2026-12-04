@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "a75df6ac",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "5 in 1 Multipurpose Kitchen Tool Combo Set",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 509,
-    "was": 0,
-    "feats": [
-     "Complete 5-in-1 kitchen utility",
-     "Includes knife",
-     "Suitable for cutting"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "5 in 1 Multipurpose Kitchen Tool Combo Set | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "5 in 1 Multipurpose Kitchen Tool Combo Set"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\n5 in 1 Multipurpose Kitchen Tool Combo Set\n✔ Complete 5-in-1 kitchen utility\n✔ Includes knife\n✔ Suitable for cutting\n\nOnly ₹509. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #combooffer #valuedeals #kitchenorganization #cooking",
-   "title": "5 in 1 Multipurpose Kitchen Tool Combo Set",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796041860.751339,
-     "id": "1428352113685678_122122289739501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796041860.751339,
-     "id": "1317760538089559_122135103759480728",
-     "dry": false
-    }
-   },
-   "created": 1796041846.1312244,
-   "after": 0,
-   "handle": "5-in-1-multipurpose-kitchen-tool-combo-set-1-set",
-   "product_url": "https://www.vinzapstore.in/products/5-in-1-multipurpose-kitchen-tool-combo-set-1-set",
-   "file": "a75df6ac.jpg",
-   "thumb": "a75df6ac.jpg"
-  },
-  {
    "id": "9fda9d02",
    "status": "scheduled",
    "kind": "reel",
@@ -4593,12 +4537,60 @@
      "id": "1153187414023543"
     }
    }
+  },
+  {
+   "id": "82f273d6",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Disposable Plastic Fruit Fork",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 149,
+    "was": 0,
+    "feats": [
+     "Clear transparent plastic fruit",
+     "2-tine design for easy fruit",
+     "Decorative beaded handle"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Disposable Plastic Fruit Fork | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Disposable Plastic Fruit Fork"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nDisposable Plastic Fruit Fork\n✔ Clear transparent plastic fruit\n✔ 2-tine design for easy fruit\n✔ Decorative beaded handle\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Disposable Plastic Fruit Fork",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796373056.2726731,
+     "id": "1428352113685678_122123329557501659",
+     "dry": false
+    }
+   },
+   "created": 1796373041.483232,
+   "after": 0,
+   "handle": "mini-disposable-plastic-fruit-fork-for-parties-snacks-and-desserts-1-pack",
+   "product_url": "https://www.vinzapstore.in/products/mini-disposable-plastic-fruit-fork-for-parties-snacks-and-desserts-1-pack",
+   "file": "82f273d6.jpg",
+   "thumb": "82f273d6.jpg"
   }
  ],
- "last_post": 1796371272.7838423,
+ "last_post": 1796373056.2726731,
  "log": [
-  "16:01:22 POSTED facebook@Vinzap-Finds 9e362316: 1428352113685678_122122498551501659",
-  "16:31:32 READY f3fa41f6 Disposable Square Serving Trays | Cooking (auto-approved)",
   "16:31:37 POSTED facebook@Vinzap-Finds f3fa41f6: 1645413686579455",
   "16:31:43 POSTED facebook@Vijayendra-Singh f3fa41f6: 2236554767214792",
   "16:31:51 STORY POSTED facebook@Vinzap-Finds f3fa41f6",
@@ -4796,13 +4788,15 @@
   "13:31:16 POSTED facebook@Vinzap-Finds 4413d13d: 1506453128037705",
   "13:31:19 POSTED facebook@Vijayendra-Singh 4413d13d: 1193507486956009",
   "13:31:26 STORY POSTED facebook@Vinzap-Finds 4413d13d",
-  "13:31:38 STORY POSTED facebook@Vijayendra-Singh 4413d13d"
+  "13:31:38 STORY POSTED facebook@Vijayendra-Singh 4413d13d",
+  "14:00:56 READY 82f273d6 Disposable Plastic Fruit Fork (auto-approved)",
+  "14:01:00 POSTED facebook@Vinzap-Finds 82f273d6: 1428352113685678_122123329557501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796371272.7838423,
+  "facebook@Vinzap-Finds": 1796373056.2726731,
   "facebook@Vijayendra-Singh": 1796371272.7838423,
   "youtube": 1796367690.804281
  },
- "n": 995
+ "n": 996
 }
