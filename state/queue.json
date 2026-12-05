@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "c2a6e5f0",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Decorative Silver Serving Tray",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 99,
-    "was": 0,
-    "feats": [
-     "Elegant embossed floral design",
-     "Decorative lattice border adds",
-     "Rich silver finish for timeless"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Decorative Silver Serving Tray | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Decorative Silver Serving Tray"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nDecorative Silver Serving Tray\n✔ Elegant embossed floral design\n✔ Decorative lattice border adds\n✔ Rich silver finish for timeless\n\nOnly ₹99. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Decorative Silver Serving Tray",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796135625.5304878,
-     "id": "1428352113685678_122122540233501659",
-     "dry": false
-    }
-   },
-   "created": 1796135610.889532,
-   "after": 0,
-   "handle": "decorative-silver-serving-tray-elegant-round-floral-design",
-   "product_url": "https://www.vinzapstore.in/products/decorative-silver-serving-tray-elegant-round-floral-design",
-   "file": "c2a6e5f0.jpg",
-   "thumb": "c2a6e5f0.jpg"
-  },
-  {
    "id": "8652f57d",
    "status": "scheduled",
    "kind": "reel",
@@ -4583,12 +4533,60 @@
      "id": "1942816606687014"
     }
    }
+  },
+  {
+   "id": "bed5834d",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Apex Cozy Coffee Mug 450ml",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 499,
+    "was": 0,
+    "feats": [
+     "Lid sits over the top",
+     "Also keeps dust out when you step",
+     "450 ML holds a proper mug of chai"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Apex Cozy Coffee Mug 450ml | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Apex Cozy Coffee Mug 450ml"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nApex Cozy Coffee Mug 450ml\n✔ Lid sits over the top\n✔ Also keeps dust out when you step\n✔ 450 ML holds a proper mug of chai\n\nOnly ₹499. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #homeessentials",
+   "title": "Apex Cozy Coffee Mug 450ml",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796466656.12099,
+     "id": "1428352113685678_122123597517501659",
+     "dry": false
+    }
+   },
+   "created": 1796466641.5516005,
+   "after": 0,
+   "handle": "apex-cozy-coffee-mug-450-ml-with-lid-and-steel-rim-for-desk-use-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/apex-cozy-coffee-mug-450-ml-with-lid-and-steel-rim-for-desk-use-1-pc",
+   "file": "bed5834d.jpg",
+   "thumb": "bed5834d.jpg"
   }
  ],
- "last_post": 1796464880.7945323,
+ "last_post": 1796466656.12099,
  "log": [
-  "18:01:11 POSTED facebook@Vinzap-Finds 308c54e5: 1428352113685678_122122748577501659",
-  "18:01:16 POSTED facebook@Vijayendra-Singh 308c54e5: 1317760538089559_122135905065480728",
   "18:32:06 READY 71925e34 Silicone Cooking Spatula 18cm | Kitchen Gadgets (auto-approved)",
   "18:32:10 POSTED facebook@Vinzap-Finds 71925e34: 1137058135817531",
   "18:32:17 POSTED youtube 71925e34: rSGbFN4gF6Y",
@@ -4786,13 +4784,15 @@
   "15:31:20 READY 1dafeede Silicone Moisturizing Feet Socks Gel, 1 Pair | Home Essentials (auto-approved)",
   "15:31:24 POSTED facebook@Vinzap-Finds 1dafeede: 3573104646183607",
   "15:31:29 POSTED youtube 1dafeede: shL0FnMGhKg",
-  "15:31:37 STORY POSTED facebook@Vinzap-Finds 1dafeede"
+  "15:31:37 STORY POSTED facebook@Vinzap-Finds 1dafeede",
+  "16:00:56 READY bed5834d Apex Cozy Coffee Mug 450ml (auto-approved)",
+  "16:01:00 POSTED facebook@Vinzap-Finds bed5834d: 1428352113685678_122123597517501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796464880.7945323,
+  "facebook@Vinzap-Finds": 1796466656.12099,
   "facebook@Vijayendra-Singh": 1796463057.4849377,
   "youtube": 1796464880.7945323
  },
- "n": 1021
+ "n": 1022
 }
