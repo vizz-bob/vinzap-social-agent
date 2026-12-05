@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "c6fba045",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Burger Shape Double Layer Lunch Box 1000ml",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 299,
-    "was": 0,
-    "feats": [
-     "Bento Box with Burger Design is",
-     "The Cute hamburger shaped lunch",
-     "Its is made of food grade plastic"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Burger Shape Double Layer Lunch Box 1000ml | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Burger Shape Double Layer Lunch Box 1000ml"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nBurger Shape Double Layer Lunch Box 1000ml\n✔ Bento Box with Burger Design is\n✔ The Cute hamburger shaped lunch\n✔ Its is made of food grade plastic\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #lunchbox #tiffin #trendingshorts #kitchenhacks",
-   "title": "Burger Shape Double Layer Lunch Box 1000ml | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796130097.5662894,
-     "id": "2468251127045685",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796130097.5662894,
-     "id": "PaMq9seIzkQ",
-     "dry": false
-    }
-   },
-   "created": 1796130065.0427587,
-   "after": 0,
-   "handle": "5313-burger-shape-lunch-box-plastic-lunch-box-food-container-sets-double-layer-lunchbox-1000ml-with-2-spoon-applicable-to-kids-and-elementary-school-students",
-   "product_url": "https://www.vinzapstore.in/products/5313-burger-shape-lunch-box-plastic-lunch-box-food-container-sets-double-layer-lunchbox-1000ml-with-2-spoon-applicable-to-kids-and-elementary-school-students",
-   "file": "c6fba045.mp4",
-   "thumb": "c6fba045_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2097382940965937"
-    }
-   }
-  },
-  {
    "id": "eeb8435b",
    "status": "scheduled",
    "kind": "image",
@@ -4589,13 +4526,67 @@
    "product_url": "https://www.vinzapstore.in/products/supermom-stainless-steel-coconut-scraper-with-vacuum-base-1-pc",
    "file": "42fcf075.jpg",
    "thumb": "42fcf075.jpg"
+  },
+  {
+   "id": "9426a3fa",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Apex Everyday Plastic Glass Set of 6",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 429,
+    "was": 0,
+    "feats": [
+     "Break-Resistant Polycarbonate",
+     "Clear",
+     "Lightweight and Easy to Handle"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Apex Everyday Plastic Glass Set of 6 | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Apex Everyday Plastic Glass Set of 6"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nApex Everyday Plastic Glass Set of 6\n✔ Break-Resistant Polycarbonate\n✔ Clear\n✔ Lightweight and Easy to Handle\n\nOnly ₹429. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Apex Everyday Plastic Glass Set of 6 | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796461288.6216958,
+     "id": "1679962127242238",
+     "dry": false
+    }
+   },
+   "created": 1796461250.3495176,
+   "after": 0,
+   "handle": "apex-everyday-plastic-glass-set-6-pieces-lightweight-unbreakable",
+   "product_url": "https://www.vinzapstore.in/products/apex-everyday-plastic-glass-set-6-pieces-lightweight-unbreakable",
+   "file": "9426a3fa.mp4",
+   "thumb": "9426a3fa_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1754062812737267"
+    }
+   }
   }
  ],
- "last_post": 1796459463.5618556,
+ "last_post": 1796461288.6216958,
  "log": [
-  "16:31:35 POSTED facebook@Vinzap-Finds 9c75044e: 1806276394003326",
-  "16:31:39 POSTED facebook@Vijayendra-Singh 9c75044e: 2037941624315317",
-  "16:31:50 STORY POSTED facebook@Vinzap-Finds 9c75044e",
   "16:32:01 STORY POSTED facebook@Vijayendra-Singh 9c75044e",
   "17:01:00 READY eb2b3186 Unbreakable Plastic Drinking Glass (auto-approved)",
   "17:01:03 POSTED facebook@Vinzap-Finds eb2b3186: 1428352113685678_122122739649501659",
@@ -4792,13 +4783,16 @@
   "13:31:36 STORY POSTED facebook@Vinzap-Finds 0b7dda74",
   "13:31:43 STORY POSTED facebook@Vijayendra-Singh 0b7dda74",
   "14:01:03 READY 42fcf075 Stainless Steel Coconut Scraper (auto-approved)",
-  "14:01:07 POSTED facebook@Vinzap-Finds 42fcf075: 1428352113685678_122123568957501659"
+  "14:01:07 POSTED facebook@Vinzap-Finds 42fcf075: 1428352113685678_122123568957501659",
+  "14:31:28 READY 9426a3fa Apex Everyday Plastic Glass Set of 6 | Kitchen Gadgets (auto-approved)",
+  "14:31:33 POSTED facebook@Vinzap-Finds 9426a3fa: 1679962127242238",
+  "14:31:42 STORY POSTED facebook@Vinzap-Finds 9426a3fa"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796459463.5618556,
+  "facebook@Vinzap-Finds": 1796461288.6216958,
   "facebook@Vijayendra-Singh": 1796457678.259258,
   "youtube": 1796454121.7218459
  },
- "n": 1018
+ "n": 1019
 }
