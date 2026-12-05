@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "5d720fb6",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Natural Wood Chopping Board",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 459,
-    "was": 0,
-    "feats": [
-     "Wooden cutting board is made from",
-     "It is Ideal for chopping",
-     "Thick Bamboo that can withstand"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Natural Wood Chopping Board | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Natural Wood Chopping Board"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nNatural Wood Chopping Board\n✔ Wooden cutting board is made from\n✔ It is Ideal for chopping\n✔ Thick Bamboo that can withstand\n\nOnly ₹459. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Natural Wood Chopping Board",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796124675.8214278,
-     "id": "1428352113685678_122122506699501659",
-     "dry": false
-    }
-   },
-   "created": 1796124661.4103298,
-   "after": 0,
-   "handle": "2193-natural-wood-chopping-cutting-board-for-kitchen-vegetables-fruits-cheese-bpa-free",
-   "product_url": "https://www.vinzapstore.in/products/2193-natural-wood-chopping-cutting-board-for-kitchen-vegetables-fruits-cheese-bpa-free",
-   "file": "5d720fb6.jpg",
-   "thumb": "5d720fb6.jpg"
-  },
-  {
    "id": "a63de402",
    "status": "scheduled",
    "kind": "reel",
@@ -4587,12 +4537,60 @@
      "id": "1143564725221159"
     }
    }
+  },
+  {
+   "id": "fdc4a0ff",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Black Coffee Mug Custom Printed",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 432,
+    "was": 0,
+    "feats": [
+     "Material: glossy ceramic",
+     "Capacity: 11 oz",
+     "Clean black finish"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Black Coffee Mug Custom Printed | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Black Coffee Mug Custom Printed"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nBlack Coffee Mug Custom Printed\n✔ Material: glossy ceramic\n✔ Capacity: 11 oz\n✔ Clean black finish\n\nOnly ₹432. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #mug #giftideas #festivegifts #kitchenhacks #homeessentials",
+   "title": "Black Coffee Mug Custom Printed",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796455860.033628,
+     "id": "1428352113685678_122123559723501659",
+     "dry": false
+    }
+   },
+   "created": 1796455846.066737,
+   "after": 0,
+   "handle": "black-coffee-mug",
+   "product_url": "https://www.vinzapstore.in/products/black-coffee-mug",
+   "file": "fdc4a0ff.jpg",
+   "thumb": "fdc4a0ff.jpg"
   }
  ],
- "last_post": 1796454121.7218459,
+ "last_post": 1796455860.033628,
  "log": [
-  "15:02:03 POSTED facebook@Vinzap-Finds 3d9d9b0d: 1428352113685678_122122720101501659",
-  "15:02:05 POSTED facebook@Vijayendra-Singh 3d9d9b0d: 1317760538089559_122135830845480728",
   "15:31:29 READY e0e1902e Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks (auto-approved)",
   "15:31:35 POSTED facebook@Vinzap-Finds e0e1902e: 1483010960472131",
   "15:31:41 POSTED youtube e0e1902e: z0w2UBC0QpQ",
@@ -4790,13 +4788,15 @@
   "12:32:01 READY eb7cdc3f Collapsible Electric Kettle 600ml, Foldable | Kitchen Gadgets (auto-approved)",
   "12:32:06 POSTED facebook@Vinzap-Finds eb7cdc3f: 29248147668187957",
   "12:32:11 POSTED youtube eb7cdc3f: utyCkZhDcK4",
-  "12:32:20 STORY POSTED facebook@Vinzap-Finds eb7cdc3f"
+  "12:32:20 STORY POSTED facebook@Vinzap-Finds eb7cdc3f",
+  "13:01:00 READY fdc4a0ff Black Coffee Mug Custom Printed (auto-approved)",
+  "13:01:04 POSTED facebook@Vinzap-Finds fdc4a0ff: 1428352113685678_122123559723501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796454121.7218459,
+  "facebook@Vinzap-Finds": 1796455860.033628,
   "facebook@Vijayendra-Singh": 1796452258.0660634,
   "youtube": 1796454121.7218459
  },
- "n": 1015
+ "n": 1016
 }
