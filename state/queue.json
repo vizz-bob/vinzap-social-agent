@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "82f70d49",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Apex Smart 3 in 1 Fruit and Vegetable",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 329,
-    "was": 0,
-    "feats": [
-     "3-in-1 Functionality Wash",
-     "Food-Grade Plastic Construction",
-     "Perforated Colander Base Helps"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Apex Smart 3 in 1 Fruit and Vegetable | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Apex Smart 3 in 1 Fruit and Vegetable"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nApex Smart 3 in 1 Fruit and Vegetable\n✔ 3-in-1 Functionality Wash\n✔ Food-Grade Plastic Construction\n✔ Perforated Colander Base Helps\n\nOnly ₹329. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Apex Smart 3 in 1 Fruit and Vegetable",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796128343.078405,
-     "id": "1428352113685678_122122516185501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796128343.078405,
-     "id": "1317760538089559_122135505183480728",
-     "dry": false
-    }
-   },
-   "created": 1796128327.6915207,
-   "after": 0,
-   "handle": "apex-smart-basket-3in1-multiuse-fruit-and-vegetable-bowl-1-pc-mix-color",
-   "product_url": "https://www.vinzapstore.in/products/apex-smart-basket-3in1-multiuse-fruit-and-vegetable-bowl-1-pc-mix-color",
-   "file": "82f70d49.jpg",
-   "thumb": "82f70d49.jpg"
-  },
-  {
    "id": "c6fba045",
    "status": "scheduled",
    "kind": "reel",
@@ -4595,12 +4539,60 @@
      "id": "2091903694810480"
     }
    }
+  },
+  {
+   "id": "42fcf075",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Stainless Steel Coconut Scraper",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 579,
+    "was": 0,
+    "feats": [
+     "Stainless Steel Construction –",
+     "Vacuum Base for Stability –",
+     "Effortless Hand Operation –"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Stainless Steel Coconut Scraper | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Stainless Steel Coconut Scraper"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Coconut Scraper\n✔ Stainless Steel Construction –\n✔ Vacuum Base for Stability –\n✔ Effortless Hand Operation –\n\nOnly ₹579. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Stainless Steel Coconut Scraper",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796459463.5618556,
+     "id": "1428352113685678_122123568957501659",
+     "dry": false
+    }
+   },
+   "created": 1796459448.258455,
+   "after": 0,
+   "handle": "supermom-stainless-steel-coconut-scraper-with-vacuum-base-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/supermom-stainless-steel-coconut-scraper-with-vacuum-base-1-pc",
+   "file": "42fcf075.jpg",
+   "thumb": "42fcf075.jpg"
   }
  ],
- "last_post": 1796457678.259258,
+ "last_post": 1796459463.5618556,
  "log": [
-  "16:01:06 POSTED facebook@Vinzap-Finds 268ea849: 1428352113685678_122122729647501659",
-  "16:31:31 READY 9c75044e 3 in 1 Kids Cutlery Set | Home Decor Ideas (auto-approved)",
   "16:31:35 POSTED facebook@Vinzap-Finds 9c75044e: 1806276394003326",
   "16:31:39 POSTED facebook@Vijayendra-Singh 9c75044e: 2037941624315317",
   "16:31:50 STORY POSTED facebook@Vinzap-Finds 9c75044e",
@@ -4798,13 +4790,15 @@
   "13:31:24 POSTED facebook@Vinzap-Finds 0b7dda74: 3040850362933449",
   "13:31:29 POSTED facebook@Vijayendra-Singh 0b7dda74: 1426286917242647",
   "13:31:36 STORY POSTED facebook@Vinzap-Finds 0b7dda74",
-  "13:31:43 STORY POSTED facebook@Vijayendra-Singh 0b7dda74"
+  "13:31:43 STORY POSTED facebook@Vijayendra-Singh 0b7dda74",
+  "14:01:03 READY 42fcf075 Stainless Steel Coconut Scraper (auto-approved)",
+  "14:01:07 POSTED facebook@Vinzap-Finds 42fcf075: 1428352113685678_122123568957501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796457678.259258,
+  "facebook@Vinzap-Finds": 1796459463.5618556,
   "facebook@Vijayendra-Singh": 1796457678.259258,
   "youtube": 1796454121.7218459
  },
- "n": 1017
+ "n": 1018
 }
