@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "8652f57d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Kitchen Dishwashing Glove",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "Reusable design supports repeated",
-     "Mitten-style construction",
-     "Textured exterior supports secure"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Kitchen Dishwashing Glove | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Kitchen Dishwashing Glove"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nKitchen Dishwashing Glove\n✔ Reusable design supports repeated\n✔ Mitten-style construction\n✔ Textured exterior supports secure\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Kitchen Dishwashing Glove | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796137535.2481728,
-     "id": "3013408225661798",
-     "dry": false
-    }
-   },
-   "created": 1796137505.5814106,
-   "after": 0,
-   "handle": "kitchen-dishwashing-cleaning-glove-for-cooking-baking-and-household-tasks-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/kitchen-dishwashing-cleaning-glove-for-cooking-baking-and-household-tasks-1-pc",
-   "file": "8652f57d.mp4",
-   "thumb": "8652f57d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1042158252261031"
-    }
-   }
-  },
-  {
    "id": "57d47070",
    "status": "posted",
    "kind": "image",
@@ -4583,15 +4526,77 @@
    "product_url": "https://www.vinzapstore.in/products/apex-cozy-coffee-mug-450-ml-with-lid-and-steel-rim-for-desk-use-1-pc",
    "file": "bed5834d.jpg",
    "thumb": "bed5834d.jpg"
+  },
+  {
+   "id": "5b236598",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "5-in-1 Stainless Steel Grater and Slicer",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 399,
+    "was": 0,
+    "feats": [
+     "5-in-1 multifunctional grater",
+     "High-quality food-grade stainless",
+     "Sharp blades for smooth"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "5-in-1 Stainless Steel Grater and Slicer | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "5-in-1 Stainless Steel Grater and Slicer"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\n5-in-1 Stainless Steel Grater and Slicer\n✔ 5-in-1 multifunctional grater\n✔ High-quality food-grade stainless\n✔ Sharp blades for smooth\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "5-in-1 Stainless Steel Grater and Slicer | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796468485.2091277,
+     "id": "999370269463790",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796468485.2091277,
+     "id": "1155196916983810",
+     "dry": false
+    }
+   },
+   "created": 1796468457.1212559,
+   "after": 0,
+   "handle": "supermom-premium-5-in-1-stainless-steel-grater-and-slicer",
+   "product_url": "https://www.vinzapstore.in/products/supermom-premium-5-in-1-stainless-steel-grater-and-slicer",
+   "file": "5b236598.mp4",
+   "thumb": "5b236598_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4820428711513769"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "3122025784666822"
+    }
+   }
   }
  ],
- "last_post": 1796466656.12099,
+ "last_post": 1796468485.2091277,
  "log": [
-  "18:32:06 READY 71925e34 Silicone Cooking Spatula 18cm | Kitchen Gadgets (auto-approved)",
-  "18:32:10 POSTED facebook@Vinzap-Finds 71925e34: 1137058135817531",
-  "18:32:17 POSTED youtube 71925e34: rSGbFN4gF6Y",
-  "18:32:25 STORY POSTED facebook@Vinzap-Finds 71925e34",
-  "19:04:40 READY 92a1e416 Stainless Steel Ice Cream Spoon Set (auto-approved)",
   "19:04:45 POSTED facebook@Vinzap-Finds 92a1e416: 1428352113685678_122122763199501659",
   "19:31:29 READY c7f8dea6 Supermom Multipurpose Triangular Kitchen | Home Decor (auto-approved)",
   "19:31:35 POSTED facebook@Vinzap-Finds c7f8dea6: 3443562902501041",
@@ -4786,13 +4791,18 @@
   "15:31:29 POSTED youtube 1dafeede: shL0FnMGhKg",
   "15:31:37 STORY POSTED facebook@Vinzap-Finds 1dafeede",
   "16:00:56 READY bed5834d Apex Cozy Coffee Mug 450ml (auto-approved)",
-  "16:01:00 POSTED facebook@Vinzap-Finds bed5834d: 1428352113685678_122123597517501659"
+  "16:01:00 POSTED facebook@Vinzap-Finds bed5834d: 1428352113685678_122123597517501659",
+  "16:31:25 READY 5b236598 5-in-1 Stainless Steel Grater and Slicer | Kitchen Hacks (auto-approved)",
+  "16:31:29 POSTED facebook@Vinzap-Finds 5b236598: 999370269463790",
+  "16:31:34 POSTED facebook@Vijayendra-Singh 5b236598: 1155196916983810",
+  "16:31:41 STORY POSTED facebook@Vinzap-Finds 5b236598",
+  "16:31:49 STORY POSTED facebook@Vijayendra-Singh 5b236598"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796466656.12099,
-  "facebook@Vijayendra-Singh": 1796463057.4849377,
+  "facebook@Vinzap-Finds": 1796468485.2091277,
+  "facebook@Vijayendra-Singh": 1796468485.2091277,
   "youtube": 1796464880.7945323
  },
- "n": 1022
+ "n": 1023
 }
