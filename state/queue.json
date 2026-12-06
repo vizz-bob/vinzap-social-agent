@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "92a1e416",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Stainless Steel Ice Cream Spoon Set",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "Food-grade stainless steel: Safe",
-     "Deep dessert bowl: Ideal",
-     "Comfort grip: Well-balanced"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Stainless Steel Ice Cream Spoon Set | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Stainless Steel Ice Cream Spoon Set"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Ice Cream Spoon Set\n✔ Food-grade stainless steel: Safe\n✔ Deep dessert bowl: Ideal\n✔ Comfort grip: Well-balanced\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Stainless Steel Ice Cream Spoon Set",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796218480.0598361,
-     "id": "1428352113685678_122122763199501659",
-     "dry": false
-    }
-   },
-   "created": 1796218465.9100873,
-   "after": 0,
-   "handle": "stainless-steel-ice-cream-spoon-3-pc-set",
-   "product_url": "https://www.vinzapstore.in/products/stainless-steel-ice-cream-spoon-3-pc-set",
-   "file": "92a1e416.jpg",
-   "thumb": "92a1e416.jpg"
-  },
-  {
    "id": "c7f8dea6",
    "status": "scheduled",
    "kind": "reel",
@@ -4582,13 +4532,66 @@
      "id": "1545142210995539"
     }
    }
+  },
+  {
+   "id": "83c35378",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Mini Tabletop Dustbin 1200ml",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 239,
+    "was": 0,
+    "feats": [
+     "Modern & Space-Saving Design:",
+     "Durable & Sturdy Build: Made from",
+     "Versatile Usage: Suitable for home"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Mini Tabletop Dustbin 1200ml | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Mini Tabletop Dustbin 1200ml"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nMini Tabletop Dustbin 1200ml\n✔ Modern & Space-Saving Design:\n✔ Durable & Sturdy Build: Made from\n✔ Versatile Usage: Suitable for home\n\nOnly ₹239. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Mini Tabletop Dustbin 1200ml",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796549478.6784148,
+     "id": "1428352113685678_122123836221501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796549478.6784148,
+     "id": "1317760538089559_122137303173480728",
+     "dry": false
+    }
+   },
+   "created": 1796549464.4923906,
+   "after": 0,
+   "handle": "apex-mini-tabletop-dustbin-1-pc-1200-ml-mix-color",
+   "product_url": "https://www.vinzapstore.in/products/apex-mini-tabletop-dustbin-1-pc-1200-ml-mix-color",
+   "file": "83c35378.jpg",
+   "thumb": "83c35378.jpg"
   }
  ],
- "last_post": 1796547684.785081,
+ "last_post": 1796549478.6784148,
  "log": [
-  "16:32:19 STORY POSTED facebook@Vijayendra-Singh 4b0e0461",
-  "17:01:11 READY 3bf75e7a Transparent Water Bottle Set 1000ml (auto-approved)",
-  "17:01:14 POSTED facebook@Vinzap-Finds 3bf75e7a: 1428352113685678_122123023971501659",
   "17:31:26 READY ee497aa9 Insulated Tiffin Lunch Box Keeps Food Warm | Home Decor Ideas (auto-approved)",
   "17:31:32 POSTED facebook@Vinzap-Finds ee497aa9: 1857269365309056",
   "17:31:40 STORY POSTED facebook@Vinzap-Finds ee497aa9",
@@ -4785,13 +4788,16 @@
   "14:01:18 POSTED facebook@Vinzap-Finds b419b4d1: 1428352113685678_122123825301501659",
   "14:31:24 READY b75ea1dd Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks (auto-approved)",
   "14:31:29 POSTED facebook@Vinzap-Finds b75ea1dd: 1593876579435296",
-  "14:31:38 STORY POSTED facebook@Vinzap-Finds b75ea1dd"
+  "14:31:38 STORY POSTED facebook@Vinzap-Finds b75ea1dd",
+  "15:01:18 READY 83c35378 Mini Tabletop Dustbin 1200ml (auto-approved)",
+  "15:01:21 POSTED facebook@Vinzap-Finds 83c35378: 1428352113685678_122123836221501659",
+  "15:01:26 POSTED facebook@Vijayendra-Singh 83c35378: 1317760538089559_122137303173480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796547684.785081,
-  "facebook@Vijayendra-Singh": 1796544082.9571211,
-  "youtube": 1796540486.626017
+  "facebook@Vinzap-Finds": 1796549478.6784148,
+  "facebook@Vijayendra-Singh": 1796549478.6784148,
+  "youtube": 1796540066.626017
  },
- "n": 1041
+ "n": 1042
 }
