@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "c7f8dea6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Supermom Multipurpose Triangular Kitchen",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 599,
-    "was": 0,
-    "feats": [
-     "Multipurpose: vegetables",
-     "Evenly spaced drainage holes",
-     "Handle for a firm grip when"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Supermom Multipurpose Triangular Kitchen | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Supermom Multipurpose Triangular Kitchen"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nSupermom Multipurpose Triangular Kitchen\n✔ Multipurpose: vegetables\n✔ Evenly spaced drainage holes\n✔ Handle for a firm grip when\n\nOnly ₹599. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Supermom Multipurpose Triangular Kitchen | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796220089.5012822,
-     "id": "3443562902501041",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796220089.5012822,
-     "id": "1395942839104251",
-     "dry": false
-    }
-   },
-   "created": 1796220056.20889,
-   "after": 0,
-   "handle": "supermom-premium-multipurpose-triangular-kitchen-colander-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/supermom-premium-multipurpose-triangular-kitchen-colander-1-pc",
-   "file": "c7f8dea6.mp4",
-   "thumb": "c7f8dea6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2247184386218320"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1793572278542321"
-    }
-   }
-  },
-  {
    "id": "0d606fce",
    "status": "scheduled",
    "kind": "image",
@@ -4588,14 +4521,73 @@
    "product_url": "https://www.vinzapstore.in/products/apex-mini-tabletop-dustbin-1-pc-1200-ml-mix-color",
    "file": "83c35378.jpg",
    "thumb": "83c35378.jpg"
+  },
+  {
+   "id": "ec6e58ba",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Supermom Dual Tone Peeler",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 199,
+    "was": 0,
+    "feats": [
+     "Ultra-Sharp Stainless Steel Blade",
+     "Dual Tone Handle Design – Adds",
+     "Ergonomic & Non-Slip Handle –"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Supermom Dual Tone Peeler | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Supermom Dual Tone Peeler"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSupermom Dual Tone Peeler\n✔ Ultra-Sharp Stainless Steel Blade\n✔ Dual Tone Handle Design – Adds\n✔ Ergonomic & Non-Slip Handle –\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Supermom Dual Tone Peeler | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796551292.888161,
+     "id": "2078837042826851",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1796551292.888161,
+     "id": "u6aG85v5njc",
+     "dry": false
+    }
+   },
+   "created": 1796551254.6927965,
+   "after": 0,
+   "handle": "supermom-dual-tone-peeler-with-ultra-sharp-stainless-steel-blade-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/supermom-dual-tone-peeler-with-ultra-sharp-stainless-steel-blade-1-pc",
+   "file": "ec6e58ba.mp4",
+   "thumb": "ec6e58ba_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1718504493346857"
+    }
+   }
   }
  ],
- "last_post": 1796549478.6784148,
+ "last_post": 1796551292.888161,
  "log": [
-  "17:31:26 READY ee497aa9 Insulated Tiffin Lunch Box Keeps Food Warm | Home Decor Ideas (auto-approved)",
-  "17:31:32 POSTED facebook@Vinzap-Finds ee497aa9: 1857269365309056",
-  "17:31:40 STORY POSTED facebook@Vinzap-Finds ee497aa9",
-  "18:00:55 READY 82857107 Smiley Face Glass Water Bottle 400ml (auto-approved)",
   "18:00:58 POSTED facebook@Vinzap-Finds 82857107: 1428352113685678_122123037063501659",
   "18:01:01 POSTED facebook@Vijayendra-Singh 82857107: 1317760538089559_122136218109480728",
   "18:31:23 READY 31e4d4b3 Laundry Washing Balls Set of 4 Wash Without | Kitchen Organization (auto-approved)",
@@ -4791,13 +4783,17 @@
   "14:31:38 STORY POSTED facebook@Vinzap-Finds b75ea1dd",
   "15:01:18 READY 83c35378 Mini Tabletop Dustbin 1200ml (auto-approved)",
   "15:01:21 POSTED facebook@Vinzap-Finds 83c35378: 1428352113685678_122123836221501659",
-  "15:01:26 POSTED facebook@Vijayendra-Singh 83c35378: 1317760538089559_122137303173480728"
+  "15:01:26 POSTED facebook@Vijayendra-Singh 83c35378: 1317760538089559_122137303173480728",
+  "15:31:32 READY ec6e58ba Supermom Dual Tone Peeler | Kitchen Gadgets (auto-approved)",
+  "15:31:37 POSTED facebook@Vinzap-Finds ec6e58ba: 2078837042826851",
+  "15:31:43 POSTED youtube ec6e58ba: u6aG85v5njc",
+  "15:31:50 STORY POSTED facebook@Vinzap-Finds ec6e58ba"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796549478.6784148,
+  "facebook@Vinzap-Finds": 1796551292.888161,
   "facebook@Vijayendra-Singh": 1796549478.6784148,
-  "youtube": 1796540066.626017
+  "youtube": 1796551292.888161
  },
- "n": 1042
+ "n": 1043
 }
