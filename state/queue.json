@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "2e1a8bfc",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Unbreakable Plastic Mug",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "Durable unbreakable plastic",
-     "Elegant ribbed vertical design",
-     "Comfortable ergonomic handle"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Unbreakable Plastic Mug | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Unbreakable Plastic Mug"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nUnbreakable Plastic Mug\n✔ Durable unbreakable plastic\n✔ Elegant ribbed vertical design\n✔ Comfortable ergonomic handle\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #homedecorideas #trendingshorts",
-   "title": "Unbreakable Plastic Mug | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796227294.847635,
-     "id": "3414265892090682",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796227294.847635,
-     "id": "Q9ROVWTw8Yw",
-     "dry": false
-    }
-   },
-   "created": 1796227254.5792234,
-   "after": 0,
-   "handle": "unbreakable-plastic-drinking-mug-with-handle-for-coffee-tea-and-milk-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/unbreakable-plastic-drinking-mug-with-handle-for-coffee-tea-and-milk-1-pc",
-   "file": "2e1a8bfc.mp4",
-   "thumb": "2e1a8bfc_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2843069229422771"
-    }
-   }
-  },
-  {
    "id": "205320fa",
    "status": "scheduled",
    "kind": "image",
@@ -4590,13 +4527,67 @@
    "product_url": "https://www.vinzapstore.in/products/supermom-supermom-stainless-steel-carrot-grater-1-pc",
    "file": "784feee0.jpg",
    "thumb": "784feee0.jpg"
+  },
+  {
+   "id": "8c579110",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Round Ice Cube Tray",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 249,
+    "was": 0,
+    "feats": [
+     "1 Pc round ice cube tray with lid",
+     "Easy release design for quick ice",
+     "Lid prevents freezer smell"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Round Ice Cube Tray | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Round Ice Cube Tray"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nRound Ice Cube Tray\n✔ 1 Pc round ice cube tray with lid\n✔ Easy release design for quick ice\n✔ Lid prevents freezer smell\n\nOnly ₹249. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
+   "title": "Round Ice Cube Tray | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796558489.884537,
+     "id": "1442784297838814",
+     "dry": false
+    }
+   },
+   "created": 1796558452.0873613,
+   "after": 0,
+   "handle": "premium-round-ice-cube-tray-with-lid-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/premium-round-ice-cube-tray-with-lid-1-pc",
+   "file": "8c579110.mp4",
+   "thumb": "8c579110_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1497352288929821"
+    }
+   }
   }
  ],
- "last_post": 1796556662.152285,
+ "last_post": 1796558489.884537,
  "log": [
-  "19:32:07 POSTED facebook@Vinzap-Finds ef3beb31: 1778172889937835",
-  "19:32:11 POSTED facebook@Vijayendra-Singh ef3beb31: 1033219772382590",
-  "19:32:20 STORY POSTED facebook@Vinzap-Finds ef3beb31",
   "19:32:28 STORY POSTED facebook@Vijayendra-Singh ef3beb31",
   "20:01:00 READY 492e1a8d Frosted Glass Water Bottle 350ml (auto-approved)",
   "20:01:07 POSTED facebook@Vinzap-Finds 492e1a8d: 1428352113685678_122123097921501659",
@@ -4793,13 +4784,16 @@
   "16:31:45 STORY POSTED facebook@Vinzap-Finds f4137f32",
   "16:31:51 STORY POSTED facebook@Vijayendra-Singh f4137f32",
   "17:01:02 READY 784feee0 Supermom Stainless Steel Carrot Grater (auto-approved)",
-  "17:01:07 POSTED facebook@Vinzap-Finds 784feee0: 1428352113685678_122123855709501659"
+  "17:01:07 POSTED facebook@Vinzap-Finds 784feee0: 1428352113685678_122123855709501659",
+  "17:31:29 READY 8c579110 Round Ice Cube Tray | Trending Shorts (auto-approved)",
+  "17:31:34 POSTED facebook@Vinzap-Finds 8c579110: 1442784297838814",
+  "17:31:42 STORY POSTED facebook@Vinzap-Finds 8c579110"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796556662.152285,
+  "facebook@Vinzap-Finds": 1796558489.884537,
   "facebook@Vijayendra-Singh": 1796554891.020723,
   "youtube": 1796551292.888161
  },
- "n": 1046
+ "n": 1047
 }
