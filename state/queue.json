@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "b88d5a94",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ice Tray",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 259,
-    "was": 0,
-    "feats": [
-     "2-in-1 Compartment: Features",
-     "Durable Construction: Made from",
-     "Space-Saving Design: Ideal"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ice Tray | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ice Tray"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nIce Tray\n✔ 2-in-1 Compartment: Features\n✔ Durable Construction: Made from\n✔ Space-Saving Design: Ideal\n\nOnly ₹259. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homeessentials",
-   "title": "Ice Tray | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796212895.274205,
-     "id": "2106589576776182",
-     "dry": false
-    }
-   },
-   "created": 1796212857.401595,
-   "after": 0,
-   "handle": "supermom-frizzy-ice-tray-with-2-in-1-compartment-for-ice-cubes-and-storage-box-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/supermom-frizzy-ice-tray-with-2-in-1-compartment-for-ice-cubes-and-storage-box-1-pc",
-   "file": "b88d5a94.mp4",
-   "thumb": "b88d5a94_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2630125574076891"
-    }
-   }
-  },
-  {
    "id": "308c54e5",
    "status": "posted",
    "kind": "image",
@@ -4584,15 +4527,77 @@
    "product_url": "https://www.vinzapstore.in/products/5914-plastic-kitchen-knife-drawer-organizer-knife-stand-storage-for-your-kitchen-replace-your-knife-block-with-a-revolutionary-product-clear-your-counter-top-of-clutter-and-easily-identify-the-desired-knife-1pc",
    "file": "4a7634c5.jpg",
    "thumb": "4a7634c5.jpg"
+  },
+  {
+   "id": "01f36f11",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Popper Maker Machine",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 2559,
+    "was": 0,
+    "feats": [
+     "Customize you snack: melted",
+     "Make delicious popcorn",
+     "Material: The popping chamber is"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Popper Maker Machine | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Popper Maker Machine"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nElectric Popper Maker Machine\n✔ Customize you snack: melted\n✔ Make delicious popcorn\n✔ Material: The popping chamber is\n\nOnly ₹2559. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Popper Maker Machine | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796544082.9571211,
+     "id": "1162388179575851",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796544082.9571211,
+     "id": "2247538319179742",
+     "dry": false
+    }
+   },
+   "created": 1796544048.652661,
+   "after": 0,
+   "handle": "2432-popper-maker-machine-electric-snack-maker",
+   "product_url": "https://www.vinzapstore.in/products/2432-popper-maker-machine-electric-snack-maker",
+   "file": "01f36f11.mp4",
+   "thumb": "01f36f11_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1470226841226949"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1708519580905711"
+    }
+   }
   }
  ],
- "last_post": 1796542260.9424415,
+ "last_post": 1796544082.9571211,
  "log": [
-  "15:31:52 READY 32e07802 Collapsible Food Storage Container Set | Home Decor Ideas (auto-approved)",
-  "15:31:56 POSTED facebook@Vinzap-Finds 32e07802: 912934091840828",
-  "15:32:01 POSTED youtube 32e07802: vYgN8_2wG70",
-  "15:32:09 STORY POSTED facebook@Vinzap-Finds 32e07802",
-  "16:01:13 READY 2b318b39 Wall Mount WiFi Router Holder Shelf (auto-approved)",
   "16:01:18 POSTED facebook@Vinzap-Finds 2b318b39: 1428352113685678_122123014029501659",
   "16:31:54 READY 4b0e0461 Transparent Plastic Cup | Trending Shorts (auto-approved)",
   "16:31:59 POSTED facebook@Vinzap-Finds 4b0e0461: 1193842566549511",
@@ -4787,13 +4792,18 @@
   "12:31:36 POSTED youtube 1af92174: 4Cv9nYz1FWE",
   "12:31:48 STORY POSTED facebook@Vinzap-Finds 1af92174",
   "13:01:00 READY 4a7634c5 Plastic Knife Organizer Stand (auto-approved)",
-  "13:01:04 POSTED facebook@Vinzap-Finds 4a7634c5: 1428352113685678_122123817525501659"
+  "13:01:04 POSTED facebook@Vinzap-Finds 4a7634c5: 1428352113685678_122123817525501659",
+  "13:31:22 READY 01f36f11 Electric Popper Maker Machine | Home Decor Ideas (auto-approved)",
+  "13:31:27 POSTED facebook@Vinzap-Finds 01f36f11: 1162388179575851",
+  "13:31:32 POSTED facebook@Vijayendra-Singh 01f36f11: 2247538319179742",
+  "13:31:41 STORY POSTED facebook@Vinzap-Finds 01f36f11",
+  "13:31:49 STORY POSTED facebook@Vijayendra-Singh 01f36f11"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796542260.9424415,
-  "facebook@Vijayendra-Singh": 1796538667.8438835,
+  "facebook@Vinzap-Finds": 1796544082.9571211,
+  "facebook@Vijayendra-Singh": 1796544082.9571211,
   "youtube": 1796540486.626017
  },
- "n": 1038
+ "n": 1039
 }
