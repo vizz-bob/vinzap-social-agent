@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "1ec6cf1d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "3 Section Snack Serving Tray",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 599,
-    "was": 0,
-    "feats": [
-     "3-section design for separating",
-     "Individual lids to keep contents",
-     "Multipurpose use for snacks"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "3 Section Snack Serving Tray | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "3 Section Snack Serving Tray"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\n3 Section Snack Serving Tray\n✔ 3-section design for separating\n✔ Individual lids to keep contents\n✔ Multipurpose use for snacks\n\nOnly ₹599. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "3 Section Snack Serving Tray | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796223822.207131,
-     "id": "1628146505293032",
-     "dry": false
-    }
-   },
-   "created": 1796223782.5818653,
-   "after": 0,
-   "handle": "multipurpose-3-section-snack-serving-tray-with-lid-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/multipurpose-3-section-snack-serving-tray-with-lid-1-pc",
-   "file": "1ec6cf1d.mp4",
-   "thumb": "1ec6cf1d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1035433972954190"
-    }
-   }
-  },
-  {
    "id": "400ea686",
    "status": "posted",
    "kind": "image",
@@ -4586,15 +4529,77 @@
    "product_url": "https://www.vinzapstore.in/products/silicone-cooking-spatula-for-baking-1-pc-18-cm",
    "file": "b5ce0273.jpg",
    "thumb": "b5ce0273.jpg"
+  },
+  {
+   "id": "f4137f32",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Self Adhesive Wall Hooks Wooden Look",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 399,
+    "was": 0,
+    "feats": [
+     "Value pack of 18 hooks",
+     "Strong pre-applied sticky backing",
+     "No drilling"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Self Adhesive Wall Hooks Wooden Look | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Self Adhesive Wall Hooks Wooden Look"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSelf Adhesive Wall Hooks Wooden Look\n✔ Value pack of 18 hooks\n✔ Strong pre-applied sticky backing\n✔ No drilling\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #cooking #homedecor",
+   "title": "Self Adhesive Wall Hooks Wooden Look | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796554891.020723,
+     "id": "1694169505655642",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796554891.020723,
+     "id": "2694972180944394",
+     "dry": false
+    }
+   },
+   "created": 1796554853.0663147,
+   "after": 0,
+   "handle": "self-adhesive-wall-hooks-strong-sticky-wooden-look-hanger-no-drill-18-pc",
+   "product_url": "https://www.vinzapstore.in/products/self-adhesive-wall-hooks-strong-sticky-wooden-look-hanger-no-drill-18-pc",
+   "file": "f4137f32.mp4",
+   "thumb": "f4137f32_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1199500225748571"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1154577940656478"
+    }
+   }
   }
  ],
- "last_post": 1796553060.6078143,
+ "last_post": 1796554891.020723,
  "log": [
-  "18:31:23 READY 31e4d4b3 Laundry Washing Balls Set of 4 Wash Without | Kitchen Organization (auto-approved)",
-  "18:31:31 POSTED facebook@Vinzap-Finds 31e4d4b3: 1696634165390503",
-  "18:31:35 POSTED youtube 31e4d4b3: oKkD96DnusA",
-  "18:31:43 STORY POSTED facebook@Vinzap-Finds 31e4d4b3",
-  "19:01:11 READY accbad7e Professional Kitchen Knife Set (auto-approved)",
   "19:01:14 POSTED facebook@Vinzap-Finds accbad7e: 1428352113685678_122123077569501659",
   "19:32:01 READY ef3beb31 Supermom Multipurpose Transparent Basket | Home Essentials (auto-approved)",
   "19:32:07 POSTED facebook@Vinzap-Finds ef3beb31: 1778172889937835",
@@ -4789,13 +4794,18 @@
   "15:31:43 POSTED youtube ec6e58ba: u6aG85v5njc",
   "15:31:50 STORY POSTED facebook@Vinzap-Finds ec6e58ba",
   "16:01:00 READY b5ce0273 Silicone Cooking Spatula 18cm (auto-approved)",
-  "16:01:03 POSTED facebook@Vinzap-Finds b5ce0273: 1428352113685678_122123844393501659"
+  "16:01:03 POSTED facebook@Vinzap-Finds b5ce0273: 1428352113685678_122123844393501659",
+  "16:31:31 READY f4137f32 Self Adhesive Wall Hooks Wooden Look | Cooking (auto-approved)",
+  "16:31:35 POSTED facebook@Vinzap-Finds f4137f32: 1694169505655642",
+  "16:31:38 POSTED facebook@Vijayendra-Singh f4137f32: 2694972180944394",
+  "16:31:45 STORY POSTED facebook@Vinzap-Finds f4137f32",
+  "16:31:51 STORY POSTED facebook@Vijayendra-Singh f4137f32"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796553060.6078143,
-  "facebook@Vijayendra-Singh": 1796549478.6784148,
+  "facebook@Vinzap-Finds": 1796554891.020723,
+  "facebook@Vijayendra-Singh": 1796554891.020723,
   "youtube": 1796551292.888161
  },
- "n": 1044
+ "n": 1045
 }
