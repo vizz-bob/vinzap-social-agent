@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "accbad7e",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Professional Kitchen Knife Set",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 1509,
-    "was": 0,
-    "feats": [
-     "✅ 6-in-1 Multi-Purpose Set –",
-     "✅ Sharp Stainless Steel Blades –",
-     "✅ Non-Stick Yellow Blade Coating"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Professional Kitchen Knife Set | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Professional Kitchen Knife Set"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nProfessional Kitchen Knife Set\n✔ ✅ 6-in-1 Multi-Purpose Set –\n✔ ✅ Sharp Stainless Steel Blades –\n✔ ✅ Non-Stick Yellow Blade Coating\n\nOnly ₹1509. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Professional Kitchen Knife Set",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796304671.387897,
-     "id": "1428352113685678_122123077569501659",
-     "dry": false
-    }
-   },
-   "created": 1796304656.7413032,
-   "after": 0,
-   "handle": "6-pcs-professional-kitchen-knife-set-with-chef-knives-cleaver-peeler-scissors",
-   "product_url": "https://www.vinzapstore.in/products/6-pcs-professional-kitchen-knife-set-with-chef-knives-cleaver-peeler-scissors",
-   "file": "accbad7e.jpg",
-   "thumb": "accbad7e.jpg"
-  },
-  {
    "id": "ef3beb31",
    "status": "scheduled",
    "kind": "reel",
@@ -4580,13 +4530,66 @@
      "id": "1474653061466211"
     }
    }
+  },
+  {
+   "id": "3c6f1d88",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Manual Plastic Fruit and Vegetable Juicer",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 399,
+    "was": 0,
+    "feats": [
+     "All parts are easily detachable",
+     "Made from abs plastic.",
+     "Non-electrical. Easy to operate."
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Manual Plastic Fruit and Vegetable Juicer | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Manual Plastic Fruit and Vegetable Juicer"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nManual Plastic Fruit and Vegetable Juicer\n✔ All parts are easily detachable\n✔ Made from abs plastic.\n✔ Non-electrical. Easy to operate.\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
+   "title": "Manual Plastic Fruit and Vegetable Juicer",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796635864.2523315,
+     "id": "1428352113685678_122124181935501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796635864.2523315,
+     "id": "1317760538089559_122137641645480728",
+     "dry": false
+    }
+   },
+   "created": 1796635849.4688318,
+   "after": 0,
+   "handle": "manual-juicer-modern-plastic-fruit-and-vegetable-juicer-1-pc-bowl-not-included",
+   "product_url": "https://www.vinzapstore.in/products/manual-juicer-modern-plastic-fruit-and-vegetable-juicer-1-pc-bowl-not-included",
+   "file": "3c6f1d88.jpg",
+   "thumb": "3c6f1d88.jpg"
   }
  ],
- "last_post": 1796634085.9308486,
+ "last_post": 1796635864.2523315,
  "log": [
-  "16:32:06 STORY POSTED facebook@Vijayendra-Singh 9d79cedc",
-  "17:00:56 READY 4ba47a02 Chalkboard Sticker Labels (auto-approved)",
-  "17:01:01 POSTED facebook@Vinzap-Finds 4ba47a02: 1428352113685678_122123353443501659",
   "17:31:43 READY 99396662 Soap Dispensing Dishwand Scrubber Brush, | Kitchen Hacks (auto-approved)",
   "17:31:49 POSTED facebook@Vinzap-Finds 99396662: 1499787485352994",
   "17:32:01 STORY POSTED facebook@Vinzap-Finds 99396662",
@@ -4783,13 +4786,16 @@
   "14:01:01 POSTED facebook@Vinzap-Finds 46e7c2d5: 1428352113685678_122124172965501659",
   "14:31:25 READY c7c263e6 6 in 1 Premium Kitchen Knife Set | Kitchen Organization (auto-approved)",
   "14:31:30 POSTED facebook@Vinzap-Finds c7c263e6: 2517716998637917",
-  "14:31:39 STORY POSTED facebook@Vinzap-Finds c7c263e6"
+  "14:31:39 STORY POSTED facebook@Vinzap-Finds c7c263e6",
+  "15:01:04 READY 3c6f1d88 Manual Plastic Fruit and Vegetable Juicer (auto-approved)",
+  "15:01:08 POSTED facebook@Vinzap-Finds 3c6f1d88: 1428352113685678_122124181935501659",
+  "15:01:11 POSTED facebook@Vijayendra-Singh 3c6f1d88: 1317760538089559_122137641645480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796634085.9308486,
-  "facebook@Vijayendra-Singh": 1796630500.5173106,
-  "youtube": 1796626888.259854
+  "facebook@Vinzap-Finds": 1796635864.2523315,
+  "facebook@Vijayendra-Singh": 1796635864.2523315,
+  "youtube": 1796626468.259854
  },
- "n": 1063
+ "n": 1064
 }
