@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "3bf75e7a",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Transparent Water Bottle Set 1000ml",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 699,
-    "was": 0,
-    "feats": [
-     "Elegant textured design",
-     "Multipurpose use for water",
-     "Secure lid to help prevent leakage"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Transparent Water Bottle Set 1000ml | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Transparent Water Bottle Set 1000ml"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nTransparent Water Bottle Set 1000ml\n✔ Elegant textured design\n✔ Multipurpose use for water\n✔ Secure lid to help prevent leakage\n\nOnly ₹699. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #cooking #homedecor",
-   "title": "Transparent Water Bottle Set 1000ml",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796297471.718383,
-     "id": "1428352113685678_122123023971501659",
-     "dry": false
-    }
-   },
-   "created": 1796297457.3683095,
-   "after": 0,
-   "handle": "premium-designer-transparent-water-bottle-set-6-pc-set-1000-ml-approx",
-   "product_url": "https://www.vinzapstore.in/products/premium-designer-transparent-water-bottle-set-6-pc-set-1000-ml-approx",
-   "file": "3bf75e7a.jpg",
-   "thumb": "3bf75e7a.jpg"
-  },
-  {
    "id": "ee497aa9",
    "status": "scheduled",
    "kind": "reel",
@@ -4582,12 +4532,60 @@
      "id": "1053450251116371"
     }
    }
+  },
+  {
+   "id": "5f64fd7a",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Food Storage Container Set",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 299,
+    "was": 0,
+    "feats": [
+     "3-Piece Storage Set: Includes 3",
+     "Airtight Blue Lids: Snap-fit",
+     "Transparent Body: Easily identify"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Food Storage Container Set | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Food Storage Container Set"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nFood Storage Container Set\n✔ 3-Piece Storage Set: Includes 3\n✔ Airtight Blue Lids: Snap-fit\n✔ Transparent Body: Easily identify\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homedecorideas #trendingshorts",
+   "title": "Food Storage Container Set",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796628669.643439,
+     "id": "1428352113685678_122124156135501659",
+     "dry": false
+    }
+   },
+   "created": 1796628654.9585178,
+   "after": 0,
+   "handle": "apex-glory-food-storage-container-set-3-piece",
+   "product_url": "https://www.vinzapstore.in/products/apex-glory-food-storage-container-set-3-piece",
+   "file": "5f64fd7a.jpg",
+   "thumb": "5f64fd7a.jpg"
   }
  ],
- "last_post": 1796626888.259854,
+ "last_post": 1796628669.643439,
  "log": [
-  "15:01:45 POSTED facebook@Vinzap-Finds c0aeb12c: 1428352113685678_122123337627501659",
-  "15:01:50 POSTED facebook@Vijayendra-Singh c0aeb12c: 1317760538089559_122136482631480728",
   "15:31:28 READY c3e7f4d4 Supermom Creamy Dessert Bowl Set of 6 | Kitchen Organization (auto-approved)",
   "15:31:31 POSTED facebook@Vinzap-Finds c3e7f4d4: 1971844597529014",
   "15:31:36 POSTED youtube c3e7f4d4: b6n7BYwDupk",
@@ -4785,13 +4783,15 @@
   "12:31:28 READY 3378855c Snap Sink Dispenser Clear Pump Lotion Bottle | Home Decor (auto-approved)",
   "12:31:34 POSTED facebook@Vinzap-Finds 3378855c: 1624748762289921",
   "12:31:40 POSTED youtube 3378855c: 8LDbB7QS2ck",
-  "12:31:49 STORY POSTED facebook@Vinzap-Finds 3378855c"
+  "12:31:49 STORY POSTED facebook@Vinzap-Finds 3378855c",
+  "13:01:09 READY 5f64fd7a Food Storage Container Set (auto-approved)",
+  "13:01:12 POSTED facebook@Vinzap-Finds 5f64fd7a: 1428352113685678_122124156135501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796626888.259854,
+  "facebook@Vinzap-Finds": 1796628669.643439,
   "facebook@Vijayendra-Singh": 1796625061.7438233,
   "youtube": 1796626888.259854
  },
- "n": 1059
+ "n": 1060
 }
