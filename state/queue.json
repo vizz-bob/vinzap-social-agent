@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "4b0e0461",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Transparent Plastic Cup",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 299,
-    "was": 0,
-    "feats": [
-     "Transparent body lets you see",
-     "Comfortable side handle",
-     "Anti-slip grip band around"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Transparent Plastic Cup | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Transparent Plastic Cup"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nTransparent Plastic Cup\n✔ Transparent body lets you see\n✔ Comfortable side handle\n✔ Anti-slip grip band around\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #trendingshorts #kitchenhacks",
-   "title": "Transparent Plastic Cup | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796295714.6860993,
-     "id": "1193842566549511",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796295714.6860993,
-     "id": "1824027535498978",
-     "dry": false
-    }
-   },
-   "created": 1796295682.6859763,
-   "after": 0,
-   "handle": "transparent-plastic-cup-with-handle-reusable-water-tea-and-coffee-mug-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/transparent-plastic-cup-with-handle-reusable-water-tea-and-coffee-mug-1-pc",
-   "file": "4b0e0461.mp4",
-   "thumb": "4b0e0461_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2659896087850131"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1209033702075202"
-    }
-   }
-  },
-  {
    "id": "3bf75e7a",
    "status": "scheduled",
    "kind": "image",
@@ -4586,14 +4519,73 @@
    "product_url": "https://www.vinzapstore.in/products/premium-plastic-coffee-tea-cups-mug-with-handle-1-pc-with-color-box-mix-color",
    "file": "06995d65.jpg",
    "thumb": "06995d65.jpg"
+  },
+  {
+   "id": "3378855c",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Snap Sink Dispenser Clear Pump Lotion Bottle",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 299,
+    "was": 0,
+    "feats": [
+     "Clear body",
+     "Refillable and reusable pump",
+     "Works for soap"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Snap Sink Dispenser Clear Pump Lotion Bottle | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Snap Sink Dispenser Clear Pump Lotion Bottle"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSnap Sink Dispenser Clear Pump Lotion Bottle\n✔ Clear body\n✔ Refillable and reusable pump\n✔ Works for soap\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #homedecor #homedecorideas",
+   "title": "Snap Sink Dispenser Clear Pump Lotion Bottle | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796626888.259854,
+     "id": "1624748762289921",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1796626888.259854,
+     "id": "8LDbB7QS2ck",
+     "dry": false
+    }
+   },
+   "created": 1796626850.305141,
+   "after": 0,
+   "handle": "snap-sink-dispenser-plastic-clear-empty-pump-lotion-bottles-1-set",
+   "product_url": "https://www.vinzapstore.in/products/snap-sink-dispenser-plastic-clear-empty-pump-lotion-bottles-1-set",
+   "file": "3378855c.mp4",
+   "thumb": "3378855c_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1053450251116371"
+    }
+   }
   }
  ],
- "last_post": 1796625061.7438233,
+ "last_post": 1796626888.259854,
  "log": [
-  "14:31:30 READY 448fcb7f Stainless Steel Paring Knife | Kitchen Gadgets (auto-approved)",
-  "14:31:35 POSTED facebook@Vinzap-Finds 448fcb7f: 2182324986002680",
-  "14:31:43 STORY POSTED facebook@Vinzap-Finds 448fcb7f",
-  "15:01:40 READY c0aeb12c Stainless Steel Wire Skimmer (auto-approved)",
   "15:01:45 POSTED facebook@Vinzap-Finds c0aeb12c: 1428352113685678_122123337627501659",
   "15:01:50 POSTED facebook@Vijayendra-Singh c0aeb12c: 1317760538089559_122136482631480728",
   "15:31:28 READY c3e7f4d4 Supermom Creamy Dessert Bowl Set of 6 | Kitchen Organization (auto-approved)",
@@ -4789,13 +4781,17 @@
   "22:31:58 STORY POSTED facebook@Vijayendra-Singh ff82bf02",
   "12:01:01 READY 06995d65 Premium Plastic Tea and Coffee Cup Mug (auto-approved)",
   "12:01:05 POSTED facebook@Vinzap-Finds 06995d65: 1428352113685678_122124131223501659",
-  "12:01:10 POSTED facebook@Vijayendra-Singh 06995d65: 1317760538089559_122137586031480728"
+  "12:01:10 POSTED facebook@Vijayendra-Singh 06995d65: 1317760538089559_122137586031480728",
+  "12:31:28 READY 3378855c Snap Sink Dispenser Clear Pump Lotion Bottle | Home Decor (auto-approved)",
+  "12:31:34 POSTED facebook@Vinzap-Finds 3378855c: 1624748762289921",
+  "12:31:40 POSTED youtube 3378855c: 8LDbB7QS2ck",
+  "12:31:49 STORY POSTED facebook@Vinzap-Finds 3378855c"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796625061.7438233,
+  "facebook@Vinzap-Finds": 1796626888.259854,
   "facebook@Vijayendra-Singh": 1796625061.7438233,
-  "youtube": 1796572458.6868873
+  "youtube": 1796626888.259854
  },
- "n": 1058
+ "n": 1059
 }
