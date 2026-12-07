@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "425179fe",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Lemon Shape Silicone Ice Cube Tray, 8 Slots",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 199,
-    "was": 0,
-    "feats": [
-     "✅ Unique lemon wedge design – 8",
-     "✅ Made from BPA-free",
-     "✅ Flexible and easy-release"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Lemon Shape Silicone Ice Cube Tray, 8 Slots | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Lemon Shape Silicone Ice Cube Tray, 8 Slots"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nLemon Shape Silicone Ice Cube Tray, 8 Slots\n✔ ✅ Unique lemon wedge design – 8\n✔ ✅ Made from BPA-free\n✔ ✅ Flexible and easy-release\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Lemon Shape Silicone Ice Cube Tray, 8 Slots",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796369454.743333,
-     "id": "1428352113685678_122123317251501659",
-     "dry": false
-    }
-   },
-   "created": 1796369440.529289,
-   "after": 0,
-   "handle": "lemon-shape-flexible-silicone-ice-cube-tray-8-slot-round-ice-mold-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/lemon-shape-flexible-silicone-ice-cube-tray-8-slot-round-ice-mold-1-pc",
-   "file": "425179fe.jpg",
-   "thumb": "425179fe.jpg"
-  },
-  {
    "id": "4413d13d",
    "status": "scheduled",
    "kind": "reel",
@@ -4580,12 +4530,60 @@
      "id": "1190461847264081"
     }
    }
+  },
+  {
+   "id": "abf7dd87",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fancy Ice Tray",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 169,
+    "was": 0,
+    "feats": [
+     "Pack of 4 trays",
+     "Fun shapes for drinks",
+     "Fits household fridge freezers"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Fancy Ice Tray | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fancy Ice Tray"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nFancy Ice Tray\n✔ Pack of 4 trays\n✔ Fun shapes for drinks\n✔ Fits household fridge freezers\n\nOnly ₹169. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Fancy Ice Tray",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796653881.9436576,
+     "id": "1428352113685678_122124232185501659",
+     "dry": false
+    }
+   },
+   "created": 1796653867.7753344,
+   "after": 0,
+   "handle": "0784-4-pc-fancy-ice-tray-used-widely-in-all-kinds-of-household-places-while-making-ices-and-all-purposes",
+   "product_url": "https://www.vinzapstore.in/products/0784-4-pc-fancy-ice-tray-used-widely-in-all-kinds-of-household-places-while-making-ices-and-all-purposes",
+   "file": "abf7dd87.jpg",
+   "thumb": "abf7dd87.jpg"
   }
  ],
- "last_post": 1796652083.0119123,
+ "last_post": 1796653881.9436576,
  "log": [
-  "22:01:11 POSTED facebook@Vinzap-Finds 1c9333be: 1428352113685678_122123408469501659",
-  "22:31:23 READY 380b4336 Gas Stove Burner Stand, Stainless Steel Wok | Home Essentials (auto-approved)",
   "22:31:30 POSTED facebook@Vinzap-Finds 380b4336: 1689372642576155",
   "22:31:39 POSTED facebook@Vijayendra-Singh 380b4336: 2226876231512661",
   "22:31:50 STORY POSTED facebook@Vinzap-Finds 380b4336",
@@ -4783,13 +4781,15 @@
   "19:31:26 POSTED facebook@Vinzap-Finds 1a3fd376: 1697311715435914",
   "19:31:29 POSTED facebook@Vijayendra-Singh 1a3fd376: 1708777400762374",
   "19:31:38 STORY POSTED facebook@Vinzap-Finds 1a3fd376",
-  "19:31:49 STORY POSTED facebook@Vijayendra-Singh 1a3fd376"
+  "19:31:49 STORY POSTED facebook@Vijayendra-Singh 1a3fd376",
+  "20:01:21 READY abf7dd87 Fancy Ice Tray (auto-approved)",
+  "20:01:25 POSTED facebook@Vinzap-Finds abf7dd87: 1428352113685678_122124232185501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796652083.0119123,
+  "facebook@Vinzap-Finds": 1796653881.9436576,
   "facebook@Vijayendra-Singh": 1796652083.0119123,
   "youtube": 1796648486.6130598
  },
- "n": 1073
+ "n": 1074
 }
