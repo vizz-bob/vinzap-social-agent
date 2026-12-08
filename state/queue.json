@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "d8b801ba",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Stainless Steel Apple Cutter and Slicer,",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 199,
-    "was": 0,
-    "feats": [
-     "Sharp and efficient slicing",
-     "Built-in core remover for easy",
-     "Creates evenly sized slices"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Stainless Steel Apple Cutter and Slicer, | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Stainless Steel Apple Cutter and Slicer,"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Apple Cutter and Slicer,\n✔ Sharp and efficient slicing\n✔ Built-in core remover for easy\n✔ Creates evenly sized slices\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Stainless Steel Apple Cutter and Slicer,",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796452258.0660634,
-     "id": "1428352113685678_122123549295501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796452258.0660634,
-     "id": "1317760538089559_122136862767480728",
-     "dry": false
-    }
-   },
-   "created": 1796452242.6121707,
-   "after": 0,
-   "handle": "heavy-duty-stainless-steel-apple-cutter-slicer-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/heavy-duty-stainless-steel-apple-cutter-slicer-1-pc",
-   "file": "d8b801ba.jpg",
-   "thumb": "d8b801ba.jpg"
-  },
-  {
    "id": "eb7cdc3f",
    "status": "scheduled",
    "kind": "reel",
@@ -4576,12 +4520,60 @@
      "id": "1475008674113636"
     }
    }
+  },
+  {
+   "id": "13376224",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Supermom Multipurpose Triangular Kitchen",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 599,
+    "was": 0,
+    "feats": [
+     "Multipurpose: vegetables",
+     "Evenly spaced drainage holes",
+     "Handle for a firm grip when"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Supermom Multipurpose Triangular Kitchen | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Supermom Multipurpose Triangular Kitchen"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSupermom Multipurpose Triangular Kitchen\n✔ Multipurpose: vegetables\n✔ Evenly spaced drainage holes\n✔ Handle for a firm grip when\n\nOnly ₹599. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Supermom Multipurpose Triangular Kitchen",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796736674.472554,
+     "id": "1428352113685678_122124479223501659",
+     "dry": false
+    }
+   },
+   "created": 1796736659.344904,
+   "after": 0,
+   "handle": "supermom-premium-multipurpose-triangular-kitchen-colander-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/supermom-premium-multipurpose-triangular-kitchen-colander-1-pc",
+   "file": "13376224.jpg",
+   "thumb": "13376224.jpg"
   }
  ],
- "last_post": 1796734896.953498,
+ "last_post": 1796736674.472554,
  "log": [
-  "21:01:10 POSTED facebook@Vinzap-Finds e44e8931: 1428352113685678_122123653869501659",
-  "21:01:14 POSTED facebook@Vijayendra-Singh e44e8931: 1317760538089559_122137024329480728",
   "21:31:24 READY e14e16e3 Food Grade Cling Wrap Bags,  300x300mm | Home Decor (auto-approved)",
   "21:31:28 POSTED facebook@Vinzap-Finds e14e16e3: 2246945796240265",
   "21:31:33 POSTED youtube e14e16e3: eQYLOv5nfYo",
@@ -4779,13 +4771,15 @@
   "18:31:36 READY c463f794 Apex Compact Coffee Mug 300ml | Home Essentials (auto-approved)",
   "18:31:43 POSTED facebook@Vinzap-Finds c463f794: 3719421498212798",
   "18:31:56 POSTED youtube c463f794: kX1Q6PEPb2s",
-  "18:32:05 STORY POSTED facebook@Vinzap-Finds c463f794"
+  "18:32:05 STORY POSTED facebook@Vinzap-Finds c463f794",
+  "19:01:14 READY 13376224 Supermom Multipurpose Triangular Kitchen (auto-approved)",
+  "19:01:18 POSTED facebook@Vinzap-Finds 13376224: 1428352113685678_122124479223501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796734896.953498,
+  "facebook@Vinzap-Finds": 1796736674.472554,
   "facebook@Vijayendra-Singh": 1796733057.3943396,
   "youtube": 1796734896.953498
  },
- "n": 1093
+ "n": 1094
 }
