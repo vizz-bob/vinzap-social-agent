@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "fdc4a0ff",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Black Coffee Mug Custom Printed",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 432,
-    "was": 0,
-    "feats": [
-     "Material: glossy ceramic",
-     "Capacity: 11 oz",
-     "Clean black finish"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Black Coffee Mug Custom Printed | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Black Coffee Mug Custom Printed"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nBlack Coffee Mug Custom Printed\n✔ Material: glossy ceramic\n✔ Capacity: 11 oz\n✔ Clean black finish\n\nOnly ₹432. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #mug #giftideas #festivegifts #kitchenhacks #homeessentials",
-   "title": "Black Coffee Mug Custom Printed",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796455860.033628,
-     "id": "1428352113685678_122123559723501659",
-     "dry": false
-    }
-   },
-   "created": 1796455846.066737,
-   "after": 0,
-   "handle": "black-coffee-mug",
-   "product_url": "https://www.vinzapstore.in/products/black-coffee-mug",
-   "file": "fdc4a0ff.jpg",
-   "thumb": "fdc4a0ff.jpg"
-  },
-  {
    "id": "0b7dda74",
    "status": "scheduled",
    "kind": "reel",
@@ -4572,12 +4522,60 @@
      "id": "3356096104578675"
     }
    }
+  },
+  {
+   "id": "f47f4d80",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Decorative Silver Serving Tray",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 99,
+    "was": 0,
+    "feats": [
+     "Elegant embossed floral design",
+     "Decorative lattice border adds",
+     "Rich silver finish for timeless"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Decorative Silver Serving Tray | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Decorative Silver Serving Tray"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nDecorative Silver Serving Tray\n✔ Elegant embossed floral design\n✔ Decorative lattice border adds\n✔ Rich silver finish for timeless\n\nOnly ₹99. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Decorative Silver Serving Tray",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796740258.2584016,
+     "id": "1428352113685678_122124490251501659",
+     "dry": false
+    }
+   },
+   "created": 1796740243.2017274,
+   "after": 0,
+   "handle": "decorative-silver-serving-tray-elegant-round-floral-design",
+   "product_url": "https://www.vinzapstore.in/products/decorative-silver-serving-tray-elegant-round-floral-design",
+   "file": "f47f4d80.jpg",
+   "thumb": "f47f4d80.jpg"
   }
  ],
- "last_post": 1796738492.369067,
+ "last_post": 1796740258.2584016,
  "log": [
-  "22:01:02 POSTED facebook@Vinzap-Finds ab4414c4: 1428352113685678_122123667273501659",
-  "22:31:57 READY ba97e530 Pet Hair and Lint Remover Brush 2 in 1 | Home Decor Ideas (auto-approved)",
   "22:32:02 POSTED facebook@Vinzap-Finds ba97e530: 1045046521949284",
   "22:32:07 POSTED facebook@Vijayendra-Singh ba97e530: 1506652208015612",
   "22:32:17 STORY POSTED facebook@Vinzap-Finds ba97e530",
@@ -4775,13 +4773,15 @@
   "19:31:38 POSTED facebook@Vinzap-Finds c16bbc50: 2227482964786141",
   "19:31:43 POSTED facebook@Vijayendra-Singh c16bbc50: 1634177071268195",
   "19:31:52 STORY POSTED facebook@Vinzap-Finds c16bbc50",
-  "19:32:00 STORY POSTED facebook@Vijayendra-Singh c16bbc50"
+  "19:32:00 STORY POSTED facebook@Vijayendra-Singh c16bbc50",
+  "20:00:58 READY f47f4d80 Decorative Silver Serving Tray (auto-approved)",
+  "20:01:02 POSTED facebook@Vinzap-Finds f47f4d80: 1428352113685678_122124490251501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796738492.369067,
+  "facebook@Vinzap-Finds": 1796740258.2584016,
   "facebook@Vijayendra-Singh": 1796738492.369067,
   "youtube": 1796734896.953498
  },
- "n": 1095
+ "n": 1096
 }
