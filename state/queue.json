@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "2376db48",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Apex Ovel Manual Chilli and Dry Fruit",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 329,
-    "was": 0,
-    "feats": [
-     "High-Performance Stainless Steel",
-     "Durable Virgin Plastic Body:",
-     "Manual Hand Crank Design:"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Apex Ovel Manual Chilli and Dry Fruit | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Apex Ovel Manual Chilli and Dry Fruit"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nApex Ovel Manual Chilli and Dry Fruit\n✔ High-Performance Stainless Steel\n✔ Durable Virgin Plastic Body:\n✔ Manual Hand Crank Design:\n\nOnly ₹329. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Apex Ovel Manual Chilli and Dry Fruit",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796394663.8056903,
-     "id": "1428352113685678_122123389131501659",
-     "dry": false
-    }
-   },
-   "created": 1796394648.6128068,
-   "after": 0,
-   "handle": "apex-ovel-manual-chilly-dry-fruit-cutter-grinder",
-   "product_url": "https://www.vinzapstore.in/products/apex-ovel-manual-chilly-dry-fruit-cutter-grinder",
-   "file": "2376db48.jpg",
-   "thumb": "2376db48.jpg"
-  },
-  {
    "id": "18658c2d",
    "status": "scheduled",
    "kind": "reel",
@@ -4580,12 +4530,58 @@
      "id": "2038896113733482"
     }
    }
+  },
+  {
+   "id": "e786f77b",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Supermom Premium Curve Garlic Press Crusher",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 199,
+    "was": 0,
+    "feats": [
+     "Supermom Premium Curve Garlic"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Supermom Premium Curve Garlic Press Crusher | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Supermom Premium Curve Garlic Press Crusher"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nSupermom Premium Curve Garlic Press Crusher\n✔ Supermom Premium Curve Garlic\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Supermom Premium Curve Garlic Press Crusher",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796725863.4427583,
+     "id": "1428352113685678_122124450297501659",
+     "dry": false
+    }
+   },
+   "created": 1796725848.9535034,
+   "after": 0,
+   "handle": "supermom-premium-curve-garlic-press-crusher-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/supermom-premium-curve-garlic-press-crusher-1-pc",
+   "file": "e786f77b.jpg",
+   "thumb": "e786f77b.jpg"
   }
  ],
- "last_post": 1796724085.5982172,
+ "last_post": 1796725863.4427583,
  "log": [
-  "18:01:03 POSTED facebook@Vinzap-Finds d43245ee: 1428352113685678_122123618697501659",
-  "18:01:07 POSTED facebook@Vijayendra-Singh d43245ee: 1317760538089559_122136972363480728",
   "18:31:24 READY 7abe0622 Portable Foldable Rotating Clothes Hanger | Trending Shorts (auto-approved)",
   "18:31:28 POSTED facebook@Vinzap-Finds 7abe0622: 1920229672547262",
   "18:31:33 POSTED youtube 7abe0622: snrKUZuBngY",
@@ -4783,13 +4779,15 @@
   "15:31:25 READY 9d21056b Plastic Squeeze Sauce Bottle | Kitchen Hacks (auto-approved)",
   "15:31:31 POSTED facebook@Vinzap-Finds 9d21056b: 1695172338672687",
   "15:31:39 POSTED youtube 9d21056b: 7jOj4zl3AQs",
-  "15:31:48 STORY POSTED facebook@Vinzap-Finds 9d21056b"
+  "15:31:48 STORY POSTED facebook@Vinzap-Finds 9d21056b",
+  "16:01:03 READY e786f77b Supermom Premium Curve Garlic Press Crusher (auto-approved)",
+  "16:01:08 POSTED facebook@Vinzap-Finds e786f77b: 1428352113685678_122124450297501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796724085.5982172,
+  "facebook@Vinzap-Finds": 1796725863.4427583,
   "facebook@Vijayendra-Singh": 1796722259.4728734,
   "youtube": 1796724085.5982172
  },
- "n": 1087
+ "n": 1088
 }
