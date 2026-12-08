@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "4ba47a02",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Chalkboard Sticker Labels",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 199,
-    "was": 0,
-    "feats": [
-     "Decorative fancy shape chalkboard",
-     "Write",
-     "Strong self adhesive backing"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Chalkboard Sticker Labels | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Chalkboard Sticker Labels"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nChalkboard Sticker Labels\n✔ Decorative fancy shape chalkboard\n✔ Write\n✔ Strong self adhesive backing\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #cooking #homedecor",
-   "title": "Chalkboard Sticker Labels",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796383856.6173966,
-     "id": "1428352113685678_122123353443501659",
-     "dry": false
-    }
-   },
-   "created": 1796383841.3144536,
-   "after": 0,
-   "handle": "fancy-shape-chalkboard-sticker-labels-with-marker-pen-jar-labels-1-set",
-   "product_url": "https://www.vinzapstore.in/products/fancy-shape-chalkboard-sticker-labels-with-marker-pen-jar-labels-1-set",
-   "file": "4ba47a02.jpg",
-   "thumb": "4ba47a02.jpg"
-  },
-  {
    "id": "99396662",
    "status": "scheduled",
    "kind": "reel",
@@ -4580,12 +4530,60 @@
      "id": "1638509687957079"
     }
    }
+  },
+  {
+   "id": "6a2916c7",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Apex Power-X Hand-Pull Vegetable Chopper",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 399,
+    "was": 0,
+    "feats": [
+     "500ML Capacity: Perfect",
+     "Triple Stainless Steel Blades:",
+     "Patented Pull-Cord Mechanism:"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Apex Power-X Hand-Pull Vegetable Chopper | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Apex Power-X Hand-Pull Vegetable Chopper"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nApex Power-X Hand-Pull Vegetable Chopper\n✔ 500ML Capacity: Perfect\n✔ Triple Stainless Steel Blades:\n✔ Patented Pull-Cord Mechanism:\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Apex Power-X Hand-Pull Vegetable Chopper",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796715057.9038417,
+     "id": "1428352113685678_122124412215501659",
+     "dry": false
+    }
+   },
+   "created": 1796715043.603098,
+   "after": 0,
+   "handle": "apex-power-x-triple-stainless-steel-blades-and-hand-pull-vegetable-chopper-500ml",
+   "product_url": "https://www.vinzapstore.in/products/apex-power-x-triple-stainless-steel-blades-and-hand-pull-vegetable-chopper-500ml",
+   "file": "6a2916c7.jpg",
+   "thumb": "6a2916c7.jpg"
   }
  ],
- "last_post": 1796713280.3758748,
+ "last_post": 1796715057.9038417,
  "log": [
-  "15:01:00 POSTED facebook@Vinzap-Finds c58dccb2: 1428352113685678_122123583189501659",
-  "15:01:04 POSTED facebook@Vijayendra-Singh c58dccb2: 1317760538089559_122136911199480728",
   "15:31:20 READY 1dafeede Silicone Moisturizing Feet Socks Gel, 1 Pair | Home Essentials (auto-approved)",
   "15:31:24 POSTED facebook@Vinzap-Finds 1dafeede: 3573104646183607",
   "15:31:29 POSTED youtube 1dafeede: shL0FnMGhKg",
@@ -4783,13 +4781,15 @@
   "12:31:20 READY 3fd6647b Wooden Mouse Rat Trap | Cooking (auto-approved)",
   "12:31:26 POSTED facebook@Vinzap-Finds 3fd6647b: 2348478945996693",
   "12:31:31 POSTED youtube 3fd6647b: PAXt3oKgdH8",
-  "12:31:41 STORY POSTED facebook@Vinzap-Finds 3fd6647b"
+  "12:31:41 STORY POSTED facebook@Vinzap-Finds 3fd6647b",
+  "13:00:57 READY 6a2916c7 Apex Power-X Hand-Pull Vegetable Chopper (auto-approved)",
+  "13:01:02 POSTED facebook@Vinzap-Finds 6a2916c7: 1428352113685678_122124412215501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796713280.3758748,
+  "facebook@Vinzap-Finds": 1796715057.9038417,
   "facebook@Vijayendra-Singh": 1796711457.3244765,
   "youtube": 1796713280.3758748
  },
- "n": 1081
+ "n": 1082
 }
