@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "a22318ff",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Kids Tumbler 900ml",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 349,
-    "was": 0,
-    "feats": [
-     "Large 900ml capacity holds plenty",
-     "Comes with a secure flip lid",
-     "Comfortable side handle gives"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Kids Tumbler 900ml | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Kids Tumbler 900ml"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nKids Tumbler 900ml\n✔ Large 900ml capacity holds plenty\n✔ Comes with a secure flip lid\n✔ Comfortable side handle gives\n\nOnly ₹349. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #homedecor #homedecorideas",
-   "title": "Kids Tumbler 900ml | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796400099.078477,
-     "id": "4520358258204330",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796400099.078477,
-     "id": "pRzUO2tnSuM",
-     "dry": false
-    }
-   },
-   "created": 1796400058.9089503,
-   "after": 0,
-   "handle": "kids-tumbler-900ml-with-handle-lid-and-straw-ribbed-water-sipper-cup-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/kids-tumbler-900ml-with-handle-lid-and-straw-ribbed-water-sipper-cup-1-pc",
-   "file": "a22318ff.mp4",
-   "thumb": "a22318ff_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1464646690068036"
-    }
-   }
-  },
-  {
    "id": "1c9333be",
    "status": "scheduled",
    "kind": "image",
@@ -4582,13 +4519,65 @@
    "product_url": "https://www.vinzapstore.in/products/metal-sink-drain-mesh-strainer-filter-basket-food-catcher-for-kitchen-1-pc",
    "file": "73f16f7b.jpg",
    "thumb": "73f16f7b.jpg"
+  },
+  {
+   "id": "db29d32e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Stainless Steel Vegetable Grater",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 229,
+    "was": 0,
+    "feats": [
+     "Apex Premium Stainless Steel"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Stainless Steel Vegetable Grater | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Stainless Steel Vegetable Grater"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Vegetable Grater\n✔ Apex Premium Stainless Steel\n\nOnly ₹229. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Stainless Steel Vegetable Grater | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796731323.7474132,
+     "id": "1679143270610874",
+     "dry": false
+    }
+   },
+   "created": 1796731292.4588354,
+   "after": 0,
+   "handle": "apex-premium-stainless-steel-vegetable-grater-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/apex-premium-stainless-steel-vegetable-grater-1-pc",
+   "file": "db29d32e.mp4",
+   "thumb": "db29d32e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1732413022010001"
+    }
+   }
   }
  ],
- "last_post": 1796729461.261369,
+ "last_post": 1796731323.7474132,
  "log": [
-  "19:31:25 POSTED facebook@Vinzap-Finds 9b11a2d2: 3252843491576349",
-  "19:31:30 POSTED facebook@Vijayendra-Singh 9b11a2d2: 1147162301694739",
-  "19:31:39 STORY POSTED facebook@Vinzap-Finds 9b11a2d2",
   "19:31:48 STORY POSTED facebook@Vijayendra-Singh 9b11a2d2",
   "20:00:57 READY 103f425c Oil and Juice Pourer Dispenser Bottle 1000ml (auto-approved)",
   "20:01:01 POSTED facebook@Vinzap-Finds 103f425c: 1428352113685678_122123642787501659",
@@ -4785,13 +4774,16 @@
   "16:31:56 STORY POSTED facebook@Vinzap-Finds 000dc3c6",
   "16:32:05 STORY POSTED facebook@Vijayendra-Singh 000dc3c6",
   "17:01:01 READY 73f16f7b Metal Sink Drain Mesh Strainer Basket (auto-approved)",
-  "17:01:05 POSTED facebook@Vinzap-Finds 73f16f7b: 1428352113685678_122124457227501659"
+  "17:01:05 POSTED facebook@Vinzap-Finds 73f16f7b: 1428352113685678_122124457227501659",
+  "17:32:03 READY db29d32e Stainless Steel Vegetable Grater | Home Essentials (auto-approved)",
+  "17:32:08 POSTED facebook@Vinzap-Finds db29d32e: 1679143270610874",
+  "17:32:17 STORY POSTED facebook@Vinzap-Finds db29d32e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796729461.261369,
+  "facebook@Vinzap-Finds": 1796731323.7474132,
   "facebook@Vijayendra-Singh": 1796727695.8275285,
   "youtube": 1796724085.5982172
  },
- "n": 1090
+ "n": 1091
 }
