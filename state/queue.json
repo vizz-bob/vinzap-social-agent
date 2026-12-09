@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "b75ea1dd",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Soft Cleaning Towel 28x28cm",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "Size: 28 x 28 cm",
-     "Dense microfiber pile that",
-     "Lint-free"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Soft Cleaning Towel 28x28cm"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nMicrofiber Soft Cleaning Towel 28x28cm\n✔ Size: 28 x 28 cm\n✔ Dense microfiber pile that\n✔ Lint-free\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #kitchenhacks #homeessentials",
-   "title": "Microfiber Soft Cleaning Towel 28x28cm | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796547684.785081,
-     "id": "1593876579435296",
-     "dry": false
-    }
-   },
-   "created": 1796547650.4935913,
-   "after": 0,
-   "handle": "microfiber-soft-cleaning-towel-absorbent-kitchen-wipe-cloth-28x28-cm-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/microfiber-soft-cleaning-towel-absorbent-kitchen-wipe-cloth-28x28-cm-1-pc",
-   "file": "b75ea1dd.mp4",
-   "thumb": "b75ea1dd_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1545142210995539"
-    }
-   }
-  },
-  {
    "id": "83c35378",
    "status": "posted",
    "kind": "image",
@@ -4575,14 +4518,73 @@
    "product_url": "https://www.vinzapstore.in/products/collapsible-travel-electric-kettle-600ml-foldable-silicone-water-boiler-1-pc",
    "file": "c044c2bb.jpg",
    "thumb": "c044c2bb.jpg"
+  },
+  {
+   "id": "ae4280b9",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Disposable Small Plastic Gloves",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 199,
+    "was": 0,
+    "feats": [
+     "100 disposable gloves per pack",
+     "size for a comfortable fit",
+     "Transparent design for easy"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Disposable Small Plastic Gloves | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Disposable Small Plastic Gloves"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nDisposable Small Plastic Gloves\n✔ 100 disposable gloves per pack\n✔ size for a comfortable fit\n✔ Transparent design for easy\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #homedecor #homedecorideas",
+   "title": "Disposable Small Plastic Gloves | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796832095.6120965,
+     "id": "2092171391483297",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1796832095.6120965,
+     "id": "A6xtaQPhziE",
+     "dry": false
+    }
+   },
+   "created": 1796832055.8413582,
+   "after": 0,
+   "handle": "disposable-small-plastic-gloves-100-pc-1",
+   "product_url": "https://www.vinzapstore.in/products/disposable-small-plastic-gloves-100-pc-1",
+   "file": "ae4280b9.mp4",
+   "thumb": "ae4280b9_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1869925494025646"
+    }
+   }
   }
  ],
- "last_post": 1796830368.076187,
+ "last_post": 1796832095.6120965,
  "log": [
-  "12:01:10 POSTED facebook@Vijayendra-Singh 06995d65: 1317760538089559_122137586031480728",
-  "12:31:28 READY 3378855c Snap Sink Dispenser Clear Pump Lotion Bottle | Home Decor (auto-approved)",
-  "12:31:34 POSTED facebook@Vinzap-Finds 3378855c: 1624748762289921",
-  "12:31:40 POSTED youtube 3378855c: 8LDbB7QS2ck",
   "12:31:49 STORY POSTED facebook@Vinzap-Finds 3378855c",
   "13:01:09 READY 5f64fd7a Food Storage Container Set (auto-approved)",
   "13:01:12 POSTED facebook@Vinzap-Finds 5f64fd7a: 1428352113685678_122124156135501659",
@@ -4778,13 +4780,17 @@
   "20:31:45 STORY POSTED facebook@Vinzap-Finds 0b4a6d08",
   "21:02:48 READY c044c2bb Collapsible Electric Kettle 600ml, Foldable (auto-approved)",
   "21:02:52 POSTED facebook@Vinzap-Finds c044c2bb: 1428352113685678_122124728907501659",
-  "21:02:56 POSTED facebook@Vijayendra-Singh c044c2bb: 1317760538089559_122138571723480728"
+  "21:02:56 POSTED facebook@Vijayendra-Singh c044c2bb: 1317760538089559_122138571723480728",
+  "21:31:35 READY ae4280b9 Disposable Small Plastic Gloves | Home Decor (auto-approved)",
+  "21:31:40 POSTED facebook@Vinzap-Finds ae4280b9: 2092171391483297",
+  "21:31:47 POSTED youtube ae4280b9: A6xtaQPhziE",
+  "21:31:56 STORY POSTED facebook@Vinzap-Finds ae4280b9"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796830368.076187,
+  "facebook@Vinzap-Finds": 1796832095.6120965,
   "facebook@Vijayendra-Singh": 1796830368.076187,
-  "youtube": 1796820862.3864632
+  "youtube": 1796832095.6120965
  },
- "n": 1120
+ "n": 1121
 }
