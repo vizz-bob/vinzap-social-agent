@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "4af38da7",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "LED Dual Flow Faucet Adapter",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 399,
-    "was": 0,
-    "feats": [
-     "Dual-flow outlet supports",
-     "Aerator-style head helps create",
-     "Splash-reducing design supports"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "LED Dual Flow Faucet Adapter | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "LED Dual Flow Faucet Adapter"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nLED Dual Flow Faucet Adapter\n✔ Dual-flow outlet supports\n✔ Aerator-style head helps create\n✔ Splash-reducing design supports\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "LED Dual Flow Faucet Adapter",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796470269.2767828,
-     "id": "1428352113685678_122123609127501659",
-     "dry": false
-    }
-   },
-   "created": 1796470254.7579973,
-   "after": 0,
-   "handle": "led-light-dual-flow-faucet-tap-adapter-with-splash-filter-aerator-for-kitchen-sink-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/led-light-dual-flow-faucet-tap-adapter-with-splash-filter-aerator-for-kitchen-sink-1-pc",
-   "file": "4af38da7.jpg",
-   "thumb": "4af38da7.jpg"
-  },
-  {
    "id": "cc25b969",
    "status": "scheduled",
    "kind": "reel",
@@ -4578,12 +4528,60 @@
      "id": "40952779864336158"
     }
    }
+  },
+  {
+   "id": "b4f4748e",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Glass Water Bottle 400ml",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 299,
+    "was": 0,
+    "feats": [
+     "Pure glass body keeps water fresh",
+     "Protective soft silicone sleeve",
+     "400ml capacity — ideal"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Glass Water Bottle 400ml | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Glass Water Bottle 400ml"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nGlass Water Bottle 400ml\n✔ Pure glass body keeps water fresh\n✔ Protective soft silicone sleeve\n✔ 400ml capacity — ideal\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #kitchenorganization #cooking",
+   "title": "Glass Water Bottle 400ml",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796801473.005842,
+     "id": "1428352113685678_122124640209501659",
+     "dry": false
+    }
+   },
+   "created": 1796801458.5930228,
+   "after": 0,
+   "handle": "400-ml-glass-water-bottle-with-silicone-sleeve-for-gym-office-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/400-ml-glass-water-bottle-with-silicone-sleeve-for-gym-office-1-pc",
+   "file": "b4f4748e.jpg",
+   "thumb": "b4f4748e.jpg"
   }
  ],
- "last_post": 1796799687.4222214,
+ "last_post": 1796801473.005842,
  "log": [
-  "15:01:21 POSTED facebook@Vinzap-Finds 83c35378: 1428352113685678_122123836221501659",
-  "15:01:26 POSTED facebook@Vijayendra-Singh 83c35378: 1317760538089559_122137303173480728",
   "15:31:32 READY ec6e58ba Supermom Dual Tone Peeler | Kitchen Gadgets (auto-approved)",
   "15:31:37 POSTED facebook@Vinzap-Finds ec6e58ba: 2078837042826851",
   "15:31:43 POSTED youtube ec6e58ba: u6aG85v5njc",
@@ -4781,13 +4779,15 @@
   "12:31:27 READY e100d677 Flexible Long Reach Drain Cleaning Brush | Home Decor Ideas (auto-approved)",
   "12:31:37 POSTED facebook@Vinzap-Finds e100d677: 3094942450854408",
   "12:31:41 POSTED youtube e100d677: xWhI_XMNdQc",
-  "12:31:52 STORY POSTED facebook@Vinzap-Finds e100d677"
+  "12:31:52 STORY POSTED facebook@Vinzap-Finds e100d677",
+  "13:01:12 READY b4f4748e Glass Water Bottle 400ml (auto-approved)",
+  "13:01:17 POSTED facebook@Vinzap-Finds b4f4748e: 1428352113685678_122124640209501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796799687.4222214,
+  "facebook@Vinzap-Finds": 1796801473.005842,
   "facebook@Vijayendra-Singh": 1796797858.8086483,
   "youtube": 1796799687.4222214
  },
- "n": 1103
+ "n": 1104
 }
