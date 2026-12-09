@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "1af92174",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Liger Multipurpose Dry Fruit and Ginger",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 49,
-    "was": 0,
-    "feats": [
-     "Stainless Steel Blade: Ultra-sharp",
-     "Ergonomic Design: Comfortable",
-     "Multipurpose Use: Ideal"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Liger Multipurpose Dry Fruit and Ginger | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Liger Multipurpose Dry Fruit and Ginger"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nLiger Multipurpose Dry Fruit and Ginger\n✔ Stainless Steel Blade: Ultra-sharp\n✔ Ergonomic Design: Comfortable\n✔ Multipurpose Use: Ideal\n\nOnly ₹49. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Liger Multipurpose Dry Fruit and Ginger | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796540486.626017,
-     "id": "1139689478908109",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796540486.626017,
-     "id": "4Cv9nYz1FWE",
-     "dry": false
-    }
-   },
-   "created": 1796540447.857287,
-   "after": 0,
-   "handle": "liger-multipurpose-dry-fruit-slicer-ginger-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/liger-multipurpose-dry-fruit-slicer-ginger-1-pc",
-   "file": "1af92174.mp4",
-   "thumb": "1af92174_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1540513321254161"
-    }
-   }
-  },
-  {
    "id": "4a7634c5",
    "status": "scheduled",
    "kind": "image",
@@ -4575,15 +4512,77 @@
    "product_url": "https://www.vinzapstore.in/products/reusable-multicolor-plastic-dessert-knife-set-for-parties-24-pc-set",
    "file": "20b7a93d.jpg",
    "thumb": "20b7a93d.jpg"
+  },
+  {
+   "id": "96bcb15e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fruit and Veg Slicing Combo of 3",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 399,
+    "was": 0,
+    "feats": [
+     "3 in 1 Watermelon Slicer Knife",
+     "Multipurpose Fruit Slicer with 7",
+     "Multipurpose Peeler with Brush"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Fruit and Veg Slicing Combo of 3 | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fruit and Veg Slicing Combo of 3"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nFruit and Veg Slicing Combo of 3\n✔ 3 in 1 Watermelon Slicer Knife\n✔ Multipurpose Fruit Slicer with 7\n✔ Multipurpose Peeler with Brush\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #combooffer #valuedeals #cooking #homedecor",
+   "title": "Fruit and Veg Slicing Combo of 3 | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796824894.1043446,
+     "id": "1157958713306185",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796824894.1043446,
+     "id": "1778587139886452",
+     "dry": false
+    }
+   },
+   "created": 1796824860.5931494,
+   "after": 0,
+   "handle": "fruit-veg-slicing-combo-of-3",
+   "product_url": "https://www.vinzapstore.in/products/fruit-veg-slicing-combo-of-3",
+   "file": "96bcb15e.mp4",
+   "thumb": "96bcb15e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1484039940342329"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "2059907861390635"
+    }
+   }
   }
  ],
- "last_post": 1796823071.2928302,
+ "last_post": 1796824894.1043446,
  "log": [
-  "21:31:18 READY 0b0864d8 Vegetable Thumb Cutter | Home Essentials (auto-approved)",
-  "21:31:24 POSTED facebook@Vinzap-Finds 0b0864d8: 2420467428723156",
-  "21:31:31 POSTED youtube 0b0864d8: 3-8GatxXxSI",
-  "21:31:40 STORY POSTED facebook@Vinzap-Finds 0b0864d8",
-  "22:00:55 READY 851969a8 Stainless Steel Ice Cream Scoop (auto-approved)",
   "22:01:01 POSTED facebook@Vinzap-Finds 851969a8: 1428352113685678_122123905107501659",
   "22:31:32 READY ff82bf02 Wall Mount WiFi Router Holder Box Organizer | Kitchen Gadgets (auto-approved)",
   "22:31:37 POSTED facebook@Vinzap-Finds ff82bf02: 2113859182583654",
@@ -4778,13 +4777,18 @@
   "18:31:32 POSTED youtube 820b5beb: HsG5Rq6vnAs",
   "18:31:43 STORY POSTED facebook@Vinzap-Finds 820b5beb",
   "19:01:11 READY 20b7a93d Reusable Plastic Dessert Knife Set of 24 (auto-approved)",
-  "19:01:15 POSTED facebook@Vinzap-Finds 20b7a93d: 1428352113685678_122124702651501659"
+  "19:01:15 POSTED facebook@Vinzap-Finds 20b7a93d: 1428352113685678_122124702651501659",
+  "19:31:34 READY 96bcb15e Fruit and Veg Slicing Combo of 3 | Cooking (auto-approved)",
+  "19:31:38 POSTED facebook@Vinzap-Finds 96bcb15e: 1157958713306185",
+  "19:31:43 POSTED facebook@Vijayendra-Singh 96bcb15e: 1778587139886452",
+  "19:31:52 STORY POSTED facebook@Vinzap-Finds 96bcb15e",
+  "19:32:02 STORY POSTED facebook@Vijayendra-Singh 96bcb15e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796823071.2928302,
-  "facebook@Vijayendra-Singh": 1796819463.0596914,
+  "facebook@Vinzap-Finds": 1796824894.1043446,
+  "facebook@Vijayendra-Singh": 1796824894.1043446,
   "youtube": 1796821282.3864632
  },
- "n": 1116
+ "n": 1117
 }
