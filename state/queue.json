@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "224ae6b0",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Drain Cleaner Powder",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 69,
-    "was": 0,
-    "feats": [
-     "All Pipe Safe Drain Cleaner"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Drain Cleaner Powder | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Drain Cleaner Powder"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nDrain Cleaner Powder\n✔ All Pipe Safe Drain Cleaner\n\nOnly ₹69. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #kitchenorganization #cooking",
-   "title": "Drain Cleaner Powder | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796562085.2780163,
-     "id": "1490248026586555",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796562085.2780163,
-     "id": "M1tweR9nHKU",
-     "dry": false
-    }
-   },
-   "created": 1796562049.9645798,
-   "after": 0,
-   "handle": "1383-all-pipe-safe-drain-cleaner-powder-clear-clogged-sinks-pipes-50-gram-pack",
-   "product_url": "https://www.vinzapstore.in/products/1383-all-pipe-safe-drain-cleaner-powder-clear-clogged-sinks-pipes-50-gram-pack",
-   "file": "224ae6b0.mp4",
-   "thumb": "224ae6b0_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1682205710117724"
-    }
-   }
-  },
-  {
    "id": "14e77ac6",
    "status": "scheduled",
    "kind": "image",
@@ -4585,13 +4524,67 @@
    "product_url": "https://www.vinzapstore.in/products/172-rubber-pet-cleaning-massaging-grooming-glove-brush",
    "file": "113e37d9.jpg",
    "thumb": "113e37d9.jpg"
+  },
+  {
+   "id": "6043f1bb",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Mini Tabletop Dustbin 1200ml",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 239,
+    "was": 0,
+    "feats": [
+     "Modern & Space-Saving Design:",
+     "Durable & Sturdy Build: Made from",
+     "Versatile Usage: Suitable for home"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Mini Tabletop Dustbin 1200ml | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Mini Tabletop Dustbin 1200ml"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nMini Tabletop Dustbin 1200ml\n✔ Modern & Space-Saving Design:\n✔ Durable & Sturdy Build: Made from\n✔ Versatile Usage: Suitable for home\n\nOnly ₹239. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Mini Tabletop Dustbin 1200ml | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796893288.3254812,
+     "id": "1833423917915551",
+     "dry": false
+    }
+   },
+   "created": 1796893251.744816,
+   "after": 0,
+   "handle": "apex-mini-tabletop-dustbin-1-pc-1200-ml-mix-color",
+   "product_url": "https://www.vinzapstore.in/products/apex-mini-tabletop-dustbin-1-pc-1200-ml-mix-color",
+   "file": "6043f1bb.mp4",
+   "thumb": "6043f1bb_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2442626799898371"
+    }
+   }
   }
  ],
- "last_post": 1796891459.6568286,
+ "last_post": 1796893288.3254812,
  "log": [
-  "16:31:36 POSTED facebook@Vinzap-Finds d827feae: 1489262173321782",
-  "16:31:41 POSTED facebook@Vijayendra-Singh d827feae: 1940151780301234",
-  "16:31:49 STORY POSTED facebook@Vinzap-Finds d827feae",
   "16:31:58 STORY POSTED facebook@Vijayendra-Singh d827feae",
   "17:00:59 READY 2990ebaa LED Glow Drink Cup (auto-approved)",
   "17:01:03 POSTED facebook@Vinzap-Finds 2990ebaa: 1428352113685678_122124200373501659",
@@ -4788,13 +4781,16 @@
   "13:31:46 STORY POSTED facebook@Vinzap-Finds 628bc292",
   "13:31:55 STORY POSTED facebook@Vijayendra-Singh 628bc292",
   "14:00:59 READY 113e37d9 Rubber Pet Grooming Glove Brush (auto-approved)",
-  "14:01:03 POSTED facebook@Vinzap-Finds 113e37d9: 1428352113685678_122124884499501659"
+  "14:01:03 POSTED facebook@Vinzap-Finds 113e37d9: 1428352113685678_122124884499501659",
+  "14:31:28 READY 6043f1bb Mini Tabletop Dustbin 1200ml | Home Decor Ideas (auto-approved)",
+  "14:31:32 POSTED facebook@Vinzap-Finds 6043f1bb: 1833423917915551",
+  "14:31:40 STORY POSTED facebook@Vinzap-Finds 6043f1bb"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796891459.6568286,
+  "facebook@Vinzap-Finds": 1796893288.3254812,
   "facebook@Vijayendra-Singh": 1796889688.8783486,
   "youtube": 1796886073.2920432
  },
- "n": 1128
+ "n": 1129
 }
