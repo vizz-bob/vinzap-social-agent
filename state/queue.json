@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "f4137f32",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Self Adhesive Wall Hooks Wooden Look",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 399,
-    "was": 0,
-    "feats": [
-     "Value pack of 18 hooks",
-     "Strong pre-applied sticky backing",
-     "No drilling"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Self Adhesive Wall Hooks Wooden Look | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Self Adhesive Wall Hooks Wooden Look"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nSelf Adhesive Wall Hooks Wooden Look\n✔ Value pack of 18 hooks\n✔ Strong pre-applied sticky backing\n✔ No drilling\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #cooking #homedecor",
-   "title": "Self Adhesive Wall Hooks Wooden Look | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796554891.020723,
-     "id": "1694169505655642",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796554891.020723,
-     "id": "2694972180944394",
-     "dry": false
-    }
-   },
-   "created": 1796554853.0663147,
-   "after": 0,
-   "handle": "self-adhesive-wall-hooks-strong-sticky-wooden-look-hanger-no-drill-18-pc",
-   "product_url": "https://www.vinzapstore.in/products/self-adhesive-wall-hooks-strong-sticky-wooden-look-hanger-no-drill-18-pc",
-   "file": "f4137f32.mp4",
-   "thumb": "f4137f32_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1199500225748571"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1154577940656478"
-    }
-   }
-  },
-  {
    "id": "784feee0",
    "status": "scheduled",
    "kind": "image",
@@ -4585,14 +4518,73 @@
    "product_url": "https://www.vinzapstore.in/products/handheld-vegetable-and-fruit-peeler-1-pc",
    "file": "6a29591e.jpg",
    "thumb": "6a29591e.jpg"
+  },
+  {
+   "id": "64dec090",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Professional Kitchen Knife Set",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 1509,
+    "was": 0,
+    "feats": [
+     "✅ 6-in-1 Multi-Purpose Set –",
+     "✅ Sharp Stainless Steel Blades –",
+     "✅ Non-Stick Yellow Blade Coating"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Professional Kitchen Knife Set | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Professional Kitchen Knife Set"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nProfessional Kitchen Knife Set\n✔ ✅ 6-in-1 Multi-Purpose Set –\n✔ ✅ Sharp Stainless Steel Blades –\n✔ ✅ Non-Stick Yellow Blade Coating\n\nOnly ₹1509. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Professional Kitchen Knife Set | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796886073.2920432,
+     "id": "1879512879853648",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1796886073.2920432,
+     "id": "EHsnHq9fsIw",
+     "dry": false
+    }
+   },
+   "created": 1796886045.2799923,
+   "after": 0,
+   "handle": "6-pcs-professional-kitchen-knife-set-with-chef-knives-cleaver-peeler-scissors",
+   "product_url": "https://www.vinzapstore.in/products/6-pcs-professional-kitchen-knife-set-with-chef-knives-cleaver-peeler-scissors",
+   "file": "64dec090.mp4",
+   "thumb": "64dec090_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1488288239925281"
+    }
+   }
   }
  ],
- "last_post": 1796884267.146683,
+ "last_post": 1796886073.2920432,
  "log": [
-  "14:31:25 READY c7c263e6 6 in 1 Premium Kitchen Knife Set | Kitchen Organization (auto-approved)",
-  "14:31:30 POSTED facebook@Vinzap-Finds c7c263e6: 2517716998637917",
-  "14:31:39 STORY POSTED facebook@Vinzap-Finds c7c263e6",
-  "15:01:04 READY 3c6f1d88 Manual Plastic Fruit and Vegetable Juicer (auto-approved)",
   "15:01:08 POSTED facebook@Vinzap-Finds 3c6f1d88: 1428352113685678_122124181935501659",
   "15:01:11 POSTED facebook@Vijayendra-Singh 3c6f1d88: 1317760538089559_122137641645480728",
   "15:31:33 READY ef90127c Reusable Plastic Spoon Set of 20 | Cooking (auto-approved)",
@@ -4788,13 +4780,17 @@
   "22:33:03 STORY POSTED facebook@Vijayendra-Singh c446ed66",
   "12:01:07 READY 6a29591e Handheld Vegetable & Fruit Peeler (auto-approved)",
   "12:01:12 POSTED facebook@Vinzap-Finds 6a29591e: 1428352113685678_122124868071501659",
-  "12:01:16 POSTED facebook@Vijayendra-Singh 6a29591e: 1317760538089559_122138742183480728"
+  "12:01:16 POSTED facebook@Vijayendra-Singh 6a29591e: 1317760538089559_122138742183480728",
+  "12:31:13 READY 64dec090 Professional Kitchen Knife Set | Home Essentials (auto-approved)",
+  "12:31:18 POSTED facebook@Vinzap-Finds 64dec090: 1879512879853648",
+  "12:31:23 POSTED youtube 64dec090: EHsnHq9fsIw",
+  "12:31:30 STORY POSTED facebook@Vinzap-Finds 64dec090"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796884267.146683,
+  "facebook@Vinzap-Finds": 1796886073.2920432,
   "facebook@Vijayendra-Singh": 1796884267.146683,
-  "youtube": 1796831675.6120965
+  "youtube": 1796886073.2920432
  },
- "n": 1124
+ "n": 1125
 }
