@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "80139a5c",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "2-in-1 Kitchen Bag Clip & Measuring Scoop",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "Two tools in one",
-     "Spring loaded jaws grip packets",
-     "Rounded scoop cup lifts"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "2-in-1 Kitchen Bag Clip & Measuring Scoop | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "2-in-1 Kitchen Bag Clip & Measuring Scoop"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\n2-in-1 Kitchen Bag Clip & Measuring Scoop\n✔ Two tools in one\n✔ Spring loaded jaws grip packets\n✔ Rounded scoop cup lifts\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "2-in-1 Kitchen Bag Clip & Measuring Scoop",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796722259.4728734,
-     "id": "1428352113685678_122124441741501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796722259.4728734,
-     "id": "1317760538089559_122137971165480728",
-     "dry": false
-    }
-   },
-   "created": 1796722245.4302528,
-   "after": 0,
-   "handle": "multipurpose-plastic-kitchen-clamp-2-in-1-measuring-scoop-bag-clip-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/multipurpose-plastic-kitchen-clamp-2-in-1-measuring-scoop-bag-clip-1-pc",
-   "file": "80139a5c.jpg",
-   "thumb": "80139a5c.jpg"
-  },
-  {
    "id": "9d21056b",
    "status": "scheduled",
    "kind": "reel",
@@ -4583,12 +4527,58 @@
      "id": "1857804631979302"
     }
    }
+  },
+  {
+   "id": "39a8e826",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Stainless Steel Lunch Box Set",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 499,
+    "was": 0,
+    "feats": [
+     "Premium Stainless Steel Lunch Box"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Stainless Steel Lunch Box Set | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Stainless Steel Lunch Box Set"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Lunch Box Set\n✔ Premium Stainless Steel Lunch Box\n\nOnly ₹499. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #lunchbox #tiffin #kitchenorganization",
+   "title": "Stainless Steel Lunch Box Set",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797006683.2155242,
+     "id": "1428352113685678_122125205847501659",
+     "dry": false
+    }
+   },
+   "created": 1797006668.8637586,
+   "after": 0,
+   "handle": "premium-stainless-steel-lunch-box-set",
+   "product_url": "https://www.vinzapstore.in/products/premium-stainless-steel-lunch-box-set",
+   "file": "39a8e826.jpg",
+   "thumb": "39a8e826.jpg"
   }
  ],
- "last_post": 1797004888.7079937,
+ "last_post": 1797006683.2155242,
  "log": [
-  "12:31:52 STORY POSTED facebook@Vinzap-Finds e100d677",
-  "13:01:12 READY b4f4748e Glass Water Bottle 400ml (auto-approved)",
   "13:01:17 POSTED facebook@Vinzap-Finds b4f4748e: 1428352113685678_122124640209501659",
   "13:31:29 READY 17cd0e0e Reusable Bamboo Chopsticks | Cooking (auto-approved)",
   "13:31:34 POSTED facebook@Vinzap-Finds 17cd0e0e: 1144957558522197",
@@ -4786,13 +4776,15 @@
   "21:31:28 READY f8458f43 Lollipop Candy Maker Machine, Blue | Kitchen Hacks (auto-approved)",
   "21:31:34 POSTED facebook@Vinzap-Finds f8458f43: 1912825499855559",
   "21:31:39 POSTED youtube f8458f43: UhGXN_fE4pw",
-  "21:31:48 STORY POSTED facebook@Vinzap-Finds f8458f43"
+  "21:31:48 STORY POSTED facebook@Vinzap-Finds f8458f43",
+  "22:01:23 READY 39a8e826 Stainless Steel Lunch Box Set (auto-approved)",
+  "22:01:29 POSTED facebook@Vinzap-Finds 39a8e826: 1428352113685678_122125205847501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797004888.7079937,
+  "facebook@Vinzap-Finds": 1797006683.2155242,
   "facebook@Vijayendra-Singh": 1797003062.5819006,
   "youtube": 1797004888.7079937
  },
- "n": 1165
+ "n": 1166
 }
