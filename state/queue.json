@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "9d21056b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Squeeze Sauce Bottle",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 99,
-    "was": 0,
-    "feats": [
-     "Easy squeeze design",
-     "Leak-proof cap for safe",
-     "Ideal for pizza sauce"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Plastic Squeeze Sauce Bottle | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Squeeze Sauce Bottle"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nPlastic Squeeze Sauce Bottle\n✔ Easy squeeze design\n✔ Leak-proof cap for safe\n✔ Ideal for pizza sauce\n\nOnly ₹99. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #kitchenhacks",
-   "title": "Plastic Squeeze Sauce Bottle | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796724085.5982172,
-     "id": "1695172338672687",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796724085.5982172,
-     "id": "7jOj4zl3AQs",
-     "dry": false
-    }
-   },
-   "created": 1796724051.858484,
-   "after": 0,
-   "handle": "small-plastic-squeeze-sauce-bottle-for-pizza-ketchup-mayonnaise-dispensing-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/small-plastic-squeeze-sauce-bottle-for-pizza-ketchup-mayonnaise-dispensing-1-pc",
-   "file": "9d21056b.mp4",
-   "thumb": "9d21056b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2038896113733482"
-    }
-   }
-  },
-  {
    "id": "e786f77b",
    "status": "scheduled",
    "kind": "image",
@@ -4575,15 +4512,77 @@
    "product_url": "https://www.vinzapstore.in/products/premium-stainless-steel-lunch-box-set",
    "file": "39a8e826.jpg",
    "thumb": "39a8e826.jpg"
+  },
+  {
+   "id": "46f71cd7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Stainless Steel Paring Knife",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 149,
+    "was": 0,
+    "feats": [
+     "Surgical-grade stainless steel",
+     "Serrated edge ensures smooth",
+     "Ergonomic handle for comfortable"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Stainless Steel Paring Knife | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Stainless Steel Paring Knife"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Paring Knife\n✔ Surgical-grade stainless steel\n✔ Serrated edge ensures smooth\n✔ Ergonomic handle for comfortable\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Stainless Steel Paring Knife | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797008507.5685298,
+     "id": "1156929780460843",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797008507.5685298,
+     "id": "1637365658194075",
+     "dry": false
+    }
+   },
+   "created": 1797008475.5962074,
+   "after": 0,
+   "handle": "supermom-premium-stainless-steel-paring-knife-1-pc",
+   "product_url": "https://www.vinzapstore.in/products/supermom-premium-stainless-steel-paring-knife-1-pc",
+   "file": "46f71cd7.mp4",
+   "thumb": "46f71cd7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1190002700173445"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1189826950364831"
+    }
+   }
   }
  ],
- "last_post": 1797006683.2155242,
+ "last_post": 1797008507.5685298,
  "log": [
-  "13:01:17 POSTED facebook@Vinzap-Finds b4f4748e: 1428352113685678_122124640209501659",
-  "13:31:29 READY 17cd0e0e Reusable Bamboo Chopsticks | Cooking (auto-approved)",
-  "13:31:34 POSTED facebook@Vinzap-Finds 17cd0e0e: 1144957558522197",
-  "13:31:39 POSTED facebook@Vijayendra-Singh 17cd0e0e: 1516442997108780",
-  "13:31:49 STORY POSTED facebook@Vinzap-Finds 17cd0e0e",
   "13:31:57 STORY POSTED facebook@Vijayendra-Singh 17cd0e0e",
   "14:01:08 READY 20de9cfe 2-in-1 Pet Food Scoop (auto-approved)",
   "14:01:12 POSTED facebook@Vinzap-Finds 20de9cfe: 1428352113685678_122124647529501659",
@@ -4778,13 +4777,18 @@
   "21:31:39 POSTED youtube f8458f43: UhGXN_fE4pw",
   "21:31:48 STORY POSTED facebook@Vinzap-Finds f8458f43",
   "22:01:23 READY 39a8e826 Stainless Steel Lunch Box Set (auto-approved)",
-  "22:01:29 POSTED facebook@Vinzap-Finds 39a8e826: 1428352113685678_122125205847501659"
+  "22:01:29 POSTED facebook@Vinzap-Finds 39a8e826: 1428352113685678_122125205847501659",
+  "22:31:47 READY 46f71cd7 Stainless Steel Paring Knife | Kitchen Gadgets (auto-approved)",
+  "22:31:52 POSTED facebook@Vinzap-Finds 46f71cd7: 1156929780460843",
+  "22:31:57 POSTED facebook@Vijayendra-Singh 46f71cd7: 1637365658194075",
+  "22:32:05 STORY POSTED facebook@Vinzap-Finds 46f71cd7",
+  "22:32:13 STORY POSTED facebook@Vijayendra-Singh 46f71cd7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797006683.2155242,
-  "facebook@Vijayendra-Singh": 1797003062.5819006,
+  "facebook@Vinzap-Finds": 1797008507.5685298,
+  "facebook@Vijayendra-Singh": 1797008507.5685298,
   "youtube": 1797004888.7079937
  },
- "n": 1166
+ "n": 1167
 }
