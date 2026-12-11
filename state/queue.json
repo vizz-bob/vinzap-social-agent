@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "9cfbc8d7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Stainless Steel Oil Pourer 750ml",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 639,
-    "was": 0,
-    "feats": [
-     "750ml Approx. Capacity: Ample",
-     "Stainless Steel Body: Made from",
-     "Ergonomic Handle: Comfortable"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Stainless Steel Oil Pourer 750ml | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Stainless Steel Oil Pourer 750ml"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Oil Pourer 750ml\n✔ 750ml Approx. Capacity: Ample\n✔ Stainless Steel Body: Made from\n✔ Ergonomic Handle: Comfortable\n\nOnly ₹639. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Stainless Steel Oil Pourer 750ml | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796648486.6130598,
-     "id": "1664565765363114",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796648486.6130598,
-     "id": "eVQCTe9EcFc",
-     "dry": false
-    }
-   },
-   "created": 1796648452.3581512,
-   "after": 0,
-   "handle": "supermom-750ml-approx-stainless-steel-oil-pourer-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/supermom-750ml-approx-stainless-steel-oil-pourer-1-pc",
-   "file": "9cfbc8d7.mp4",
-   "thumb": "9cfbc8d7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1959757418339277"
-    }
-   }
-  },
-  {
    "id": "16bc2c7b",
    "status": "scheduled",
    "kind": "image",
@@ -4591,13 +4528,65 @@
    "product_url": "https://www.vinzapstore.in/products/premium-round-tea-cup-set-6-pc-set",
    "file": "e94636e7.jpg",
    "thumb": "e94636e7.jpg"
+  },
+  {
+   "id": "e0b4386d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Multifunction Collapsible Extendable Stick",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 739,
+    "was": 0,
+    "feats": [
+     "Multi-Function Collapsible"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Multifunction Collapsible Extendable Stick | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Multifunction Collapsible Extendable Stick"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nMultifunction Collapsible Extendable Stick\n✔ Multi-Function Collapsible\n\nOnly ₹739. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Multifunction Collapsible Extendable Stick | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796979687.0264215,
+     "id": "1152061901078370",
+     "dry": false
+    }
+   },
+   "created": 1796979655.3062854,
+   "after": 0,
+   "handle": "576-multi-function-collapsible-self-defense-stick-extended",
+   "product_url": "https://www.vinzapstore.in/products/576-multi-function-collapsible-self-defense-stick-extended",
+   "file": "e0b4386d.mp4",
+   "thumb": "e0b4386d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "29897295826534360"
+    }
+   }
   }
  ],
- "last_post": 1796977861.5194547,
+ "last_post": 1796979687.0264215,
  "log": [
-  "16:31:41 POSTED facebook@Vinzap-Finds 000dc3c6: 1029819413530335",
-  "16:31:46 POSTED facebook@Vijayendra-Singh 000dc3c6: 1115385018202715",
-  "16:31:56 STORY POSTED facebook@Vinzap-Finds 000dc3c6",
   "16:32:05 STORY POSTED facebook@Vijayendra-Singh 000dc3c6",
   "17:01:01 READY 73f16f7b Metal Sink Drain Mesh Strainer Basket (auto-approved)",
   "17:01:05 POSTED facebook@Vinzap-Finds 73f16f7b: 1428352113685678_122124457227501659",
@@ -4794,13 +4783,16 @@
   "13:31:52 STORY POSTED facebook@Vinzap-Finds a17bcb68",
   "13:32:00 STORY POSTED facebook@Vijayendra-Singh a17bcb68",
   "14:01:01 READY e94636e7 Premium Round Tea Cup Set of 6 (auto-approved)",
-  "14:01:08 POSTED facebook@Vinzap-Finds e94636e7: 1428352113685678_122125115877501659"
+  "14:01:08 POSTED facebook@Vinzap-Finds e94636e7: 1428352113685678_122125115877501659",
+  "14:31:27 READY e0b4386d Multifunction Collapsible Extendable Stick | Home Essentials (auto-approved)",
+  "14:31:33 POSTED facebook@Vinzap-Finds e0b4386d: 1152061901078370",
+  "14:31:43 STORY POSTED facebook@Vinzap-Finds e0b4386d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796977861.5194547,
+  "facebook@Vinzap-Finds": 1796979687.0264215,
   "facebook@Vijayendra-Singh": 1796976092.5624502,
   "youtube": 1796972489.156381
  },
- "n": 1150
+ "n": 1151
 }
