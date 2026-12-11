@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "abf7dd87",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Fancy Ice Tray",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 169,
-    "was": 0,
-    "feats": [
-     "Pack of 4 trays",
-     "Fun shapes for drinks",
-     "Fits household fridge freezers"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Fancy Ice Tray | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Fancy Ice Tray"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nFancy Ice Tray\n✔ Pack of 4 trays\n✔ Fun shapes for drinks\n✔ Fits household fridge freezers\n\nOnly ₹169. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Fancy Ice Tray",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796653881.9436576,
-     "id": "1428352113685678_122124232185501659",
-     "dry": false
-    }
-   },
-   "created": 1796653867.7753344,
-   "after": 0,
-   "handle": "0784-4-pc-fancy-ice-tray-used-widely-in-all-kinds-of-household-places-while-making-ices-and-all-purposes",
-   "product_url": "https://www.vinzapstore.in/products/0784-4-pc-fancy-ice-tray-used-widely-in-all-kinds-of-household-places-while-making-ices-and-all-purposes",
-   "file": "abf7dd87.jpg",
-   "thumb": "abf7dd87.jpg"
-  },
-  {
    "id": "d18612ae",
    "status": "scheduled",
    "kind": "reel",
@@ -4583,12 +4533,60 @@
      "id": "1143893081752028"
     }
    }
+  },
+  {
+   "id": "93196114",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Premium Silicone Drink Coaster, Mixed",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 49,
+    "was": 0,
+    "feats": [
+     "Made from premium",
+     "Heat-resistant surface protects",
+     "Anti-slip design keeps cups"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Premium Silicone Drink Coaster, Mixed | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Premium Silicone Drink Coaster, Mixed"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nPremium Silicone Drink Coaster, Mixed\n✔ Made from premium\n✔ Heat-resistant surface protects\n✔ Anti-slip design keeps cups\n\nOnly ₹49. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "Premium Silicone Drink Coaster, Mixed",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796985063.6954088,
+     "id": "1428352113685678_122125137219501659",
+     "dry": false
+    }
+   },
+   "created": 1796985049.0100932,
+   "after": 0,
+   "handle": "premium-silicone-drink-coaster-1-pc-88-cm-mix-design",
+   "product_url": "https://www.vinzapstore.in/products/premium-silicone-drink-coaster-1-pc-88-cm-mix-design",
+   "file": "93196114.jpg",
+   "thumb": "93196114.jpg"
   }
  ],
- "last_post": 1796983288.6599123,
+ "last_post": 1796985063.6954088,
  "log": [
-  "18:01:01 POSTED facebook@Vinzap-Finds fd1d8618: 1428352113685678_122124467145501659",
-  "18:01:06 POSTED facebook@Vijayendra-Singh fd1d8618: 1317760538089559_122138046321480728",
   "18:31:36 READY c463f794 Apex Compact Coffee Mug 300ml | Home Essentials (auto-approved)",
   "18:31:43 POSTED facebook@Vinzap-Finds c463f794: 3719421498212798",
   "18:31:56 POSTED youtube c463f794: kX1Q6PEPb2s",
@@ -4786,13 +4784,15 @@
   "15:31:28 READY de644517 Stainless Steel Potato Peeler | Kitchen Organization (auto-approved)",
   "15:31:33 POSTED facebook@Vinzap-Finds de644517: 1195657969904472",
   "15:31:40 POSTED youtube de644517: WqxdFmlCoR4",
-  "15:31:49 STORY POSTED facebook@Vinzap-Finds de644517"
+  "15:31:49 STORY POSTED facebook@Vinzap-Finds de644517",
+  "16:01:03 READY 93196114 Premium Silicone Drink Coaster, Mixed (auto-approved)",
+  "16:01:07 POSTED facebook@Vinzap-Finds 93196114: 1428352113685678_122125137219501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796983288.6599123,
+  "facebook@Vinzap-Finds": 1796985063.6954088,
   "facebook@Vijayendra-Singh": 1796981620.93344,
   "youtube": 1796983288.6599123
  },
- "n": 1153
+ "n": 1154
 }
