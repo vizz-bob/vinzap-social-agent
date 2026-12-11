@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "3fd6647b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Wooden Mouse Rat Trap",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 199,
-    "was": 0,
-    "feats": [
-     "EASY MOUSE TRAP: Classic easy",
-     "PREMIUM AND REUSABLE: Made from",
-     "EASY TO SET MOUSE TRAP: With just"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Wooden Mouse Rat Trap | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Wooden Mouse Rat Trap"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nWooden Mouse Rat Trap\n✔ EASY MOUSE TRAP: Classic easy\n✔ PREMIUM AND REUSABLE: Made from\n✔ EASY TO SET MOUSE TRAP: With just\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Wooden Mouse Rat Trap | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796713280.3758748,
-     "id": "2348478945996693",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796713280.3758748,
-     "id": "PAXt3oKgdH8",
-     "dry": false
-    }
-   },
-   "created": 1796713250.4195297,
-   "after": 0,
-   "handle": "wooden-mouse-rat-traps-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/wooden-mouse-rat-traps-1-pc",
-   "file": "3fd6647b.mp4",
-   "thumb": "3fd6647b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1638509687957079"
-    }
-   }
-  },
-  {
    "id": "6a2916c7",
    "status": "scheduled",
    "kind": "image",
@@ -4579,15 +4516,77 @@
    "product_url": "https://www.vinzapstore.in/products/premium-stainless-steel-fruit-fork-set-10-pieces-with-soft-non-slip-handle",
    "file": "d6e682b6.jpg",
    "thumb": "d6e682b6.jpg"
+  },
+  {
+   "id": "3a8cec46",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Ice Cream Scooper",
+    "strip": "Home & Kitchen Special  |  Home & Kitchen",
+    "price": 199,
+    "was": 0,
+    "feats": [
+     "High-quality material: Made",
+     "Unique design: Each shovel has",
+     "【Package Includes】1 spoons"
+    ],
+    "label2": "SPECIAL",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Plastic Ice Cream Scooper | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Ice Cream Scooper"
+   },
+   "caption": "Make your kitchen easier today 🍳\n\nPlastic Ice Cream Scooper\n✔ High-quality material: Made\n✔ Unique design: Each shovel has\n✔ 【Package Includes】1 spoons\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Plastic Ice Cream Scooper | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1796997712.6655257,
+     "id": "1651036070106335",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1796997712.6655257,
+     "id": "1027556363759029",
+     "dry": false
+    }
+   },
+   "created": 1796997680.7757719,
+   "after": 0,
+   "handle": "1-piece-plastic-ice-cream-watermelon-scooper-with-trigger-dipper",
+   "product_url": "https://www.vinzapstore.in/products/1-piece-plastic-ice-cream-watermelon-scooper-with-trigger-dipper",
+   "file": "3a8cec46.mp4",
+   "thumb": "3a8cec46_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4134287830208377"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1155653484108891"
+    }
+   }
   }
  ],
- "last_post": 1796995882.793232,
+ "last_post": 1796997712.6655257,
  "log": [
-  "21:46:29 READY 45a1cf05 Kitchen Sink Corner Filter Holder Compact | Kitchen Hacks (auto-approved)",
-  "21:46:35 POSTED facebook@Vinzap-Finds 45a1cf05: 1114477794954778",
-  "21:46:41 POSTED youtube 45a1cf05: eSzVXOdxZB0",
-  "21:46:50 STORY POSTED facebook@Vinzap-Finds 45a1cf05",
-  "22:16:12 READY f55a046a Portable Electric Kettle 600ml Travel Water (auto-approved)",
   "22:16:18 POSTED facebook@Vinzap-Finds f55a046a: 1428352113685678_122124511167501659",
   "22:46:12 READY ddccfba0 Stainless Steel Coconut Scraper | Home Essentials (auto-approved)",
   "22:46:18 POSTED facebook@Vinzap-Finds ddccfba0: 1122987480564599",
@@ -4782,13 +4781,18 @@
   "18:31:35 POSTED youtube 13abf3fb: lkOXAFjS4oY",
   "18:31:43 STORY POSTED facebook@Vinzap-Finds 13abf3fb",
   "19:01:22 READY d6e682b6 Stainless Steel Fruit Fork Set (auto-approved)",
-  "19:01:26 POSTED facebook@Vinzap-Finds d6e682b6: 1428352113685678_122125171695501659"
+  "19:01:26 POSTED facebook@Vinzap-Finds d6e682b6: 1428352113685678_122125171695501659",
+  "19:31:52 READY 3a8cec46 Plastic Ice Cream Scooper | Home Essentials (auto-approved)",
+  "19:31:58 POSTED facebook@Vinzap-Finds 3a8cec46: 1651036070106335",
+  "19:32:02 POSTED facebook@Vijayendra-Singh 3a8cec46: 1027556363759029",
+  "19:32:12 STORY POSTED facebook@Vinzap-Finds 3a8cec46",
+  "19:32:21 STORY POSTED facebook@Vijayendra-Singh 3a8cec46"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1796995882.793232,
-  "facebook@Vijayendra-Singh": 1796992256.528335,
+  "facebook@Vinzap-Finds": 1796997712.6655257,
+  "facebook@Vijayendra-Singh": 1796997712.6655257,
   "youtube": 1796994086.3499231
  },
- "n": 1160
+ "n": 1161
 }
