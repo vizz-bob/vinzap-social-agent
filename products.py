@@ -7,25 +7,82 @@ FEED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "store_p
 # products to post first (your best sellers); everything else follows in random order
 PRIORITY = {"f10c4186-366e-4a11-8f11-4c6f7fea8899", "76242cac-ca6f-4e45-97dd-20e54cf4d77f"}
 
-def fetch(store=STORE, limit=250):
-    """Reads the product list saved in data/store_products.tsv (exported from the Amazon Smart Biz store).
-    Line format: sku|name|price|mrp|image_url|bestseller(0/1)|category    -> add a line to add a product."""
+SEARCH_TERMS = ("kitchen storage organizer bottle light decor toothbrush car bathroom cleaning cutter holder brush box tray set stainless plastic garden pen led "
+    "travel toy baby jewelry bag hanger fan lamp basket clip tool mug glass cup knife soap wall hook tape massage pet christmas mirror rack spoon container sensor comb "
+    "rechargeable electric magnetic folding portable dispenser cloth scissors shelf pooja kumkum kit cover bowl plate lunch umbrella shoe towel wipe cable phone "
+    "charger gift festive flower plant seed trowel paint wood metal rubber silicone fridge sink drain lock door window curtain bed pillow blanket wallet card id file "
+    "marker eraser notebook folder pill medicine hair oil face skin nail ice egg fruit vegetable peeler grater juicer sipper tumbler jar spice oil water").split()
+
+def _row(p):
+    i = p["itemDetails"]
+    if i.get("deactivated"): return None
+    ok = ((i.get("buyingOptions") or {}).get("singlePurchase") or {}).get("availability", {}).get("inStock", True)
+    if not ok or not i.get("imageUrl") or not i.get("sellingPrice"): return None
+    return dict(sku=p["itemSku"], name=" ".join(i["name"].split()).replace("|", "/"), price=int(i["sellingPrice"]), mrp=int(i.get("mrp") or 0),
+                img=i["imageUrl"], best=1 if i.get("bestSeller") else 0, cat=(i.get("businessCategory") or "General").replace("|", "/"))
+
+def _live(max_seconds=120):
+    """Reads the public store pages (search results are server-rendered with the product data inside) and collects the catalog."""
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+    t0 = time.time(); found = {}
+    def one(term):
+        if time.time() - t0 > max_seconds: return []
+        try:
+            req = urllib.request.Request(f"{STORE}/search/{term}", headers={"User-Agent": "Mozilla/5.0"})
+            h = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "ignore")
+            m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+            return json.loads(m.group(1))["props"]["pageProps"].get("initialProducts") or [] if m else []
+        except Exception: return []
+    with ThreadPoolExecutor(6) as ex:
+        for prods in ex.map(one, SEARCH_TERMS):
+            for p in prods:
+                try:
+                    r = _row(p)
+                    if r: found[r["sku"]] = r
+                except Exception: pass
+    return found
+
+def _read_feed():
+    rows = {}
+    if os.path.exists(FEED):
+        for line in open(FEED, encoding="utf-8"):
+            f = line.rstrip("\n").split("|")
+            if len(f) < 7 or not f[0].strip(): continue
+            sku, name, price, mrp, img, best, cat = [x.strip() for x in f[:7]]
+            try: rows[sku] = dict(sku=sku, name=name, price=int(float(price)), mrp=int(float(mrp or 0)), img=img, best=int(best or 0), cat=cat)
+            except ValueError: pass
+    return rows
+
+def fetch(store=STORE, limit=2000, refresh=True):
+    """Product list = data/store_products.tsv (saved list) + whatever the public store shows right now.
+    New products found are added to the saved list, so it grows to the whole catalog. If the store can't be read, the saved list is used.
+    Line format: sku|name|price|mrp|image_url|bestseller(0/1)|category"""
+    rows = _read_feed()
+    if refresh:
+        live = _live()
+        if live:
+            print(f"store: {len(live)} products read live, {len(rows)} in saved list", flush=True)
+            changed = len(set(live) - set(rows)) > 0 or any(rows[k]["price"] != live[k]["price"] for k in rows.keys() & live.keys())
+            rows.update(live)
+            if changed:
+                try:
+                    with open(FEED, "w", encoding="utf-8") as fh:
+                        for r in rows.values():
+                            fh.write("|".join(str(r[k]) for k in ("sku", "name", "price", "mrp", "img", "best", "cat")) + "\n")
+                except Exception as e: print("could not save product list:", e)
+        else: print("store not readable from here - using saved list of", len(rows), flush=True)
     out = []
-    for line in open(FEED, encoding="utf-8"):
-        f = line.rstrip("\n").split("|")
-        if len(f) < 7 or not f[0].strip(): continue
-        sku, name, price, mrp, img, best, cat = [x.strip() for x in f[:7]]
-        price, mrp = int(float(price)), int(float(mrp or 0))
-        out.append(dict(handle=sku, title=name, price=price, compare_at=mrp if mrp > price else 0, type=cat,
-                        tags=["bestseller"] if best == "1" else [], images=[img], body="<ul><li>Cash on Delivery available</li></ul>",
-                        url=f"{STORE}/product/{sku}"))
+    for r in rows.values():
+        out.append(dict(handle=r["sku"], title=r["name"], price=r["price"], compare_at=r["mrp"] if r["mrp"] > r["price"] else 0, type=r["cat"],
+                        tags=["bestseller"] if r["best"] else [], images=[r["img"]], body="<ul><li>Cash on Delivery available</li></ul>",
+                        url=f"{STORE}/product/{r['sku']}"))
     return out[:limit]
 
 HOME_KITCHEN = ("Home & Kitchen", "Kitchen Combos", "Custom Print Drinkware")
 def home_kitchen(prods, types=None):
-    """keep only kitchen / home products (by the store's own product type); never returns an empty list"""
-    types = tuple(types or HOME_KITCHEN)
-    return [p for p in prods if p.get("type") in types] or prods
+    """Smart Biz store: post from the whole catalog (the old Shopify type filter no longer applies)."""
+    return prods
 
 def clean(s): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
 
