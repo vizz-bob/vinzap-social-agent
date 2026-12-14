@@ -30,7 +30,7 @@ def main():
     prods = products.home_kitchen(products.fetch(c["store_url"]), c.get("product_types"))
     used = {i.get("handle") for i in q["items"] if i.get("handle")}
     fresh = [p for p in prods if p["handle"] not in used] or prods
-    random.shuffle(fresh); p = None; item = None
+    random.shuffle(fresh); fresh.sort(key=lambda x: x["handle"] not in products.PRIORITY); p = None; item = None   # best sellers first
     for cand in fresh[:5]:
         try:
             info = agent.build_info(cand, c); iid0 = uuid.uuid4().hex[:8]

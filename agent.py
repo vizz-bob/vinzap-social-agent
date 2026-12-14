@@ -65,7 +65,7 @@ def new_item(body):
     threading.Thread(target=generate, args=(iid,), daemon=True).start(); return iid
 
 # ---------- store products (everything is captured automatically) ----------
-GREET = {"navratri": "नवरात्रि की हार्दिक शुभकामनाएं 🙏", "dussehra": "दशहरा की हार्दिक शुभकामनाएं 🏹", "diwali": "दीपावली की हार्दिक शुभकामनाएं 🪔", "general": "Make your kitchen easier today 🍳"}
+GREET = {"navratri": "नवरात्रि की हार्दिक शुभकामनाएं 🙏", "dussehra": "दशहरा की हार्दिक शुभकामनाएं 🏹", "diwali": "दीपावली की हार्दिक शुभकामनाएं 🪔", "general": "Everyday finds for your home 🏠"}
 def festival_tag():
     for f in trends.festival_status():
         if f["festival"] == "navratri" and f["status"] != "HAPPENING NOW": continue
