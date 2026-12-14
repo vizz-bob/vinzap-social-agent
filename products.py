@@ -34,7 +34,7 @@ def short_name(title, n=44):
     t = re.split(r"\s+(?:for|with|-|–|—|\|)\s+", t, maxsplit=1)[0]
     t = re.sub(r"\b\d+\s?(pcs?|pieces?|set)\b", "", t, flags=re.I).strip(" -,:–—")
     if len(t) < 4 or len(t) > n: t = title[:n].rsplit(" ", 1)[0]
-    return t
+    return re.sub(r"(\s+(for|and|with|of|to|in|the|a|an|or|on|at|by))+$", "", t, flags=re.I).strip(" -,:–—")
 
 _STOP = {"for", "and", "with", "of", "to", "in", "the", "a", "an", "or", "on", "at", "by"}
 def _cut(s, n):
