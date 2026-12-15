@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "7cdab7d0",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Wall Mounted Knife Holder",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 519,
-    "was": 0,
-    "feats": [
-     "Wall-mounted design helps",
-     "Slotted section provides",
-     "Side hooks support scissors"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Wall Mounted Knife Holder | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Wall Mounted Knife Holder"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nWall Mounted Knife Holder\n✔ Wall-mounted design helps\n✔ Slotted section provides\n✔ Side hooks support scissors\n\nOnly ₹519. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Wall Mounted Knife Holder",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796808656.7530165,
-     "id": "1428352113685678_122124657285501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796808656.7530165,
-     "id": "1317760538089559_122138382873480728",
-     "dry": false
-    }
-   },
-   "created": 1796808641.8707082,
-   "after": 0,
-   "handle": "wall-mounted-knife-holder-with-hooks-and-roll-bag-dispenser-for-kitchen-storage",
-   "product_url": "https://www.vinzapstore.in/products/wall-mounted-knife-holder-with-hooks-and-roll-bag-dispenser-for-kitchen-storage",
-   "file": "7cdab7d0.jpg",
-   "thumb": "7cdab7d0.jpg"
-  },
-  {
    "id": "7350d5f2",
    "status": "scheduled",
    "kind": "reel",
@@ -4547,12 +4491,58 @@
      "id": "1700100611461262"
     }
    }
+  },
+  {
+   "id": "ca949c43",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "2 In 1 Double Layer Plastic Soap Dish",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 176,
+    "was": 528,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "2 In 1 Double Layer Plastic Soap Dish | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "2 In 1 Double Layer Plastic Soap Dish"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Double Layer Plastic Soap Dish\n✔ Cash on Delivery available\n\nOnly ₹176 (was ₹528). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "2 In 1 Double Layer Plastic Soap Dish",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797352270.456851,
+     "id": "1428352113685678_122126088981501659",
+     "dry": false
+    }
+   },
+   "created": 1797352267.6493697,
+   "after": 0,
+   "handle": "ebfb26fe-55da-4914-ae82-a1dea2a7398c",
+   "product_url": "https://www.vinzapstore.in/product/ebfb26fe-55da-4914-ae82-a1dea2a7398c",
+   "file": "ca949c43.jpg",
+   "thumb": "ca949c43.jpg"
   }
  ],
- "last_post": 1797350479.9461706,
+ "last_post": 1797352270.456851,
  "log": [
-  "12:31:30 STORY POSTED facebook@Vinzap-Finds 64dec090",
-  "13:01:06 READY 1283f0a0 Supermom Multipurpose Transparent Basket (auto-approved)",
   "13:01:10 POSTED facebook@Vinzap-Finds 1283f0a0: 1428352113685678_122124876021501659",
   "13:31:28 READY 628bc292 Stylish Plastic Kitchen Dustbin | Trending Shorts (auto-approved)",
   "13:31:32 POSTED facebook@Vinzap-Finds 628bc292: 1196032009648506",
@@ -4750,13 +4740,15 @@
   "21:31:19 READY e478be55 3 In 1 Garden Hand Tool Set Spade Rake | Home Decor Ideas (auto-approved)",
   "21:31:23 POSTED facebook@Vinzap-Finds e478be55: 1931500704885485",
   "21:31:29 POSTED youtube e478be55: JCebB3TYEcU",
-  "21:31:36 STORY POSTED facebook@Vinzap-Finds e478be55"
+  "21:31:36 STORY POSTED facebook@Vinzap-Finds e478be55",
+  "22:01:10 READY ca949c43 2 In 1 Double Layer Plastic Soap Dish (auto-approved)",
+  "22:01:14 POSTED facebook@Vinzap-Finds ca949c43: 1428352113685678_122126088981501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797350479.9461706,
+  "facebook@Vinzap-Finds": 1797352270.456851,
   "facebook@Vijayendra-Singh": 1797348665.0223632,
   "youtube": 1797350479.9461706
  },
- "n": 1187
+ "n": 1188
 }
