@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "e786f77b",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Supermom Premium Curve Garlic Press Crusher",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 199,
-    "was": 0,
-    "feats": [
-     "Supermom Premium Curve Garlic"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Supermom Premium Curve Garlic Press Crusher | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Supermom Premium Curve Garlic Press Crusher"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nSupermom Premium Curve Garlic Press Crusher\n✔ Supermom Premium Curve Garlic\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Supermom Premium Curve Garlic Press Crusher",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796725863.4427583,
-     "id": "1428352113685678_122124450297501659",
-     "dry": false
-    }
-   },
-   "created": 1796725848.9535034,
-   "after": 0,
-   "handle": "supermom-premium-curve-garlic-press-crusher-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/supermom-premium-curve-garlic-press-crusher-1-pc",
-   "file": "e786f77b.jpg",
-   "thumb": "e786f77b.jpg"
-  },
-  {
    "id": "000dc3c6",
    "status": "scheduled",
    "kind": "reel",
@@ -4579,13 +4531,64 @@
      "id": "1189826950364831"
     }
    }
+  },
+  {
+   "id": "5b6987fc",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 444,
+    "was": 899,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Toothbrush | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Toothbrush",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797316261.8736074,
+     "id": "1428352113685678_122126000817501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797316261.8736074,
+     "id": "1317760538089559_122140755891480728",
+     "dry": false
+    }
+   },
+   "created": 1797316259.7503138,
+   "after": 0,
+   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "file": "5b6987fc.jpg",
+   "thumb": "5b6987fc.jpg"
   }
  ],
- "last_post": 1797008507.5685298,
+ "last_post": 1797316261.8736074,
  "log": [
-  "13:31:57 STORY POSTED facebook@Vijayendra-Singh 17cd0e0e",
-  "14:01:08 READY 20de9cfe 2-in-1 Pet Food Scoop (auto-approved)",
-  "14:01:12 POSTED facebook@Vinzap-Finds 20de9cfe: 1428352113685678_122124647529501659",
   "14:31:45 READY 39fca4e6 Skull Shape Ice Cube Tray 8 Grid | Home Essentials (auto-approved)",
   "14:31:51 POSTED facebook@Vinzap-Finds 39fca4e6: 41654057067526760",
   "14:31:57 STORY FAILED facebook@Vinzap-Finds 39fca4e6: HTTP 400: {\"error\":{\"message\":\"There was a problem uploading your video file. Please try again with another file.\",\"type\":\"OAuthException\",\"code\":6000,\"error_su",
@@ -4782,13 +4785,16 @@
   "22:31:52 POSTED facebook@Vinzap-Finds 46f71cd7: 1156929780460843",
   "22:31:57 POSTED facebook@Vijayendra-Singh 46f71cd7: 1637365658194075",
   "22:32:05 STORY POSTED facebook@Vinzap-Finds 46f71cd7",
-  "22:32:13 STORY POSTED facebook@Vijayendra-Singh 46f71cd7"
+  "22:32:13 STORY POSTED facebook@Vijayendra-Singh 46f71cd7",
+  "12:01:01 READY 5b6987fc Electric Toothbrush (auto-approved)",
+  "12:01:04 POSTED facebook@Vinzap-Finds 5b6987fc: 1428352113685678_122126000817501659",
+  "12:01:08 POSTED facebook@Vijayendra-Singh 5b6987fc: 1317760538089559_122140755891480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797008507.5685298,
-  "facebook@Vijayendra-Singh": 1797008507.5685298,
-  "youtube": 1797004888.7079937
+  "facebook@Vinzap-Finds": 1797316261.8736074,
+  "facebook@Vijayendra-Singh": 1797316261.8736074,
+  "youtube": 1797004468.7079937
  },
- "n": 1167
+ "n": 1168
 }
