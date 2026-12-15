@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "c463f794",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Apex Compact Coffee Mug 300ml",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 349,
-    "was": 0,
-    "feats": [
-     "300 ML is the size you finish",
-     "Lid keeps the drink warm through",
-     "Slim handle sits close to the body"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Apex Compact Coffee Mug 300ml | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Apex Compact Coffee Mug 300ml"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nApex Compact Coffee Mug 300ml\n✔ 300 ML is the size you finish\n✔ Lid keeps the drink warm through\n✔ Slim handle sits close to the body\n\nOnly ₹349. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #homeessentials",
-   "title": "Apex Compact Coffee Mug 300ml | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796734896.953498,
-     "id": "3719421498212798",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796734896.953498,
-     "id": "kX1Q6PEPb2s",
-     "dry": false
-    }
-   },
-   "created": 1796734859.7131224,
-   "after": 0,
-   "handle": "apex-compact-coffee-mug-300-ml-with-handle-and-lid-matte-black-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/apex-compact-coffee-mug-300-ml-with-handle-and-lid-matte-black-1-pc",
-   "file": "c463f794.mp4",
-   "thumb": "c463f794_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1475008674113636"
-    }
-   }
-  },
-  {
    "id": "13376224",
    "status": "scheduled",
    "kind": "image",
@@ -4579,13 +4516,65 @@
    "product_url": "https://www.vinzapstore.in/product/b4fe7a12-e98b-4a1b-90c3-8e89a125e614",
    "file": "b366b884.jpg",
    "thumb": "b366b884.jpg"
+  },
+  {
+   "id": "c50d1c37",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "360 Degree Car Rear View Mirror Mobile",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 230,
+    "was": 690,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "360 Degree Car Rear View Mirror Mobile | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "360 Degree Car Rear View Mirror Mobile"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n360 Degree Car Rear View Mirror Mobile\n✔ Cash on Delivery available\n\nOnly ₹230 (was ₹690). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "360 Degree Car Rear View Mirror Mobile | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797325274.5490003,
+     "id": "2684349472025094",
+     "dry": false
+    }
+   },
+   "created": 1797325249.8614106,
+   "after": 0,
+   "handle": "b786c7b6-7360-45b4-a944-ab5ad63db7dc",
+   "product_url": "https://www.vinzapstore.in/product/b786c7b6-7360-45b4-a944-ab5ad63db7dc",
+   "file": "c50d1c37.mp4",
+   "thumb": "c50d1c37_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1861624411851982"
+    }
+   }
   }
  ],
- "last_post": 1797323445.5751307,
+ "last_post": 1797325274.5490003,
  "log": [
-  "16:31:38 POSTED facebook@Vinzap-Finds 15cf01ef: 1694498505499725",
-  "16:31:43 POSTED facebook@Vijayendra-Singh 15cf01ef: 1635013397871823",
-  "16:31:52 STORY POSTED facebook@Vinzap-Finds 15cf01ef",
   "16:32:02 STORY POSTED facebook@Vijayendra-Singh 15cf01ef",
   "17:01:21 READY d7aa1423 Glass Water Jug (auto-approved)",
   "17:01:24 POSTED facebook@Vinzap-Finds d7aa1423: 1428352113685678_122124679269501659",
@@ -4782,13 +4771,16 @@
   "13:31:59 STORY POSTED facebook@Vinzap-Finds 3ed8abec",
   "13:32:09 STORY POSTED facebook@Vijayendra-Singh 3ed8abec",
   "14:00:45 READY b366b884 Plastic S Shape Multi Hook Hanger For Shoes (auto-approved)",
-  "14:00:48 POSTED facebook@Vinzap-Finds b366b884: 1428352113685678_122126013123501659"
+  "14:00:48 POSTED facebook@Vinzap-Finds b366b884: 1428352113685678_122126013123501659",
+  "14:31:14 READY c50d1c37 360 Degree Car Rear View Mirror Mobile | Kitchen Organization (auto-approved)",
+  "14:31:19 POSTED facebook@Vinzap-Finds c50d1c37: 2684349472025094",
+  "14:31:27 STORY POSTED facebook@Vinzap-Finds c50d1c37"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797323445.5751307,
+  "facebook@Vinzap-Finds": 1797325274.5490003,
   "facebook@Vijayendra-Singh": 1797321693.0296483,
   "youtube": 1797318080.8058062
  },
- "n": 1172
+ "n": 1173
 }
