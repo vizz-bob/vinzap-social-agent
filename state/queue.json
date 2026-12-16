@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "b7b0987d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Self Adhesive Wall Hooks Wooden Look",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 399,
-    "was": 0,
-    "feats": [
-     "Value pack of 18 hooks",
-     "Strong pre-applied sticky backing",
-     "No drilling"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Self Adhesive Wall Hooks Wooden Look | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Self Adhesive Wall Hooks Wooden Look"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nSelf Adhesive Wall Hooks Wooden Look\n✔ Value pack of 18 hooks\n✔ Strong pre-applied sticky backing\n✔ No drilling\n\nOnly ₹399. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #cooking #homedecor",
-   "title": "Self Adhesive Wall Hooks Wooden Look | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796896889.260185,
-     "id": "2523653434830937",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796896889.260185,
-     "id": "VSHWq6XsEkc",
-     "dry": false
-    }
-   },
-   "created": 1796896851.3519666,
-   "after": 0,
-   "handle": "self-adhesive-wall-hooks-strong-sticky-wooden-look-hanger-no-drill-18-pc",
-   "product_url": "https://www.vinzapstore.in/products/self-adhesive-wall-hooks-strong-sticky-wooden-look-hanger-no-drill-18-pc",
-   "file": "b7b0987d.mp4",
-   "thumb": "b7b0987d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1639565767241190"
-    }
-   }
-  },
-  {
    "id": "b6122a9c",
    "status": "scheduled",
    "kind": "image",
@@ -4497,15 +4434,75 @@
    "product_url": "https://www.vinzapstore.in/product/7dcdbccc-ffc3-4fa2-abf7-ab2aa3c18e55",
    "file": "3fd9e3d0.jpg",
    "thumb": "3fd9e3d0.jpg"
+  },
+  {
+   "id": "c0473b53",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Hygiene Kit 3 In 1 Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 48,
+    "was": 144,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Hygiene Kit 3 In 1 Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Hygiene Kit 3 In 1 Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797440467.279854,
+     "id": "1693941285764323",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797440467.279854,
+     "id": "2365095754342457",
+     "dry": false
+    }
+   },
+   "created": 1797440442.3246398,
+   "after": 0,
+   "handle": "76ebb78c-154d-44e4-baed-0254888fc1e5",
+   "product_url": "https://www.vinzapstore.in/product/76ebb78c-154d-44e4-baed-0254888fc1e5",
+   "file": "c0473b53.mp4",
+   "thumb": "c0473b53_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1812486733193443"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1720386429583222"
+    }
+   }
   }
  ],
- "last_post": 1797438639.7226956,
+ "last_post": 1797440467.279854,
  "log": [
-  "13:01:06 POSTED facebook@Vinzap-Finds 5b8f09fa: 1428352113685678_122125106661501659",
-  "13:31:32 READY a17bcb68 Plastic Knife Organizer Stand | Home Decor (auto-approved)",
-  "13:31:38 POSTED facebook@Vinzap-Finds a17bcb68: 1762096302194989",
-  "13:31:43 POSTED facebook@Vijayendra-Singh a17bcb68: 1704627604690119",
-  "13:31:52 STORY POSTED facebook@Vinzap-Finds a17bcb68",
   "13:32:00 STORY POSTED facebook@Vijayendra-Singh a17bcb68",
   "14:01:01 READY e94636e7 Premium Round Tea Cup Set of 6 (auto-approved)",
   "14:01:08 POSTED facebook@Vinzap-Finds e94636e7: 1428352113685678_122125115877501659",
@@ -4700,13 +4697,18 @@
   "21:31:15 POSTED youtube c1c15201: OCsVodT8ljs",
   "21:31:29 STORY POSTED facebook@Vinzap-Finds c1c15201",
   "22:00:39 READY 3fd9e3d0 Kitchen Dustbin With Lid 25X22 Cm For Small (auto-approved)",
-  "22:00:44 POSTED facebook@Vinzap-Finds 3fd9e3d0: 1428352113685678_122126311299501659"
+  "22:00:44 POSTED facebook@Vinzap-Finds 3fd9e3d0: 1428352113685678_122126311299501659",
+  "22:31:07 READY c0473b53 Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization (auto-approved)",
+  "22:31:12 POSTED facebook@Vinzap-Finds c0473b53: 1693941285764323",
+  "22:31:17 POSTED facebook@Vijayendra-Singh c0473b53: 2365095754342457",
+  "22:31:26 STORY POSTED facebook@Vinzap-Finds c0473b53",
+  "22:31:34 STORY POSTED facebook@Vijayendra-Singh c0473b53"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797438639.7226956,
-  "facebook@Vijayendra-Singh": 1797435047.3256495,
+  "facebook@Vinzap-Finds": 1797440467.279854,
+  "facebook@Vijayendra-Singh": 1797440467.279854,
   "youtube": 1797436855.8237016
  },
- "n": 1210
+ "n": 1211
 }
