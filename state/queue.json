@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "d7aa1423",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Glass Water Jug",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 709,
-    "was": 0,
-    "feats": [
-     "7-piece drinkware set : 1 jug",
-     "Made from durable",
-     "Food-safe and hygienic material"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Glass Water Jug | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Glass Water Jug"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nGlass Water Jug\n✔ 7-piece drinkware set : 1 jug\n✔ Made from durable\n✔ Food-safe and hygienic material\n\nOnly ₹709. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Glass Water Jug",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796815881.1906269,
-     "id": "1428352113685678_122124679269501659",
-     "dry": false
-    }
-   },
-   "created": 1796815867.0811965,
-   "after": 0,
-   "handle": "supermom-marina-jug-with-6-glass-set",
-   "product_url": "https://www.vinzapstore.in/products/supermom-marina-jug-with-6-glass-set",
-   "file": "d7aa1423.jpg",
-   "thumb": "d7aa1423.jpg"
-  },
-  {
    "id": "031b8ade",
    "status": "scheduled",
    "kind": "reel",
@@ -4539,12 +4489,58 @@
      "id": "1165058773077931"
     }
    }
+  },
+  {
+   "id": "b1a5a56d",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Vertical Plastic Bag Holder Wall Mounted",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 118,
+    "was": 354,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Vertical Plastic Bag Holder Wall Mounted | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Vertical Plastic Bag Holder Wall Mounted"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nVertical Plastic Bag Holder Wall Mounted\n✔ Cash on Delivery available\n\nOnly ₹118 (was ₹354). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #kitchenorganization",
+   "title": "Vertical Plastic Bag Holder Wall Mounted",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797406236.7961287,
+     "id": "1428352113685678_122126220567501659",
+     "dry": false
+    }
+   },
+   "created": 1797406234.9916763,
+   "after": 0,
+   "handle": "ec851e18-9d3a-47f9-a257-de1e872e4152",
+   "product_url": "https://www.vinzapstore.in/product/ec851e18-9d3a-47f9-a257-de1e872e4152",
+   "file": "b1a5a56d.jpg",
+   "thumb": "b1a5a56d.jpg"
   }
  ],
- "last_post": 1797404494.5495408,
+ "last_post": 1797406236.7961287,
  "log": [
-  "15:01:03 POSTED facebook@Vinzap-Finds 1a057d84: 1428352113685678_122124897747501659",
-  "15:01:07 POSTED facebook@Vijayendra-Singh 1a057d84: 1317760538089559_122138854977480728",
   "15:31:29 READY b7b0987d Self Adhesive Wall Hooks Wooden Look | Cooking (auto-approved)",
   "15:31:34 POSTED facebook@Vinzap-Finds b7b0987d: 2523653434830937",
   "15:31:39 POSTED youtube b7b0987d: VSHWq6XsEkc",
@@ -4742,13 +4738,15 @@
   "12:31:34 READY 0411ea00 Heart Shape Pill Organizer Travel Friendly | Kitchen Organization (auto-approved)",
   "12:31:38 POSTED facebook@Vinzap-Finds 0411ea00: 2223969081567348",
   "12:31:43 POSTED youtube 0411ea00: -OV5S9HnB9E",
-  "12:31:50 STORY POSTED facebook@Vinzap-Finds 0411ea00"
+  "12:31:50 STORY POSTED facebook@Vinzap-Finds 0411ea00",
+  "13:00:36 READY b1a5a56d Vertical Plastic Bag Holder Wall Mounted (auto-approved)",
+  "13:00:40 POSTED facebook@Vinzap-Finds b1a5a56d: 1428352113685678_122126220567501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797404494.5495408,
+  "facebook@Vinzap-Finds": 1797406236.7961287,
   "facebook@Vijayendra-Singh": 1797402639.7170968,
   "youtube": 1797404494.5495408
  },
- "n": 1191
+ "n": 1192
 }
