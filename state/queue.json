@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "c446ed66",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Stainless Steel Citrus Juicer, Manual Hand",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 799,
-    "was": 0,
-    "feats": [
-     "Made of durable",
-     "Ridged reamer cone for quick",
-     "Built-in strainer to separate"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Stainless Steel Citrus Juicer, Manual Hand | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Stainless Steel Citrus Juicer, Manual Hand"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nStainless Steel Citrus Juicer, Manual Hand\n✔ Made of durable\n✔ Ridged reamer cone for quick\n✔ Built-in strainer to separate\n\nOnly ₹799. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Stainless Steel Citrus Juicer, Manual Hand | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796835757.5365427,
-     "id": "1825966175358196",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796835757.5365427,
-     "id": "1534683641886155",
-     "dry": false
-    }
-   },
-   "created": 1796835720.6097133,
-   "after": 0,
-   "handle": "stainless-steel-citrus-juicer-easy-manual-hand-press-for-fresh-juice",
-   "product_url": "https://www.vinzapstore.in/products/stainless-steel-citrus-juicer-easy-manual-hand-press-for-fresh-juice",
-   "file": "c446ed66.mp4",
-   "thumb": "c446ed66_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1912699923428740"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1811427166813891"
-    }
-   }
-  },
-  {
    "id": "6a29591e",
    "status": "posted",
    "kind": "image",
@@ -4521,14 +4454,71 @@
    "product_url": "https://www.vinzapstore.in/product/0d56d1da-ad79-4e64-905d-3784cbbbf1de",
    "file": "cb096d59.jpg",
    "thumb": "cb096d59.jpg"
+  },
+  {
+   "id": "2e543d3d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Bathroom Accessories Combo Set Travel",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 200,
+    "was": 600,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Bathroom Accessories Combo Set Travel | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Bathroom Accessories Combo Set Travel"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBathroom Accessories Combo Set Travel\n✔ Cash on Delivery available\n\nOnly ₹200 (was ₹600). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #combooffer #valuedeals #bathroomaccessories #homedecor #homedecorideas",
+   "title": "Bathroom Accessories Combo Set Travel | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797426067.0613925,
+     "id": "1725777715922354",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797426067.0613925,
+     "id": "IjEVypOWSKU",
+     "dry": false
+    }
+   },
+   "created": 1797426041.486681,
+   "after": 0,
+   "handle": "485fbe88-51bb-4fea-bd5b-68ecead962fc",
+   "product_url": "https://www.vinzapstore.in/product/485fbe88-51bb-4fea-bd5b-68ecead962fc",
+   "file": "2e543d3d.mp4",
+   "thumb": "2e543d3d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1021047761063879"
+    }
+   }
   }
  ],
- "last_post": 1797424237.0923922,
+ "last_post": 1797426067.0613925,
  "log": [
-  "20:31:50 READY 1829f212 Plastic Lunch Box | Home Essentials (auto-approved)",
-  "20:31:55 POSTED facebook@Vinzap-Finds 1829f212: 1177822078076410",
-  "20:32:03 STORY POSTED facebook@Vinzap-Finds 1829f212",
-  "21:00:59 READY 7de48bac Supermom Dual Tone Peeler (auto-approved)",
   "21:01:04 POSTED facebook@Vinzap-Finds 7de48bac: 1428352113685678_122124977667501659",
   "21:01:07 POSTED facebook@Vijayendra-Singh 7de48bac: 1317760538089559_122138963133480728",
   "21:31:33 READY 0eba1f52 Hot Water Bag | Home Decor Ideas (auto-approved)",
@@ -4724,13 +4714,17 @@
   "17:31:09 STORY POSTED facebook@Vinzap-Finds 776fcc6a",
   "18:00:37 READY cb096d59 Finger Guard Protector Kitchen Cutting (auto-approved)",
   "18:00:41 POSTED facebook@Vinzap-Finds cb096d59: 1428352113685678_122126259291501659",
-  "18:00:46 POSTED facebook@Vijayendra-Singh cb096d59: 1317760538089559_122141276061480728"
+  "18:00:46 POSTED facebook@Vijayendra-Singh cb096d59: 1317760538089559_122141276061480728",
+  "18:31:07 READY 2e543d3d Bathroom Accessories Combo Set Travel | Home Decor (auto-approved)",
+  "18:31:11 POSTED facebook@Vinzap-Finds 2e543d3d: 1725777715922354",
+  "18:31:17 POSTED youtube 2e543d3d: IjEVypOWSKU",
+  "18:31:28 STORY POSTED facebook@Vinzap-Finds 2e543d3d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797424237.0923922,
+  "facebook@Vinzap-Finds": 1797426067.0613925,
   "facebook@Vijayendra-Singh": 1797424237.0923922,
-  "youtube": 1797414847.250127
+  "youtube": 1797426067.0613925
  },
- "n": 1202
+ "n": 1203
 }
