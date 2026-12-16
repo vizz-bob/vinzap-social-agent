@@ -1,69 +1,6 @@
 {
  "items": [
   {
-   "id": "64dec090",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Professional Kitchen Knife Set",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 1509,
-    "was": 0,
-    "feats": [
-     "✅ 6-in-1 Multi-Purpose Set –",
-     "✅ Sharp Stainless Steel Blades –",
-     "✅ Non-Stick Yellow Blade Coating"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Professional Kitchen Knife Set | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Professional Kitchen Knife Set"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nProfessional Kitchen Knife Set\n✔ ✅ 6-in-1 Multi-Purpose Set –\n✔ ✅ Sharp Stainless Steel Blades –\n✔ ✅ Non-Stick Yellow Blade Coating\n\nOnly ₹1509. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Professional Kitchen Knife Set | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796886073.2920432,
-     "id": "1879512879853648",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1796886073.2920432,
-     "id": "EHsnHq9fsIw",
-     "dry": false
-    }
-   },
-   "created": 1796886045.2799923,
-   "after": 0,
-   "handle": "6-pcs-professional-kitchen-knife-set-with-chef-knives-cleaver-peeler-scissors",
-   "product_url": "https://www.vinzapstore.in/products/6-pcs-professional-kitchen-knife-set-with-chef-knives-cleaver-peeler-scissors",
-   "file": "64dec090.mp4",
-   "thumb": "64dec090_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1488288239925281"
-    }
-   }
-  },
-  {
    "id": "1283f0a0",
    "status": "scheduled",
    "kind": "image",
@@ -4507,15 +4444,75 @@
    "product_url": "https://www.vinzapstore.in/product/ffe6524c-12cc-42be-86b0-44cad36114e5",
    "file": "2d5c3295.jpg",
    "thumb": "2d5c3295.jpg"
+  },
+  {
+   "id": "8a960e7f",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Glossy Plastic Glass Set Lightweight",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 230,
+    "was": 690,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Glossy Plastic Glass Set Lightweight | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Glossy Plastic Glass Set Lightweight"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGlossy Plastic Glass Set Lightweight\n✔ Cash on Delivery available\n\nOnly ₹230 (was ₹690). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Glossy Plastic Glass Set Lightweight | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797429667.614173,
+     "id": "1182660107577179",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797429667.614173,
+     "id": "30575600108696382",
+     "dry": false
+    }
+   },
+   "created": 1797429643.4925342,
+   "after": 0,
+   "handle": "da17704b-db9c-4934-a2b5-8821a6328a3b",
+   "product_url": "https://www.vinzapstore.in/product/da17704b-db9c-4934-a2b5-8821a6328a3b",
+   "file": "8a960e7f.mp4",
+   "thumb": "8a960e7f_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1760498359040316"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1485762783716131"
+    }
+   }
   }
  ],
- "last_post": 1797427847.51651,
+ "last_post": 1797429667.614173,
  "log": [
-  "21:31:33 READY 0eba1f52 Hot Water Bag | Home Decor Ideas (auto-approved)",
-  "21:31:37 POSTED facebook@Vinzap-Finds 0eba1f52: 1505275764883634",
-  "21:31:46 POSTED youtube 0eba1f52: wXgyOYbKUqI",
-  "21:32:00 STORY POSTED facebook@Vinzap-Finds 0eba1f52",
-  "22:02:28 READY c862d811 Microfiber Chenille Hanging Hand Towel (auto-approved)",
   "22:02:32 POSTED facebook@Vinzap-Finds c862d811: 1428352113685678_122124989301501659",
   "22:31:38 READY 35a7904c Stainless Steel Dinner Spoon | Cooking (auto-approved)",
   "22:31:41 POSTED facebook@Vinzap-Finds 35a7904c: 1701170831737971",
@@ -4710,13 +4707,18 @@
   "18:31:17 POSTED youtube 2e543d3d: IjEVypOWSKU",
   "18:31:28 STORY POSTED facebook@Vinzap-Finds 2e543d3d",
   "19:00:47 READY 2d5c3295 Plastic Wall Mounted Pegboard Kitchen (auto-approved)",
-  "19:00:51 POSTED facebook@Vinzap-Finds 2d5c3295: 1428352113685678_122126270781501659"
+  "19:00:51 POSTED facebook@Vinzap-Finds 2d5c3295: 1428352113685678_122126270781501659",
+  "19:31:07 READY 8a960e7f Glossy Plastic Glass Set Lightweight | Home Decor (auto-approved)",
+  "19:31:14 POSTED facebook@Vinzap-Finds 8a960e7f: 1182660107577179",
+  "19:31:21 POSTED facebook@Vijayendra-Singh 8a960e7f: 30575600108696382",
+  "19:31:34 STORY POSTED facebook@Vinzap-Finds 8a960e7f",
+  "19:31:46 STORY POSTED facebook@Vijayendra-Singh 8a960e7f"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797427847.51651,
-  "facebook@Vijayendra-Singh": 1797424237.0923922,
+  "facebook@Vinzap-Finds": 1797429667.614173,
+  "facebook@Vijayendra-Singh": 1797429667.614173,
   "youtube": 1797426067.0613925
  },
- "n": 1204
+ "n": 1205
 }
