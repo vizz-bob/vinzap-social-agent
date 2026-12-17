@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "c862d811",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Chenille Hanging Hand Towel",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 319,
-    "was": 0,
-    "feats": [
-     "Soft microfiber chenille strands",
-     "Dense fibre texture helps absorb",
-     "Integrated hanging loop offers"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Microfiber Chenille Hanging Hand Towel | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Chenille Hanging Hand Towel"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nMicrofiber Chenille Hanging Hand Towel\n✔ Soft microfiber chenille strands\n✔ Dense fibre texture helps absorb\n✔ Integrated hanging loop offers\n\nOnly ₹319. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #homedecorideas #trendingshorts",
-   "title": "Microfiber Chenille Hanging Hand Towel",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796920348.510375,
-     "id": "1428352113685678_122124989301501659",
-     "dry": false
-    }
-   },
-   "created": 1796920333.9904647,
-   "after": 0,
-   "handle": "microfiber-chenille-hanging-hand-towel-for-bathroom-and-kitchen-cleaning-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/microfiber-chenille-hanging-hand-towel-for-bathroom-and-kitchen-cleaning-1-pc",
-   "file": "c862d811.jpg",
-   "thumb": "c862d811.jpg"
-  },
-  {
    "id": "35a7904c",
    "status": "scheduled",
    "kind": "reel",
@@ -4477,13 +4427,64 @@
      "id": "1708335007590141"
     }
    }
+  },
+  {
+   "id": "49ff3100",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ball Design Car Push Start Button Cover",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 333,
+    "was": 999,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ball Design Car Push Start Button Cover"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Ball Design Car Push Start Button Cover",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797510640.811245,
+     "id": "1428352113685678_122126478657501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797510640.811245,
+     "id": "1317760538089559_122141700873480728",
+     "dry": false
+    }
+   },
+   "created": 1797510639.894875,
+   "after": 0,
+   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "file": "49ff3100.jpg",
+   "thumb": "49ff3100.jpg"
   }
  ],
- "last_post": 1797508860.0124433,
+ "last_post": 1797510640.811245,
  "log": [
-  "19:32:21 STORY POSTED facebook@Vijayendra-Singh 3a8cec46",
-  "20:01:06 READY febebdff Silicone Ice Cube Maker Cup (auto-approved)",
-  "20:01:10 POSTED facebook@Vinzap-Finds febebdff: 1428352113685678_122125184031501659",
   "20:31:47 READY 1bfce6d2 Stainless Steel Frying Skimmer Strainer | Kitchen Gadgets (auto-approved)",
   "20:31:53 POSTED facebook@Vinzap-Finds 1bfce6d2: 1840903763884655",
   "20:32:07 STORY POSTED facebook@Vinzap-Finds 1bfce6d2",
@@ -4680,13 +4681,16 @@
   "17:00:45 POSTED facebook@Vinzap-Finds 1fa22a16: 1428352113685678_122126468367501659",
   "17:31:00 READY fb2fb019 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
   "17:31:03 POSTED facebook@Vinzap-Finds fb2fb019: 1025540120054166",
-  "17:31:13 STORY POSTED facebook@Vinzap-Finds fb2fb019"
+  "17:31:13 STORY POSTED facebook@Vinzap-Finds fb2fb019",
+  "18:00:40 READY 49ff3100 Ball Design Car Push Start Button Cover (auto-approved)",
+  "18:00:44 POSTED facebook@Vinzap-Finds 49ff3100: 1428352113685678_122126478657501659",
+  "18:00:47 POSTED facebook@Vijayendra-Singh 49ff3100: 1317760538089559_122141700873480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797508860.0124433,
-  "facebook@Vijayendra-Singh": 1797505269.1569128,
-  "youtube": 1797501676.2473376
+  "facebook@Vinzap-Finds": 1797510640.811245,
+  "facebook@Vijayendra-Singh": 1797510640.811245,
+  "youtube": 1797501256.2473376
  },
- "n": 1223
+ "n": 1224
 }
