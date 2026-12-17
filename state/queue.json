@@ -1,63 +1,6 @@
 {
  "items": [
   {
-   "id": "e5e8aaec",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Soap Dispensing Dishwand Scrubber Brush,",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 159,
-    "was": 0,
-    "feats": [
-     "Built-in soap dispenser handle",
-     "Strong dual-layer sponge head",
-     "Long ergonomic handle for better"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Soap Dispensing Dishwand Scrubber Brush, | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Soap Dispensing Dishwand Scrubber Brush,"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nSoap Dispensing Dishwand Scrubber Brush,\n✔ Built-in soap dispenser handle\n✔ Strong dual-layer sponge head\n✔ Long ergonomic handle for better\n\nOnly ₹159. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #kitchenhacks #homeessentials",
-   "title": "Soap Dispensing Dishwand Scrubber Brush, | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796904107.1375299,
-     "id": "1697276738857807",
-     "dry": false
-    }
-   },
-   "created": 1796904075.7907274,
-   "after": 0,
-   "handle": "heavy-duty-soap-dispensing-dishwand-scrubber-brush-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/heavy-duty-soap-dispensing-dishwand-scrubber-brush-1-pc",
-   "file": "e5e8aaec.mp4",
-   "thumb": "e5e8aaec_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "3195258584001272"
-    }
-   }
-  },
-  {
    "id": "3c699cb2",
    "status": "posted",
    "kind": "image",
@@ -4497,15 +4440,75 @@
    "product_url": "https://www.vinzapstore.in/product/f8dc655a-8785-4076-b24e-a97272025128",
    "file": "8519b687.jpg",
    "thumb": "8519b687.jpg"
+  },
+  {
+   "id": "cc7656d7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "7 Day Weekly Plastic Pill Box Organizer",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 100,
+    "was": 300,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "7 Day Weekly Plastic Pill Box Organizer | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "7 Day Weekly Plastic Pill Box Organizer"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n7 Day Weekly Plastic Pill Box Organizer\n✔ Cash on Delivery available\n\nOnly ₹100 (was ₹300). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "7 Day Weekly Plastic Pill Box Organizer | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797494453.4299793,
+     "id": "1160695589697537",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797494453.4299793,
+     "id": "1123394274087939",
+     "dry": false
+    }
+   },
+   "created": 1797494434.9582267,
+   "after": 0,
+   "handle": "6f78bc7f-cdbd-43c0-bc9e-08233e7a0a9a",
+   "product_url": "https://www.vinzapstore.in/product/6f78bc7f-cdbd-43c0-bc9e-08233e7a0a9a",
+   "file": "cc7656d7.mp4",
+   "thumb": "cc7656d7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1568161418455703"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1182642764261197"
+    }
+   }
   }
  ],
- "last_post": 1797492635.2392783,
+ "last_post": 1797494453.4299793,
  "log": [
-  "15:31:28 READY de644517 Stainless Steel Potato Peeler | Kitchen Organization (auto-approved)",
-  "15:31:33 POSTED facebook@Vinzap-Finds de644517: 1195657969904472",
-  "15:31:40 POSTED youtube de644517: WqxdFmlCoR4",
-  "15:31:49 STORY POSTED facebook@Vinzap-Finds de644517",
-  "16:01:03 READY 93196114 Premium Silicone Drink Coaster, Mixed (auto-approved)",
   "16:01:07 POSTED facebook@Vinzap-Finds 93196114: 1428352113685678_122125137219501659",
   "16:31:27 READY 06f0dd92 Premium Plastic Tea and Coffee Cup Mug | Cooking (auto-approved)",
   "16:31:31 POSTED facebook@Vinzap-Finds 06f0dd92: 1017358471431736",
@@ -4700,13 +4703,18 @@
   "12:31:19 POSTED youtube a0319f62: q0tJ7qbwhqg",
   "12:31:28 STORY POSTED facebook@Vinzap-Finds a0319f62",
   "13:00:35 READY 8519b687 Self Adhesive Hooks For Cable Management (auto-approved)",
-  "13:00:37 POSTED facebook@Vinzap-Finds 8519b687: 1428352113685678_122126436165501659"
+  "13:00:37 POSTED facebook@Vinzap-Finds 8519b687: 1428352113685678_122126436165501659",
+  "13:30:53 READY cc7656d7 7 Day Weekly Plastic Pill Box Organizer | Kitchen Hacks (auto-approved)",
+  "13:30:58 POSTED facebook@Vinzap-Finds cc7656d7: 1160695589697537",
+  "13:31:03 POSTED facebook@Vijayendra-Singh cc7656d7: 1123394274087939",
+  "13:31:14 STORY POSTED facebook@Vinzap-Finds cc7656d7",
+  "13:31:22 STORY POSTED facebook@Vijayendra-Singh cc7656d7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797492635.2392783,
-  "facebook@Vijayendra-Singh": 1797489045.302087,
+  "facebook@Vinzap-Finds": 1797494453.4299793,
+  "facebook@Vijayendra-Singh": 1797494453.4299793,
   "youtube": 1797490869.4122045
  },
- "n": 1214
+ "n": 1215
 }
