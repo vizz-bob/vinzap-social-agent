@@ -1,62 +1,6 @@
 {
  "items": [
   {
-   "id": "3c699cb2",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Cartoon Self Adhesive Hooks, Set of 2",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 99,
-    "was": 0,
-    "feats": [
-     "【Durable Materials】 The carefully",
-     "The hooks are very easy",
-     "Suitable for hanging small items"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Cartoon Self Adhesive Hooks, Set of 2 | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Cartoon Self Adhesive Hooks, Set of 2"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nCartoon Self Adhesive Hooks, Set of 2\n✔ 【Durable Materials】 The carefully\n✔ The hooks are very easy\n✔ Suitable for hanging small items\n\nOnly ₹99. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Cartoon Self Adhesive Hooks, Set of 2",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796905868.1734397,
-     "id": "1428352113685678_122124938889501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796905868.1734397,
-     "id": "1317760538089559_122138913201480728",
-     "dry": false
-    }
-   },
-   "created": 1796905854.4228501,
-   "after": 0,
-   "handle": "multipurpose-strong-cartoon-hook-self-adhesive-hooks-2-pc-set",
-   "product_url": "https://www.vinzapstore.in/products/multipurpose-strong-cartoon-hook-self-adhesive-hooks-2-pc-set",
-   "file": "3c699cb2.jpg",
-   "thumb": "3c699cb2.jpg"
-  },
-  {
    "id": "315e540d",
    "status": "scheduled",
    "kind": "reel",
@@ -4505,12 +4449,58 @@
      "id": "1182642764261197"
     }
    }
+  },
+  {
+   "id": "80e06e2f",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "5 In 1 Kitchenware Tool Set With Serving",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 798,
+    "was": 2394,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "5 In 1 Kitchenware Tool Set With Serving | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "5 In 1 Kitchenware Tool Set With Serving"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n5 In 1 Kitchenware Tool Set With Serving\n✔ Cash on Delivery available\n\nOnly ₹798 (was ₹2394). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "5 In 1 Kitchenware Tool Set With Serving",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797496254.74172,
+     "id": "1428352113685678_122126443329501659",
+     "dry": false
+    }
+   },
+   "created": 1797496252.611212,
+   "after": 0,
+   "handle": "c9b68702-5c08-4236-af2e-734acf8190ef",
+   "product_url": "https://www.vinzapstore.in/product/c9b68702-5c08-4236-af2e-734acf8190ef",
+   "file": "80e06e2f.jpg",
+   "thumb": "80e06e2f.jpg"
   }
  ],
- "last_post": 1797494453.4299793,
+ "last_post": 1797496254.74172,
  "log": [
-  "16:01:07 POSTED facebook@Vinzap-Finds 93196114: 1428352113685678_122125137219501659",
-  "16:31:27 READY 06f0dd92 Premium Plastic Tea and Coffee Cup Mug | Cooking (auto-approved)",
   "16:31:31 POSTED facebook@Vinzap-Finds 06f0dd92: 1017358471431736",
   "16:31:36 POSTED facebook@Vijayendra-Singh 06f0dd92: 2130423704275064",
   "16:31:43 STORY POSTED facebook@Vinzap-Finds 06f0dd92",
@@ -4708,13 +4698,15 @@
   "13:30:58 POSTED facebook@Vinzap-Finds cc7656d7: 1160695589697537",
   "13:31:03 POSTED facebook@Vijayendra-Singh cc7656d7: 1123394274087939",
   "13:31:14 STORY POSTED facebook@Vinzap-Finds cc7656d7",
-  "13:31:22 STORY POSTED facebook@Vijayendra-Singh cc7656d7"
+  "13:31:22 STORY POSTED facebook@Vijayendra-Singh cc7656d7",
+  "14:00:54 READY 80e06e2f 5 In 1 Kitchenware Tool Set With Serving (auto-approved)",
+  "14:00:58 POSTED facebook@Vinzap-Finds 80e06e2f: 1428352113685678_122126443329501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797494453.4299793,
+  "facebook@Vinzap-Finds": 1797496254.74172,
   "facebook@Vijayendra-Singh": 1797494453.4299793,
   "youtube": 1797490869.4122045
  },
- "n": 1215
+ "n": 1216
 }
