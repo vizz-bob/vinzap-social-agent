@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "a17bcb68",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Knife Organizer Stand",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 199,
-    "was": 0,
-    "feats": [
-     "SPACE SAVING: The angled slots",
-     "ORGANIZATION: The space saving",
-     "NON-SLIP: The organizer has"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Plastic Knife Organizer Stand | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Knife Organizer Stand"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nPlastic Knife Organizer Stand\n✔ SPACE SAVING: The angled slots\n✔ ORGANIZATION: The space saving\n✔ NON-SLIP: The organizer has\n\nOnly ₹199. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Plastic Knife Organizer Stand | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796976092.5624502,
-     "id": "1762096302194989",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796976092.5624502,
-     "id": "1704627604690119",
-     "dry": false
-    }
-   },
-   "created": 1796976053.6759486,
-   "after": 0,
-   "handle": "5914-plastic-kitchen-knife-drawer-organizer-knife-stand-storage-for-your-kitchen-replace-your-knife-block-with-a-revolutionary-product-clear-your-counter-top-of-clutter-and-easily-identify-the-desired-knife-1pc",
-   "product_url": "https://www.vinzapstore.in/products/5914-plastic-kitchen-knife-drawer-organizer-knife-stand-storage-for-your-kitchen-replace-your-knife-block-with-a-revolutionary-product-clear-your-counter-top-of-clutter-and-easily-identify-the-desired-knife-1pc",
-   "file": "a17bcb68.mp4",
-   "thumb": "a17bcb68_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1195749672851399"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1896522924712367"
-    }
-   }
-  },
-  {
    "id": "e94636e7",
    "status": "scheduled",
    "kind": "image",
@@ -4467,13 +4400,65 @@
    "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
    "file": "f4ee6427.jpg",
    "thumb": "f4ee6427.jpg"
+  },
+  {
+   "id": "6111654e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 444,
+    "was": 899,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Toothbrush | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Toothbrush | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797519676.0253375,
+     "id": "1660671569140754",
+     "dry": false
+    }
+   },
+   "created": 1797519651.8356843,
+   "after": 0,
+   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "file": "6111654e.mp4",
+   "thumb": "6111654e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4453961191510542"
+    }
+   }
   }
  ],
- "last_post": 1797517836.1161416,
+ "last_post": 1797519676.0253375,
  "log": [
-  "22:31:52 POSTED facebook@Vinzap-Finds 46f71cd7: 1156929780460843",
-  "22:31:57 POSTED facebook@Vijayendra-Singh 46f71cd7: 1637365658194075",
-  "22:32:05 STORY POSTED facebook@Vinzap-Finds 46f71cd7",
   "22:32:13 STORY POSTED facebook@Vijayendra-Singh 46f71cd7",
   "12:01:01 READY 5b6987fc Electric Toothbrush (auto-approved)",
   "12:01:04 POSTED facebook@Vinzap-Finds 5b6987fc: 1428352113685678_122126000817501659",
@@ -4670,13 +4655,16 @@
   "19:31:28 STORY POSTED facebook@Vinzap-Finds 29087b3b",
   "19:31:37 STORY POSTED facebook@Vijayendra-Singh 29087b3b",
   "20:00:36 READY f4ee6427 Ball Design Car Push Start Button Cover (auto-approved)",
-  "20:00:41 POSTED facebook@Vinzap-Finds f4ee6427: 1428352113685678_122126496663501659"
+  "20:00:41 POSTED facebook@Vinzap-Finds f4ee6427: 1428352113685678_122126496663501659",
+  "20:31:16 READY 6111654e Electric Toothbrush | Home Decor Ideas (auto-approved)",
+  "20:31:24 POSTED facebook@Vinzap-Finds 6111654e: 1660671569140754",
+  "20:31:34 STORY POSTED facebook@Vinzap-Finds 6111654e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797517836.1161416,
+  "facebook@Vinzap-Finds": 1797519676.0253375,
   "facebook@Vijayendra-Singh": 1797516070.6025352,
   "youtube": 1797512466.4389327
  },
- "n": 1228
+ "n": 1229
 }
