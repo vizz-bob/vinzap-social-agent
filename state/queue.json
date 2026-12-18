@@ -1,73 +1,6 @@
 {
  "items": [
   {
-   "id": "06f0dd92",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Premium Plastic Tea and Coffee Cup Mug",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 149,
-    "was": 0,
-    "feats": [
-     "【ENJOY YOUR MUGS】 - Plastic cup",
-     "【MULTI PURPOSES】 - Perfect",
-     "【HIGH QUANTITY】 - Premium plastic"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Premium Plastic Tea and Coffee Cup Mug | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Premium Plastic Tea and Coffee Cup Mug"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nPremium Plastic Tea and Coffee Cup Mug\n✔ 【ENJOY YOUR MUGS】 - Plastic cup\n✔ 【MULTI PURPOSES】 - Perfect\n✔ 【HIGH QUANTITY】 - Premium plastic\n\nOnly ₹149. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #cooking #homedecor",
-   "title": "Premium Plastic Tea and Coffee Cup Mug | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796986888.0063562,
-     "id": "1017358471431736",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1796986888.0063562,
-     "id": "2130423704275064",
-     "dry": false
-    }
-   },
-   "created": 1796986853.3757372,
-   "after": 0,
-   "handle": "premium-plastic-coffee-tea-cups-mug-with-handle-1-pc-with-color-box-mix-color",
-   "product_url": "https://www.vinzapstore.in/products/premium-plastic-coffee-tea-cups-mug-with-handle-1-pc-with-color-box-mix-color",
-   "file": "06f0dd92.mp4",
-   "thumb": "06f0dd92_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1152831134308964"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1981574676581571"
-    }
-   }
-  },
-  {
    "id": "d75ed271",
    "status": "scheduled",
    "kind": "image",
@@ -4465,14 +4398,71 @@
    "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
    "file": "8627dda8.jpg",
    "thumb": "8627dda8.jpg"
+  },
+  {
+   "id": "c7888ef9",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ball Design Car Push Start Button Cover",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 333,
+    "was": 999,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ball Design Car Push Start Button Cover"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797577257.1553943,
+     "id": "1050248050668219",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797577257.1553943,
+     "id": "Ml0kiSiHBdY",
+     "dry": false
+    }
+   },
+   "created": 1797577240.237936,
+   "after": 0,
+   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "file": "c7888ef9.mp4",
+   "thumb": "c7888ef9_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1783990759331967"
+    }
+   }
   }
  ],
- "last_post": 1797575444.8823094,
+ "last_post": 1797577257.1553943,
  "log": [
-  "14:31:14 READY c50d1c37 360 Degree Car Rear View Mirror Mobile | Kitchen Organization (auto-approved)",
-  "14:31:19 POSTED facebook@Vinzap-Finds c50d1c37: 2684349472025094",
-  "14:31:27 STORY POSTED facebook@Vinzap-Finds c50d1c37",
-  "15:00:46 READY e227c339 Blanket Storage Bag Large 60X47X33 Cm (auto-approved)",
   "15:00:50 POSTED facebook@Vinzap-Finds e227c339: 1428352113685678_122126020941501659",
   "15:00:53 POSTED facebook@Vijayendra-Singh e227c339: 1317760538089559_122140853691480728",
   "15:31:05 READY 389d8d0b Plastic Leaf Suction Cup Soap Holder Wall | Cooking (auto-approved)",
@@ -4668,13 +4658,17 @@
   "22:31:34 STORY POSTED facebook@Vijayendra-Singh c2451a89",
   "12:00:44 READY 8627dda8 Ball Design Car Push Start Button Cover (auto-approved)",
   "12:00:48 POSTED facebook@Vinzap-Finds 8627dda8: 1428352113685678_122126619669501659",
-  "12:00:51 POSTED facebook@Vijayendra-Singh 8627dda8: 1317760538089559_122141942253480728"
+  "12:00:51 POSTED facebook@Vijayendra-Singh 8627dda8: 1317760538089559_122141942253480728",
+  "12:30:57 READY c7888ef9 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
+  "12:31:01 POSTED facebook@Vinzap-Finds c7888ef9: 1050248050668219",
+  "12:31:06 POSTED youtube c7888ef9: Ml0kiSiHBdY",
+  "12:31:19 STORY POSTED facebook@Vinzap-Finds c7888ef9"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797575444.8823094,
+  "facebook@Vinzap-Finds": 1797577257.1553943,
   "facebook@Vijayendra-Singh": 1797575444.8823094,
-  "youtube": 1797522847.2440777
+  "youtube": 1797577257.1553943
  },
- "n": 1234
+ "n": 1235
 }
