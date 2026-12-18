@@ -1,56 +1,6 @@
 {
  "items": [
   {
-   "id": "d75ed271",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Transparent Plastic Cup",
-    "strip": "Home & Kitchen Special  |  Home & Kitchen",
-    "price": 299,
-    "was": 0,
-    "feats": [
-     "Transparent body lets you see",
-     "Comfortable side handle",
-     "Anti-slip grip band around"
-    ],
-    "label2": "SPECIAL",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Transparent Plastic Cup | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Transparent Plastic Cup"
-   },
-   "caption": "Make your kitchen easier today 🍳\n\nTransparent Plastic Cup\n✔ Transparent body lets you see\n✔ Comfortable side handle\n✔ Anti-slip grip band around\n\nOnly ₹299. Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #mug #giftideas #trendingshorts #kitchenhacks",
-   "title": "Transparent Plastic Cup",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1796988719.873709,
-     "id": "1428352113685678_122125151343501659",
-     "dry": false
-    }
-   },
-   "created": 1796988705.3113084,
-   "after": 0,
-   "handle": "transparent-plastic-cup-with-handle-reusable-water-tea-and-coffee-mug-1-pc",
-   "product_url": "https://www.vinzapstore.in/products/transparent-plastic-cup-with-handle-reusable-water-tea-and-coffee-mug-1-pc",
-   "file": "d75ed271.jpg",
-   "thumb": "d75ed271.jpg"
-  },
-  {
    "id": "4d0f4728",
    "status": "scheduled",
    "kind": "reel",
@@ -4459,12 +4409,58 @@
      "id": "1783990759331967"
     }
    }
+  },
+  {
+   "id": "b959d2a6",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ball Design Car Push Start Button Cover",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 333,
+    "was": 999,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ball Design Car Push Start Button Cover"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Ball Design Car Push Start Button Cover",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797579041.1193466,
+     "id": "1428352113685678_122126627001501659",
+     "dry": false
+    }
+   },
+   "created": 1797579039.6193094,
+   "after": 0,
+   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "file": "b959d2a6.jpg",
+   "thumb": "b959d2a6.jpg"
   }
  ],
- "last_post": 1797577257.1553943,
+ "last_post": 1797579041.1193466,
  "log": [
-  "15:00:50 POSTED facebook@Vinzap-Finds e227c339: 1428352113685678_122126020941501659",
-  "15:00:53 POSTED facebook@Vijayendra-Singh e227c339: 1317760538089559_122140853691480728",
   "15:31:05 READY 389d8d0b Plastic Leaf Suction Cup Soap Holder Wall | Cooking (auto-approved)",
   "15:31:11 POSTED facebook@Vinzap-Finds 389d8d0b: 1678263377412875",
   "15:31:15 POSTED youtube 389d8d0b: C228mTtl1RA",
@@ -4662,13 +4658,15 @@
   "12:30:57 READY c7888ef9 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
   "12:31:01 POSTED facebook@Vinzap-Finds c7888ef9: 1050248050668219",
   "12:31:06 POSTED youtube c7888ef9: Ml0kiSiHBdY",
-  "12:31:19 STORY POSTED facebook@Vinzap-Finds c7888ef9"
+  "12:31:19 STORY POSTED facebook@Vinzap-Finds c7888ef9",
+  "13:00:41 READY b959d2a6 Ball Design Car Push Start Button Cover (auto-approved)",
+  "13:00:45 POSTED facebook@Vinzap-Finds b959d2a6: 1428352113685678_122126627001501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797577257.1553943,
+  "facebook@Vinzap-Finds": 1797579041.1193466,
   "facebook@Vijayendra-Singh": 1797575444.8823094,
   "youtube": 1797577257.1553943
  },
- "n": 1235
+ "n": 1236
 }
