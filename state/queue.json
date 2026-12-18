@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "a43e5242",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797318080.8058062,
-     "id": "1718410519942943",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797318080.8058062,
-     "id": "F6zBgGzkGqk",
-     "dry": false
-    }
-   },
-   "created": 1797318055.4580324,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "a43e5242.mp4",
-   "thumb": "a43e5242_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "4231185363682233"
-    }
-   }
-  },
-  {
    "id": "a9f46fee",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
    "file": "825db907.jpg",
    "thumb": "825db907.jpg"
+  },
+  {
+   "id": "c771aeb7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ball Design Car Push Start Button Cover",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 333,
+    "was": 999,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ball Design Car Push Start Button Cover"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797602471.021773,
+     "id": "1179689507811547",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797602471.021773,
+     "id": "1750160770170857",
+     "dry": false
+    }
+   },
+   "created": 1797602446.1815798,
+   "after": 0,
+   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "file": "c771aeb7.mp4",
+   "thumb": "c771aeb7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "29573162455638069"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1151942827736188"
+    }
+   }
   }
  ],
- "last_post": 1797600681.25393,
+ "last_post": 1797602471.021773,
  "log": [
-  "21:31:19 READY e478be55 3 In 1 Garden Hand Tool Set Spade Rake | Home Decor Ideas (auto-approved)",
-  "21:31:23 POSTED facebook@Vinzap-Finds e478be55: 1931500704885485",
-  "21:31:29 POSTED youtube e478be55: JCebB3TYEcU",
-  "21:31:36 STORY POSTED facebook@Vinzap-Finds e478be55",
-  "22:01:10 READY ca949c43 2 In 1 Double Layer Plastic Soap Dish (auto-approved)",
   "22:01:14 POSTED facebook@Vinzap-Finds ca949c43: 1428352113685678_122126088981501659",
   "22:31:11 READY bbf922de Disposable Cleaning Cloth Roll Microfiber | Home Decor (auto-approved)",
   "22:31:16 POSTED facebook@Vinzap-Finds bbf922de: 1420637296590424",
@@ -4636,13 +4635,18 @@
   "18:31:14 POSTED youtube df5c65eb: q5UeoXCEeZ0",
   "18:31:24 STORY POSTED facebook@Vinzap-Finds df5c65eb",
   "19:01:21 READY 825db907 Electric Toothbrush (auto-approved)",
-  "19:01:27 POSTED facebook@Vinzap-Finds 825db907: 1428352113685678_122126676051501659"
+  "19:01:27 POSTED facebook@Vinzap-Finds 825db907: 1428352113685678_122126676051501659",
+  "19:31:11 READY c771aeb7 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
+  "19:31:16 POSTED facebook@Vinzap-Finds c771aeb7: 1179689507811547",
+  "19:31:20 POSTED facebook@Vijayendra-Singh c771aeb7: 1750160770170857",
+  "19:31:30 STORY POSTED facebook@Vinzap-Finds c771aeb7",
+  "19:31:38 STORY POSTED facebook@Vijayendra-Singh c771aeb7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797600681.25393,
-  "facebook@Vijayendra-Singh": 1797597036.6394427,
+  "facebook@Vinzap-Finds": 1797602471.021773,
+  "facebook@Vijayendra-Singh": 1797602471.021773,
   "youtube": 1797598864.826046
  },
- "n": 1248
+ "n": 1249
 }
