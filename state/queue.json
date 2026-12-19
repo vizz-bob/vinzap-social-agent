@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "e478be55",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "3 In 1 Garden Hand Tool Set Spade Rake",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 342,
-    "was": 1026,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "3 In 1 Garden Hand Tool Set Spade Rake | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "3 In 1 Garden Hand Tool Set Spade Rake"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n3 In 1 Garden Hand Tool Set Spade Rake\n✔ Cash on Delivery available\n\nOnly ₹342 (was ₹1026). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
-   "title": "3 In 1 Garden Hand Tool Set Spade Rake | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797350479.9461706,
-     "id": "1931500704885485",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797350479.9461706,
-     "id": "JCebB3TYEcU",
-     "dry": false
-    }
-   },
-   "created": 1797350453.1721199,
-   "after": 0,
-   "handle": "3f22c2d0-e903-4f5e-b10a-5b221417e200",
-   "product_url": "https://www.vinzapstore.in/product/3f22c2d0-e903-4f5e-b10a-5b221417e200",
-   "file": "e478be55.mp4",
-   "thumb": "e478be55_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1700100611461262"
-    }
-   }
-  },
-  {
    "id": "ca949c43",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/5e68bffa-5223-4969-a7d5-c810dc567259",
    "file": "0b3088fe.jpg",
    "thumb": "0b3088fe.jpg"
+  },
+  {
+   "id": "b3fca090",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Printed Knot Hairband Comfortable For Women",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 40,
+    "was": 120,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Printed Knot Hairband Comfortable For Women | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Printed Knot Hairband Comfortable For Women"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPrinted Knot Hairband Comfortable For Women\n✔ Cash on Delivery available\n\nOnly ₹40 (was ₹120). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Printed Knot Hairband Comfortable For Women | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797681682.4107115,
+     "id": "3210087776049504",
+     "dry": false
+    }
+   },
+   "created": 1797681664.562847,
+   "after": 0,
+   "handle": "137257cc-a9fb-4f30-b247-e4bc5dac1038",
+   "product_url": "https://www.vinzapstore.in/product/137257cc-a9fb-4f30-b247-e4bc5dac1038",
+   "file": "b3fca090.mp4",
+   "thumb": "b3fca090_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1844776376854779"
+    }
+   }
   }
  ],
- "last_post": 1797679884.1048176,
+ "last_post": 1797681682.4107115,
  "log": [
-  "19:31:14 POSTED facebook@Vinzap-Finds 8a960e7f: 1182660107577179",
-  "19:31:21 POSTED facebook@Vijayendra-Singh 8a960e7f: 30575600108696382",
-  "19:31:34 STORY POSTED facebook@Vinzap-Finds 8a960e7f",
   "19:31:46 STORY POSTED facebook@Vijayendra-Singh 8a960e7f",
   "20:03:09 READY e8011c5f Wall Mounted Bathroom Organizer Cups (auto-approved)",
   "20:03:13 POSTED facebook@Vinzap-Finds e8011c5f: 1428352113685678_122126287953501659",
@@ -4646,13 +4637,16 @@
   "16:31:38 STORY POSTED facebook@Vinzap-Finds 5df2aef6",
   "16:31:44 STORY POSTED facebook@Vijayendra-Singh 5df2aef6",
   "17:01:24 READY 0b3088fe Electronic Musical Keyboard Toy Multiple (auto-approved)",
-  "17:01:28 POSTED facebook@Vinzap-Finds 0b3088fe: 1428352113685678_122126871345501659"
+  "17:01:28 POSTED facebook@Vinzap-Finds 0b3088fe: 1428352113685678_122126871345501659",
+  "17:31:22 READY b3fca090 Printed Knot Hairband Comfortable For Women | Trending Shorts (auto-approved)",
+  "17:31:27 POSTED facebook@Vinzap-Finds b3fca090: 3210087776049504",
+  "17:31:35 STORY POSTED facebook@Vinzap-Finds b3fca090"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797679884.1048176,
+  "facebook@Vinzap-Finds": 1797681682.4107115,
   "facebook@Vijayendra-Singh": 1797678081.492204,
   "youtube": 1797674457.6919532
  },
- "n": 1266
+ "n": 1267
 }
