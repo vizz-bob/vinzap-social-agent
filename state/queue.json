@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "9212af9d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Wall Mounted Knife Holder With Hooks",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 378,
-    "was": 1134,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Wall Mounted Knife Holder With Hooks | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Wall Mounted Knife Holder With Hooks"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nWall Mounted Knife Holder With Hooks\n✔ Cash on Delivery available\n\nOnly ₹378 (was ₹1134). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #kitchenorganization #cooking",
-   "title": "Wall Mounted Knife Holder With Hooks | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797411659.5025868,
-     "id": "2386313465458077",
-     "dry": false
-    }
-   },
-   "created": 1797411640.3744135,
-   "after": 0,
-   "handle": "8867be1d-6f79-4d58-8269-0a3d2aa42dff",
-   "product_url": "https://www.vinzapstore.in/product/8867be1d-6f79-4d58-8269-0a3d2aa42dff",
-   "file": "9212af9d.mp4",
-   "thumb": "9212af9d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1144436894865559"
-    }
-   }
-  },
-  {
    "id": "9290efdd",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/a29fc71b-b122-4810-a997-01c6b6e15c6d",
    "file": "a4ac50e7.jpg",
    "thumb": "a4ac50e7.jpg"
+  },
+  {
+   "id": "d77bf789",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Comfort Memory Foam Seat Cushion For Office",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1160,
+    "was": 3480,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Comfort Memory Foam Seat Cushion For Office | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Comfort Memory Foam Seat Cushion For Office"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nComfort Memory Foam Seat Cushion For Office\n✔ Cash on Delivery available\n\nOnly ₹1160 (was ₹3480). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Comfort Memory Foam Seat Cushion For Office | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797696062.1028178,
+     "id": "1724089462756367",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797696062.1028178,
+     "id": "UGIEHfdpuPw",
+     "dry": false
+    }
+   },
+   "created": 1797696042.9797182,
+   "after": 0,
+   "handle": "87ef34ba-73c0-4d52-a6a3-12fa59387e11",
+   "product_url": "https://www.vinzapstore.in/product/87ef34ba-73c0-4d52-a6a3-12fa59387e11",
+   "file": "d77bf789.mp4",
+   "thumb": "d77bf789_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1728338932277195"
+    }
+   }
   }
  ],
- "last_post": 1797694256.62875,
+ "last_post": 1797696062.1028178,
  "log": [
-  "12:00:55 POSTED facebook@Vijayendra-Singh 41fc7d13: 1317760538089559_122141560647480728",
-  "12:31:09 READY a0319f62 Metal Kitchen Microwave Oven Storage Rack | Kitchen Organization (auto-approved)",
-  "12:31:13 POSTED facebook@Vinzap-Finds a0319f62: 2342716436517104",
-  "12:31:19 POSTED youtube a0319f62: q0tJ7qbwhqg",
   "12:31:28 STORY POSTED facebook@Vinzap-Finds a0319f62",
   "13:00:35 READY 8519b687 Self Adhesive Hooks For Cable Management (auto-approved)",
   "13:00:37 POSTED facebook@Vinzap-Finds 8519b687: 1428352113685678_122126436165501659",
@@ -4636,13 +4638,17 @@
   "20:31:26 STORY POSTED facebook@Vinzap-Finds 23294531",
   "21:00:56 READY a4ac50e7 Dumpling Maker Mould Set With Rolling Pin (auto-approved)",
   "21:01:01 POSTED facebook@Vinzap-Finds a4ac50e7: 1428352113685678_122126916681501659",
-  "21:01:05 POSTED facebook@Vijayendra-Singh a4ac50e7: 1317760538089559_122142379593480728"
+  "21:01:05 POSTED facebook@Vijayendra-Singh a4ac50e7: 1317760538089559_122142379593480728",
+  "21:31:02 READY d77bf789 Comfort Memory Foam Seat Cushion For Office | Trending Shorts (auto-approved)",
+  "21:31:08 POSTED facebook@Vinzap-Finds d77bf789: 1724089462756367",
+  "21:31:15 POSTED youtube d77bf789: UGIEHfdpuPw",
+  "21:31:26 STORY POSTED facebook@Vinzap-Finds d77bf789"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797694256.62875,
+  "facebook@Vinzap-Finds": 1797696062.1028178,
   "facebook@Vijayendra-Singh": 1797694256.62875,
-  "youtube": 1797684848.2319624
+  "youtube": 1797696062.1028178
  },
- "n": 1274
+ "n": 1275
 }
