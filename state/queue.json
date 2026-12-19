@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "c8a8ac46",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Chopping Board And Cutting Board",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 598,
-    "was": 1794,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Chopping Board And Cutting Board | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Chopping Board And Cutting Board"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nChopping Board And Cutting Board\n✔ Cash on Delivery available\n\nOnly ₹598 (was ₹1794). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Chopping Board And Cutting Board | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797415267.250127,
-     "id": "1850374812833575",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797415267.250127,
-     "id": "XFaSobVwVsg",
-     "dry": false
-    }
-   },
-   "created": 1797415242.1298337,
-   "after": 0,
-   "handle": "9797d779-bd78-42d0-8bdb-44455a95d49e",
-   "product_url": "https://www.vinzapstore.in/product/9797d779-bd78-42d0-8bdb-44455a95d49e",
-   "file": "c8a8ac46.mp4",
-   "thumb": "c8a8ac46_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1826982752766461"
-    }
-   }
-  },
-  {
    "id": "04ed3428",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/5d5bec7e-fade-4fc0-87bc-925f330ab78a",
    "file": "b28cead4.jpg",
    "thumb": "b28cead4.jpg"
+  },
+  {
+   "id": "0da8ba9b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Big Dough Scraper Cutter 22 X 12 Cm",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 188,
+    "was": 564,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Big Dough Scraper Cutter 22 X 12 Cm | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Big Dough Scraper Cutter 22 X 12 Cm"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBig Dough Scraper Cutter 22 X 12 Cm\n✔ Cash on Delivery available\n\nOnly ₹188 (was ₹564). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Big Dough Scraper Cutter 22 X 12 Cm | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797699668.255848,
+     "id": "1802341654944662",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797699668.255848,
+     "id": "1800801411216563",
+     "dry": false
+    }
+   },
+   "created": 1797699645.0298443,
+   "after": 0,
+   "handle": "e0682627-b20c-4959-875a-04c7572f2758",
+   "product_url": "https://www.vinzapstore.in/product/e0682627-b20c-4959-875a-04c7572f2758",
+   "file": "0da8ba9b.mp4",
+   "thumb": "0da8ba9b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2360850128038512"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1527597566234510"
+    }
+   }
   }
  ],
- "last_post": 1797697843.4443107,
+ "last_post": 1797699668.255848,
  "log": [
-  "13:00:37 POSTED facebook@Vinzap-Finds 8519b687: 1428352113685678_122126436165501659",
-  "13:30:53 READY cc7656d7 7 Day Weekly Plastic Pill Box Organizer | Kitchen Hacks (auto-approved)",
-  "13:30:58 POSTED facebook@Vinzap-Finds cc7656d7: 1160695589697537",
-  "13:31:03 POSTED facebook@Vijayendra-Singh cc7656d7: 1123394274087939",
-  "13:31:14 STORY POSTED facebook@Vinzap-Finds cc7656d7",
   "13:31:22 STORY POSTED facebook@Vijayendra-Singh cc7656d7",
   "14:00:54 READY 80e06e2f 5 In 1 Kitchenware Tool Set With Serving (auto-approved)",
   "14:00:58 POSTED facebook@Vinzap-Finds 80e06e2f: 1428352113685678_122126443329501659",
@@ -4636,13 +4635,18 @@
   "21:32:51 POSTED youtube 4b3ec5a6: SUlKToVv0Lk",
   "21:33:01 STORY POSTED facebook@Vinzap-Finds 4b3ec5a6",
   "22:00:43 READY b28cead4 Glass Oil Dispenser Bottle With Brush (auto-approved)",
-  "22:00:46 POSTED facebook@Vinzap-Finds b28cead4: 1428352113685678_122126928465501659"
+  "22:00:46 POSTED facebook@Vinzap-Finds b28cead4: 1428352113685678_122126928465501659",
+  "22:31:08 READY 0da8ba9b Big Dough Scraper Cutter 22 X 12 Cm | Kitchen Organization (auto-approved)",
+  "22:31:12 POSTED facebook@Vinzap-Finds 0da8ba9b: 1802341654944662",
+  "22:31:17 POSTED facebook@Vijayendra-Singh 0da8ba9b: 1800801411216563",
+  "22:31:26 STORY POSTED facebook@Vinzap-Finds 0da8ba9b",
+  "22:31:33 STORY POSTED facebook@Vijayendra-Singh 0da8ba9b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797697843.4443107,
-  "facebook@Vijayendra-Singh": 1797694256.62875,
+  "facebook@Vinzap-Finds": 1797699668.255848,
+  "facebook@Vijayendra-Singh": 1797699668.255848,
   "youtube": 1797696160.8555002
  },
- "n": 1276
+ "n": 1277
 }
