@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "0411ea00",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Heart Shape Pill Organizer Travel Friendly",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 80,
-    "was": 240,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Heart Shape Pill Organizer Travel Friendly | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Heart Shape Pill Organizer Travel Friendly"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nHeart Shape Pill Organizer Travel Friendly\n✔ Cash on Delivery available\n\nOnly ₹80 (was ₹240). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #kitchenorganization #cooking",
-   "title": "Heart Shape Pill Organizer Travel Friendly | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797404494.5495408,
-     "id": "2223969081567348",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797404494.5495408,
-     "id": "-OV5S9HnB9E",
-     "dry": false
-    }
-   },
-   "created": 1797404475.4194913,
-   "after": 0,
-   "handle": "a9f4aade-7867-4188-9992-f3c3273a3f24",
-   "product_url": "https://www.vinzapstore.in/product/a9f4aade-7867-4188-9992-f3c3273a3f24",
-   "file": "0411ea00.mp4",
-   "thumb": "0411ea00_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1165058773077931"
-    }
-   }
-  },
-  {
    "id": "b1a5a56d",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/ddc92a03-4b1a-450e-a279-649e6d773401",
    "file": "eabb077d.jpg",
    "thumb": "eabb077d.jpg"
+  },
+  {
+   "id": "b115d99c",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ice Face Bowl Instant Glow Cooling Facial",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 218,
+    "was": 654,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Ice Face Bowl Instant Glow Cooling Facial | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ice Face Bowl Instant Glow Cooling Facial"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nIce Face Bowl Instant Glow Cooling Facial\n✔ Cash on Delivery available\n\nOnly ₹218 (was ₹654). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Ice Face Bowl Instant Glow Cooling Facial | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797688860.455128,
+     "id": "1457102239738830",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797688860.455128,
+     "id": "1667723711485894",
+     "dry": false
+    }
+   },
+   "created": 1797688842.9728508,
+   "after": 0,
+   "handle": "4ac16dac-2830-464c-878d-d70ffc179f6c",
+   "product_url": "https://www.vinzapstore.in/product/4ac16dac-2830-464c-878d-d70ffc179f6c",
+   "file": "b115d99c.mp4",
+   "thumb": "b115d99c_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2312875266311965"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "990622167232503"
+    }
+   }
   }
  ],
- "last_post": 1797687058.4738986,
+ "last_post": 1797688860.455128,
  "log": [
-  "21:30:55 READY c1c15201 Kitchen Cleaning Wet Wipes For Oil | Home Decor Ideas (auto-approved)",
-  "21:30:59 POSTED facebook@Vinzap-Finds c1c15201: 1184471887508857",
-  "21:31:15 POSTED youtube c1c15201: OCsVodT8ljs",
-  "21:31:29 STORY POSTED facebook@Vinzap-Finds c1c15201",
-  "22:00:39 READY 3fd9e3d0 Kitchen Dustbin With Lid 25X22 Cm For Small (auto-approved)",
   "22:00:44 POSTED facebook@Vinzap-Finds 3fd9e3d0: 1428352113685678_122126311299501659",
   "22:31:07 READY c0473b53 Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization (auto-approved)",
   "22:31:12 POSTED facebook@Vinzap-Finds c0473b53: 1693941285764323",
@@ -4636,13 +4635,18 @@
   "18:31:23 POSTED youtube cd832a35: vZwwJLdVBJw",
   "18:31:32 STORY POSTED facebook@Vinzap-Finds cd832a35",
   "19:00:58 READY eabb077d Buy Crocs Inspired Tote Bag Spacious (auto-approved)",
-  "19:01:04 POSTED facebook@Vinzap-Finds eabb077d: 1428352113685678_122126893791501659"
+  "19:01:04 POSTED facebook@Vinzap-Finds eabb077d: 1428352113685678_122126893791501659",
+  "19:31:00 READY b115d99c Ice Face Bowl Instant Glow Cooling Facial | Home Decor (auto-approved)",
+  "19:31:05 POSTED facebook@Vinzap-Finds b115d99c: 1457102239738830",
+  "19:31:11 POSTED facebook@Vijayendra-Singh b115d99c: 1667723711485894",
+  "19:31:22 STORY POSTED facebook@Vinzap-Finds b115d99c",
+  "19:31:32 STORY POSTED facebook@Vijayendra-Singh b115d99c"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797687058.4738986,
-  "facebook@Vijayendra-Singh": 1797683440.862263,
+  "facebook@Vinzap-Finds": 1797688860.455128,
+  "facebook@Vijayendra-Singh": 1797688860.455128,
   "youtube": 1797685268.2319624
  },
- "n": 1270
+ "n": 1271
 }
