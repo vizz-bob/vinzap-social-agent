@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "bbf922de",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Disposable Cleaning Cloth Roll Microfiber",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 296,
-    "was": 888,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Disposable Cleaning Cloth Roll Microfiber | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Disposable Cleaning Cloth Roll Microfiber"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nDisposable Cleaning Cloth Roll Microfiber\n✔ Cash on Delivery available\n\nOnly ₹296 (was ₹888). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #homedecor #homedecorideas",
-   "title": "Disposable Cleaning Cloth Roll Microfiber | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797354071.8614233,
-     "id": "1420637296590424",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797354071.8614233,
-     "id": "1201474635766375",
-     "dry": false
-    }
-   },
-   "created": 1797354051.8905087,
-   "after": 0,
-   "handle": "9f937bb0-477c-4593-990b-c88e30e49827",
-   "product_url": "https://www.vinzapstore.in/product/9f937bb0-477c-4593-990b-c88e30e49827",
-   "file": "bbf922de.mp4",
-   "thumb": "bbf922de_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1205357832005201"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2658731471311301"
-    }
-   }
-  },
-  {
    "id": "e8a2ff18",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/3b5b9392-6cb4-48fe-a8fa-c67257e4ea35",
    "file": "fccd1295.jpg",
    "thumb": "fccd1295.jpg"
+  },
+  {
+   "id": "cd832a35",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "4 In 1 Bottle Cleaning Brush Hygienic",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 58,
+    "was": 174,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "4 In 1 Bottle Cleaning Brush Hygienic | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "4 In 1 Bottle Cleaning Brush Hygienic"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n4 In 1 Bottle Cleaning Brush Hygienic\n✔ Cash on Delivery available\n\nOnly ₹58 (was ₹174). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #bottle #homeessentials #trendingshorts #kitchenhacks",
+   "title": "4 In 1 Bottle Cleaning Brush Hygienic | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797685268.2319624,
+     "id": "1813756229839681",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797685268.2319624,
+     "id": "vZwwJLdVBJw",
+     "dry": false
+    }
+   },
+   "created": 1797685243.4664857,
+   "after": 0,
+   "handle": "daf1eef2-efa9-4db4-a25f-9b94cc63bdea",
+   "product_url": "https://www.vinzapstore.in/product/daf1eef2-efa9-4db4-a25f-9b94cc63bdea",
+   "file": "cd832a35.mp4",
+   "thumb": "cd832a35_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1635970017857607"
+    }
+   }
   }
  ],
- "last_post": 1797683440.862263,
+ "last_post": 1797685268.2319624,
  "log": [
-  "20:31:02 READY 5e3da233 Bunny Print Glass Water Bottle Leak | Kitchen Hacks (auto-approved)",
-  "20:31:07 POSTED facebook@Vinzap-Finds 5e3da233: 2304750663735577",
-  "20:31:13 STORY POSTED facebook@Vinzap-Finds 5e3da233",
-  "21:00:47 READY b14dccbb Glass Oil Dispenser Bottle With Brush (auto-approved)",
   "21:00:50 POSTED facebook@Vinzap-Finds b14dccbb: 1428352113685678_122126301123501659",
   "21:00:53 POSTED facebook@Vijayendra-Singh b14dccbb: 1317760538089559_122141401965480728",
   "21:30:55 READY c1c15201 Kitchen Cleaning Wet Wipes For Oil | Home Decor Ideas (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:31:35 STORY POSTED facebook@Vinzap-Finds b3fca090",
   "18:00:40 READY fccd1295 Digital Mantra Jaap Counter Lcd Beads (auto-approved)",
   "18:00:44 POSTED facebook@Vinzap-Finds fccd1295: 1428352113685678_122126880513501659",
-  "18:00:47 POSTED facebook@Vijayendra-Singh fccd1295: 1317760538089559_122142321003480728"
+  "18:00:47 POSTED facebook@Vijayendra-Singh fccd1295: 1317760538089559_122142321003480728",
+  "18:31:08 READY cd832a35 4 In 1 Bottle Cleaning Brush Hygienic | Trending Shorts (auto-approved)",
+  "18:31:14 POSTED facebook@Vinzap-Finds cd832a35: 1813756229839681",
+  "18:31:23 POSTED youtube cd832a35: vZwwJLdVBJw",
+  "18:31:32 STORY POSTED facebook@Vinzap-Finds cd832a35"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797683440.862263,
+  "facebook@Vinzap-Finds": 1797685268.2319624,
   "facebook@Vijayendra-Singh": 1797683440.862263,
-  "youtube": 1797674037.6919532
+  "youtube": 1797685268.2319624
  },
- "n": 1268
+ "n": 1269
 }
