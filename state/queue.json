@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "c1bc01d7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Wall Mounted Storage Organizer Shelf",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 278,
-    "was": 834,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Wall Mounted Storage Organizer Shelf | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Wall Mounted Storage Organizer Shelf"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nWall Mounted Storage Organizer Shelf\n✔ Cash on Delivery available\n\nOnly ₹278 (was ₹834). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #bathroomaccessories #trendingshorts #kitchenhacks",
-   "title": "Wall Mounted Storage Organizer Shelf | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797346866.824617,
-     "id": "30207487892170920",
-     "dry": false
-    }
-   },
-   "created": 1797346845.479892,
-   "after": 0,
-   "handle": "aa8b0f8d-e3d0-4606-8a29-c588efe3bcf9",
-   "product_url": "https://www.vinzapstore.in/product/aa8b0f8d-e3d0-4606-8a29-c588efe3bcf9",
-   "file": "c1bc01d7.mp4",
-   "thumb": "c1bc01d7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1189508090198180"
-    }
-   }
-  },
-  {
    "id": "85242b06",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/111f37db-0696-4471-bdcc-94e09bdff225",
    "file": "38aabc07.jpg",
    "thumb": "38aabc07.jpg"
+  },
+  {
+   "id": "5df2aef6",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Glass Liquid Soap Dispenser Bottle",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 250,
+    "was": 750,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Glass Liquid Soap Dispenser Bottle | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Glass Liquid Soap Dispenser Bottle"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGlass Liquid Soap Dispenser Bottle\n✔ Cash on Delivery available\n\nOnly ₹250 (was ₹750). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #trendingshorts #kitchenhacks",
+   "title": "Glass Liquid Soap Dispenser Bottle | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797678081.492204,
+     "id": "1727458092273338",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797678081.492204,
+     "id": "1221586010821384",
+     "dry": false
+    }
+   },
+   "created": 1797678063.2033198,
+   "after": 0,
+   "handle": "6aeef527-685a-44f3-8e2a-96713edcf9e0",
+   "product_url": "https://www.vinzapstore.in/product/6aeef527-685a-44f3-8e2a-96713edcf9e0",
+   "file": "5df2aef6.mp4",
+   "thumb": "5df2aef6_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2985648561800554"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1450174966873429"
+    }
+   }
   }
  ],
- "last_post": 1797676243.1380162,
+ "last_post": 1797678081.492204,
  "log": [
-  "18:31:07 READY 2e543d3d Bathroom Accessories Combo Set Travel | Home Decor (auto-approved)",
-  "18:31:11 POSTED facebook@Vinzap-Finds 2e543d3d: 1725777715922354",
-  "18:31:17 POSTED youtube 2e543d3d: IjEVypOWSKU",
-  "18:31:28 STORY POSTED facebook@Vinzap-Finds 2e543d3d",
-  "19:00:47 READY 2d5c3295 Plastic Wall Mounted Pegboard Kitchen (auto-approved)",
   "19:00:51 POSTED facebook@Vinzap-Finds 2d5c3295: 1428352113685678_122126270781501659",
   "19:31:07 READY 8a960e7f Glossy Plastic Glass Set Lightweight | Home Decor (auto-approved)",
   "19:31:14 POSTED facebook@Vinzap-Finds 8a960e7f: 1182660107577179",
@@ -4642,13 +4647,18 @@
   "15:31:09 POSTED youtube f7399bf6: 3dIxLRSvv_A",
   "15:31:17 STORY POSTED facebook@Vinzap-Finds f7399bf6",
   "16:00:43 READY 38aabc07 Wall Mounted Hook Rack Space Saving Rose (auto-approved)",
-  "16:00:47 POSTED facebook@Vinzap-Finds 38aabc07: 1428352113685678_122126863575501659"
+  "16:00:47 POSTED facebook@Vinzap-Finds 38aabc07: 1428352113685678_122126863575501659",
+  "16:31:21 READY 5df2aef6 Glass Liquid Soap Dispenser Bottle | Trending Shorts (auto-approved)",
+  "16:31:25 POSTED facebook@Vinzap-Finds 5df2aef6: 1727458092273338",
+  "16:31:29 POSTED facebook@Vijayendra-Singh 5df2aef6: 1221586010821384",
+  "16:31:38 STORY POSTED facebook@Vinzap-Finds 5df2aef6",
+  "16:31:44 STORY POSTED facebook@Vijayendra-Singh 5df2aef6"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797676243.1380162,
-  "facebook@Vijayendra-Singh": 1797672659.8055165,
+  "facebook@Vinzap-Finds": 1797678081.492204,
+  "facebook@Vijayendra-Singh": 1797678081.492204,
   "youtube": 1797674457.6919532
  },
- "n": 1264
+ "n": 1265
 }
