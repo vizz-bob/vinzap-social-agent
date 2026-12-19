@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "ca949c43",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "2 In 1 Double Layer Plastic Soap Dish",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 176,
-    "was": 528,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "2 In 1 Double Layer Plastic Soap Dish | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "2 In 1 Double Layer Plastic Soap Dish"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Double Layer Plastic Soap Dish\n✔ Cash on Delivery available\n\nOnly ₹176 (was ₹528). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "2 In 1 Double Layer Plastic Soap Dish",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797352270.456851,
-     "id": "1428352113685678_122126088981501659",
-     "dry": false
-    }
-   },
-   "created": 1797352267.6493697,
-   "after": 0,
-   "handle": "ebfb26fe-55da-4914-ae82-a1dea2a7398c",
-   "product_url": "https://www.vinzapstore.in/product/ebfb26fe-55da-4914-ae82-a1dea2a7398c",
-   "file": "ca949c43.jpg",
-   "thumb": "ca949c43.jpg"
-  },
-  {
    "id": "bbf922de",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1844776376854779"
     }
    }
+  },
+  {
+   "id": "fccd1295",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Digital Mantra Jaap Counter Lcd Beads",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 246,
+    "was": 738,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Digital Mantra Jaap Counter Lcd Beads | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Digital Mantra Jaap Counter Lcd Beads"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nDigital Mantra Jaap Counter Lcd Beads\n✔ Cash on Delivery available\n\nOnly ₹246 (was ₹738). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Digital Mantra Jaap Counter Lcd Beads",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797683440.862263,
+     "id": "1428352113685678_122126880513501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797683440.862263,
+     "id": "1317760538089559_122142321003480728",
+     "dry": false
+    }
+   },
+   "created": 1797683438.593933,
+   "after": 0,
+   "handle": "3b5b9392-6cb4-48fe-a8fa-c67257e4ea35",
+   "product_url": "https://www.vinzapstore.in/product/3b5b9392-6cb4-48fe-a8fa-c67257e4ea35",
+   "file": "fccd1295.jpg",
+   "thumb": "fccd1295.jpg"
   }
  ],
- "last_post": 1797681682.4107115,
+ "last_post": 1797683440.862263,
  "log": [
-  "19:31:46 STORY POSTED facebook@Vijayendra-Singh 8a960e7f",
-  "20:03:09 READY e8011c5f Wall Mounted Bathroom Organizer Cups (auto-approved)",
-  "20:03:13 POSTED facebook@Vinzap-Finds e8011c5f: 1428352113685678_122126287953501659",
   "20:31:02 READY 5e3da233 Bunny Print Glass Water Bottle Leak | Kitchen Hacks (auto-approved)",
   "20:31:07 POSTED facebook@Vinzap-Finds 5e3da233: 2304750663735577",
   "20:31:13 STORY POSTED facebook@Vinzap-Finds 5e3da233",
@@ -4640,13 +4643,16 @@
   "17:01:28 POSTED facebook@Vinzap-Finds 0b3088fe: 1428352113685678_122126871345501659",
   "17:31:22 READY b3fca090 Printed Knot Hairband Comfortable For Women | Trending Shorts (auto-approved)",
   "17:31:27 POSTED facebook@Vinzap-Finds b3fca090: 3210087776049504",
-  "17:31:35 STORY POSTED facebook@Vinzap-Finds b3fca090"
+  "17:31:35 STORY POSTED facebook@Vinzap-Finds b3fca090",
+  "18:00:40 READY fccd1295 Digital Mantra Jaap Counter Lcd Beads (auto-approved)",
+  "18:00:44 POSTED facebook@Vinzap-Finds fccd1295: 1428352113685678_122126880513501659",
+  "18:00:47 POSTED facebook@Vijayendra-Singh fccd1295: 1317760538089559_122142321003480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797681682.4107115,
-  "facebook@Vijayendra-Singh": 1797678081.492204,
-  "youtube": 1797674457.6919532
+  "facebook@Vinzap-Finds": 1797683440.862263,
+  "facebook@Vijayendra-Singh": 1797683440.862263,
+  "youtube": 1797674037.6919532
  },
- "n": 1267
+ "n": 1268
 }
