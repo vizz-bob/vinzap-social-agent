@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "8519b687",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Self Adhesive Hooks For Cable Management",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 154,
-    "was": 462,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Self Adhesive Hooks For Cable Management | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Self Adhesive Hooks For Cable Management"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSelf Adhesive Hooks For Cable Management\n✔ Cash on Delivery available\n\nOnly ₹154 (was ₹462). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Self Adhesive Hooks For Cable Management",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797492635.2392783,
-     "id": "1428352113685678_122126436165501659",
-     "dry": false
-    }
-   },
-   "created": 1797492632.8141322,
-   "after": 0,
-   "handle": "f8dc655a-8785-4076-b24e-a97272025128",
-   "product_url": "https://www.vinzapstore.in/product/f8dc655a-8785-4076-b24e-a97272025128",
-   "file": "8519b687.jpg",
-   "thumb": "8519b687.jpg"
-  },
-  {
    "id": "cc7656d7",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,12 +4389,58 @@
      "id": "2189008551749326"
     }
    }
+  },
+  {
+   "id": "4ecc71dc",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Camping Lantern Eco Friendly Dual Charging",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 278,
+    "was": 834,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Camping Lantern Eco Friendly Dual Charging | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Camping Lantern Eco Friendly Dual Charging"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nCamping Lantern Eco Friendly Dual Charging\n✔ Cash on Delivery available\n\nOnly ₹278 (was ₹834). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Camping Lantern Eco Friendly Dual Charging",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797777051.363611,
+     "id": "1428352113685678_122127095565501659",
+     "dry": false
+    }
+   },
+   "created": 1797777047.8540723,
+   "after": 0,
+   "handle": "65f6bc6f-5176-40aa-ba6e-a0740c8b795f",
+   "product_url": "https://www.vinzapstore.in/product/65f6bc6f-5176-40aa-ba6e-a0740c8b795f",
+   "file": "4ecc71dc.jpg",
+   "thumb": "4ecc71dc.jpg"
   }
  ],
- "last_post": 1797775294.0599427,
+ "last_post": 1797777051.363611,
  "log": [
-  "22:00:50 POSTED facebook@Vinzap-Finds b64663a0: 1428352113685678_122126516727501659",
-  "22:31:05 READY c2451a89 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
   "22:31:10 POSTED facebook@Vinzap-Finds c2451a89: 1173582521883005",
   "22:31:14 POSTED facebook@Vijayendra-Singh c2451a89: 1180532791144150",
   "22:31:24 STORY POSTED facebook@Vinzap-Finds c2451a89",
@@ -4640,13 +4638,15 @@
   "19:31:39 POSTED facebook@Vinzap-Finds 61a6d9b0: 1157686843820672",
   "19:31:44 POSTED facebook@Vijayendra-Singh 61a6d9b0: 30036025989367376",
   "19:31:52 STORY POSTED facebook@Vinzap-Finds 61a6d9b0",
-  "19:32:00 STORY POSTED facebook@Vijayendra-Singh 61a6d9b0"
+  "19:32:00 STORY POSTED facebook@Vijayendra-Singh 61a6d9b0",
+  "20:00:51 READY 4ecc71dc Camping Lantern Eco Friendly Dual Charging (auto-approved)",
+  "20:00:56 POSTED facebook@Vinzap-Finds 4ecc71dc: 1428352113685678_122127095565501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797775294.0599427,
+  "facebook@Vinzap-Finds": 1797777051.363611,
   "facebook@Vijayendra-Singh": 1797775294.0599427,
   "youtube": 1797771677.9308622
  },
- "n": 1293
+ "n": 1294
 }
