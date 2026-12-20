@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "c0473b53",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Travel Hygiene Kit 3 In 1 Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 48,
-    "was": 144,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Travel Hygiene Kit 3 In 1 Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nTravel Hygiene Kit 3 In 1 Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797440467.279854,
-     "id": "1693941285764323",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797440467.279854,
-     "id": "2365095754342457",
-     "dry": false
-    }
-   },
-   "created": 1797440442.3246398,
-   "after": 0,
-   "handle": "76ebb78c-154d-44e4-baed-0254888fc1e5",
-   "product_url": "https://www.vinzapstore.in/product/76ebb78c-154d-44e4-baed-0254888fc1e5",
-   "file": "c0473b53.mp4",
-   "thumb": "c0473b53_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1812486733193443"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1720386429583222"
-    }
-   }
-  },
-  {
    "id": "41fc7d13",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/b0a4d475-1f2d-4e7d-9ddf-870ed36ab279",
    "file": "801b4d87.jpg",
    "thumb": "801b4d87.jpg"
+  },
+  {
+   "id": "8db0e23b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Microfiber Chenille Hanging Hand Towel",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 228,
+    "was": 684,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Microfiber Chenille Hanging Hand Towel | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Microfiber Chenille Hanging Hand Towel"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Chenille Hanging Hand Towel\n✔ Cash on Delivery available\n\nOnly ₹228 (was ₹684). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #bathroomaccessories #homeessentials",
+   "title": "Microfiber Chenille Hanging Hand Towel | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797771677.9308622,
+     "id": "1686077633563567",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797771677.9308622,
+     "id": "v4ijGHppGWQ",
+     "dry": false
+    }
+   },
+   "created": 1797771652.850159,
+   "after": 0,
+   "handle": "948e0423-6c44-4cf9-9360-c5f36018f20c",
+   "product_url": "https://www.vinzapstore.in/product/948e0423-6c44-4cf9-9360-c5f36018f20c",
+   "file": "8db0e23b.mp4",
+   "thumb": "8db0e23b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1851348629148317"
+    }
+   }
   }
  ],
- "last_post": 1797769841.9381456,
+ "last_post": 1797771677.9308622,
  "log": [
-  "20:31:16 READY 6111654e Electric Toothbrush | Home Decor Ideas (auto-approved)",
-  "20:31:24 POSTED facebook@Vinzap-Finds 6111654e: 1660671569140754",
-  "20:31:34 STORY POSTED facebook@Vinzap-Finds 6111654e",
-  "21:00:57 READY 61f3f1d3 Electric Toothbrush (auto-approved)",
   "21:01:02 POSTED facebook@Vinzap-Finds 61f3f1d3: 1428352113685678_122126505267501659",
   "21:01:06 POSTED facebook@Vijayendra-Singh 61f3f1d3: 1317760538089559_122141779401480728",
   "21:31:07 READY 14153baa Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:31:11 STORY POSTED facebook@Vinzap-Finds b6c71ce7",
   "18:00:41 READY 801b4d87 Square 3D Flexible Mirror Sticker (auto-approved)",
   "18:00:45 POSTED facebook@Vinzap-Finds 801b4d87: 1428352113685678_122127077073501659",
-  "18:00:48 POSTED facebook@Vijayendra-Singh 801b4d87: 1317760538089559_122142607893480728"
+  "18:00:48 POSTED facebook@Vijayendra-Singh 801b4d87: 1317760538089559_122142607893480728",
+  "18:31:17 READY 8db0e23b Microfiber Chenille Hanging Hand Towel | Home Essentials (auto-approved)",
+  "18:31:22 POSTED facebook@Vinzap-Finds 8db0e23b: 1686077633563567",
+  "18:31:27 POSTED youtube 8db0e23b: v4ijGHppGWQ",
+  "18:31:35 STORY POSTED facebook@Vinzap-Finds 8db0e23b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797769841.9381456,
+  "facebook@Vinzap-Finds": 1797771677.9308622,
   "facebook@Vijayendra-Singh": 1797769841.9381456,
-  "youtube": 1797760461.3274798
+  "youtube": 1797771677.9308622
  },
- "n": 1290
+ "n": 1291
 }
