@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "54e85b29",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Glass Honey Dispenser Bottle With Dipper",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 178,
-    "was": 534,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Glass Honey Dispenser Bottle With Dipper | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Glass Honey Dispenser Bottle With Dipper"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGlass Honey Dispenser Bottle With Dipper\n✔ Cash on Delivery available\n\nOnly ₹178 (was ₹534). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #cooking #homedecor",
-   "title": "Glass Honey Dispenser Bottle With Dipper | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797418866.9968112,
-     "id": "1631784418270996",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797418866.9968112,
-     "id": "1916274453068006",
-     "dry": false
-    }
-   },
-   "created": 1797418849.5788949,
-   "after": 0,
-   "handle": "35ecc977-8f9e-449d-81ac-da223380b586",
-   "product_url": "https://www.vinzapstore.in/product/35ecc977-8f9e-449d-81ac-da223380b586",
-   "file": "54e85b29.mp4",
-   "thumb": "54e85b29_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1120560424358060"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1155102627305701"
-    }
-   }
-  },
-  {
    "id": "bc8491f3",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/17a6b1bd-ed14-4dca-949f-bb9aac47559c",
    "file": "9a5a12e6.jpg",
    "thumb": "9a5a12e6.jpg"
+  },
+  {
+   "id": "c8a9ef79",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Safety Goggles Impact Resistant",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 188,
+    "was": 564,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Safety Goggles Impact Resistant | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Safety Goggles Impact Resistant"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSafety Goggles Impact Resistant\n✔ Cash on Delivery available\n\nOnly ₹188 (was ₹564). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Safety Goggles Impact Resistant | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797750064.2165573,
+     "id": "1488881939274619",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797750064.2165573,
+     "id": "UidK3zfLwI8",
+     "dry": false
+    }
+   },
+   "created": 1797750042.675391,
+   "after": 0,
+   "handle": "5dfce3bc-8092-43fe-9fc7-a1cc184598d9",
+   "product_url": "https://www.vinzapstore.in/product/5dfce3bc-8092-43fe-9fc7-a1cc184598d9",
+   "file": "c8a9ef79.mp4",
+   "thumb": "c8a9ef79_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2392791787792476"
+    }
+   }
   }
  ],
- "last_post": 1797748243.0264778,
+ "last_post": 1797750064.2165573,
  "log": [
-  "14:30:55 READY ec37e135 Garden Seeding Punch Tool Hand Soil | Home Decor (auto-approved)",
-  "14:30:59 POSTED facebook@Vinzap-Finds ec37e135: 1005013805628600",
-  "14:31:07 STORY POSTED facebook@Vinzap-Finds ec37e135",
-  "15:00:39 READY 278d1daa Self Adhesive Dustproof Toothbrush Holder (auto-approved)",
   "15:00:43 POSTED facebook@Vinzap-Finds 278d1daa: 1428352113685678_122126452341501659",
   "15:00:47 POSTED facebook@Vijayendra-Singh 278d1daa: 1317760538089559_122141619615480728",
   "15:31:16 READY 9b373fc5 Electric Toothbrush | Home Decor Ideas (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:33 STORY POSTED facebook@Vijayendra-Singh 0da8ba9b",
   "12:00:43 READY 9a5a12e6 Car Motorbike Accessories Key Protector (auto-approved)",
   "12:00:46 POSTED facebook@Vinzap-Finds 9a5a12e6: 1428352113685678_122127030903501659",
-  "12:00:50 POSTED facebook@Vijayendra-Singh 9a5a12e6: 1317760538089559_122142524565480728"
+  "12:00:50 POSTED facebook@Vijayendra-Singh 9a5a12e6: 1317760538089559_122142524565480728",
+  "12:31:04 READY c8a9ef79 Safety Goggles Impact Resistant | Home Essentials (auto-approved)",
+  "12:31:11 POSTED facebook@Vinzap-Finds c8a9ef79: 1488881939274619",
+  "12:31:17 POSTED youtube c8a9ef79: UidK3zfLwI8",
+  "12:31:26 STORY POSTED facebook@Vinzap-Finds c8a9ef79"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797748243.0264778,
+  "facebook@Vinzap-Finds": 1797750064.2165573,
   "facebook@Vijayendra-Singh": 1797748243.0264778,
-  "youtube": 1797695740.8555002
+  "youtube": 1797750064.2165573
  },
- "n": 1278
+ "n": 1279
 }
