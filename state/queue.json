@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "8a960e7f",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Glossy Plastic Glass Set Lightweight",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 230,
-    "was": 690,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Glossy Plastic Glass Set Lightweight | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Glossy Plastic Glass Set Lightweight"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGlossy Plastic Glass Set Lightweight\n✔ Cash on Delivery available\n\nOnly ₹230 (was ₹690). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Glossy Plastic Glass Set Lightweight | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797429667.614173,
-     "id": "1182660107577179",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797429667.614173,
-     "id": "30575600108696382",
-     "dry": false
-    }
-   },
-   "created": 1797429643.4925342,
-   "after": 0,
-   "handle": "da17704b-db9c-4934-a2b5-8821a6328a3b",
-   "product_url": "https://www.vinzapstore.in/product/da17704b-db9c-4934-a2b5-8821a6328a3b",
-   "file": "8a960e7f.mp4",
-   "thumb": "8a960e7f_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1760498359040316"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1485762783716131"
-    }
-   }
-  },
-  {
    "id": "e8011c5f",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/ec12aaf0-6042-461b-9699-6c87ebf8ac08",
    "file": "03afad0c.jpg",
    "thumb": "03afad0c.jpg"
+  },
+  {
+   "id": "0d83c970",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Panda Reading Night Light Cute Bedside Lamp",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 150,
+    "was": 450,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Panda Reading Night Light Cute Bedside Lamp | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Panda Reading Night Light Cute Bedside Lamp"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPanda Reading Night Light Cute Bedside Lamp\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Panda Reading Night Light Cute Bedside Lamp | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797760881.3274798,
+     "id": "1475693567514473",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797760881.3274798,
+     "id": "62V4SJFGx8s",
+     "dry": false
+    }
+   },
+   "created": 1797760862.3693392,
+   "after": 0,
+   "handle": "4b1ae350-51fc-4bca-8216-fec56c65b2f9",
+   "product_url": "https://www.vinzapstore.in/product/4b1ae350-51fc-4bca-8216-fec56c65b2f9",
+   "file": "0d83c970.mp4",
+   "thumb": "0d83c970_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2565672177192840"
+    }
+   }
   }
  ],
- "last_post": 1797759060.9209926,
+ "last_post": 1797760881.3274798,
  "log": [
-  "17:31:00 READY fb2fb019 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
-  "17:31:03 POSTED facebook@Vinzap-Finds fb2fb019: 1025540120054166",
-  "17:31:13 STORY POSTED facebook@Vinzap-Finds fb2fb019",
-  "18:00:40 READY 49ff3100 Ball Design Car Push Start Button Cover (auto-approved)",
   "18:00:44 POSTED facebook@Vinzap-Finds 49ff3100: 1428352113685678_122126478657501659",
   "18:00:47 POSTED facebook@Vijayendra-Singh 49ff3100: 1317760538089559_122141700873480728",
   "18:31:06 READY a9c34225 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:11 STORY POSTED facebook@Vinzap-Finds f375e43a",
   "15:01:00 READY 03afad0c Cartoon Adhesive Wall Hook Hold No Drilling (auto-approved)",
   "15:01:04 POSTED facebook@Vinzap-Finds 03afad0c: 1428352113685678_122127052425501659",
-  "15:01:07 POSTED facebook@Vijayendra-Singh 03afad0c: 1317760538089559_122142558975480728"
+  "15:01:07 POSTED facebook@Vijayendra-Singh 03afad0c: 1317760538089559_122142558975480728",
+  "15:31:21 READY 0d83c970 Panda Reading Night Light Cute Bedside Lamp | Home Essentials (auto-approved)",
+  "15:31:25 POSTED facebook@Vinzap-Finds 0d83c970: 1475693567514473",
+  "15:31:31 POSTED youtube 0d83c970: 62V4SJFGx8s",
+  "15:31:40 STORY POSTED facebook@Vinzap-Finds 0d83c970"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797759060.9209926,
+  "facebook@Vinzap-Finds": 1797760881.3274798,
   "facebook@Vijayendra-Singh": 1797759060.9209926,
-  "youtube": 1797749644.2165573
+  "youtube": 1797760881.3274798
  },
- "n": 1284
+ "n": 1285
 }
