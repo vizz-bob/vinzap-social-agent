@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "776fcc6a",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "10 In 1 Ball Pen Writing With Cute",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 64,
-    "was": 192,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "10 In 1 Ball Pen Writing With Cute | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "10 In 1 Ball Pen Writing With Cute"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n10 In 1 Ball Pen Writing With Cute\n✔ Cash on Delivery available\n\nOnly ₹64 (was ₹192). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
-   "title": "10 In 1 Ball Pen Writing With Cute | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797422456.2855124,
-     "id": "1653229376552223",
-     "dry": false
-    }
-   },
-   "created": 1797422442.0227299,
-   "after": 0,
-   "handle": "23a712b2-6dbe-4576-baa2-0a4880334b90",
-   "product_url": "https://www.vinzapstore.in/product/23a712b2-6dbe-4576-baa2-0a4880334b90",
-   "file": "776fcc6a.mp4",
-   "thumb": "776fcc6a_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1861005765036663"
-    }
-   }
-  },
-  {
    "id": "cb096d59",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/3c746c72-de8b-4143-bc76-31ab7733e921",
    "file": "374be0f0.jpg",
    "thumb": "374be0f0.jpg"
+  },
+  {
+   "id": "c2567487",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Flushing Toilet Cleaner Long Lasting",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 122,
+    "was": 366,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Flushing Toilet Cleaner Long Lasting | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Flushing Toilet Cleaner Long Lasting"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFlushing Toilet Cleaner Long Lasting\n✔ Cash on Delivery available\n\nOnly ₹122 (was ₹366). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #homeessentials #kitchengadgets",
+   "title": "Flushing Toilet Cleaner Long Lasting | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797753668.9771023,
+     "id": "4738532629727235",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797753668.9771023,
+     "id": "1919298576154845",
+     "dry": false
+    }
+   },
+   "created": 1797753645.1079528,
+   "after": 0,
+   "handle": "fa44d0c9-4463-4f67-b285-8912327cfb46",
+   "product_url": "https://www.vinzapstore.in/product/fa44d0c9-4463-4f67-b285-8912327cfb46",
+   "file": "c2567487.mp4",
+   "thumb": "c2567487_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1192837906532578"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1482978890651010"
+    }
+   }
   }
  ],
- "last_post": 1797751839.371413,
+ "last_post": 1797753668.9771023,
  "log": [
-  "15:31:16 READY 9b373fc5 Electric Toothbrush | Home Decor Ideas (auto-approved)",
-  "15:31:19 POSTED facebook@Vinzap-Finds 9b373fc5: 1143310088492222",
-  "15:31:25 POSTED youtube 9b373fc5: 5sUfsuong6s",
-  "15:31:35 STORY POSTED facebook@Vinzap-Finds 9b373fc5",
-  "16:01:03 READY 0a11eee4 Ball Design Car Push Start Button Cover (auto-approved)",
   "16:01:06 POSTED facebook@Vinzap-Finds 0a11eee4: 1428352113685678_122126460777501659",
   "16:31:09 READY 1c3a82ac Electric Toothbrush | Home Decor Ideas (auto-approved)",
   "16:31:12 POSTED facebook@Vinzap-Finds 1c3a82ac: 1512830494114501",
@@ -4642,13 +4647,18 @@
   "12:31:17 POSTED youtube c8a9ef79: UidK3zfLwI8",
   "12:31:26 STORY POSTED facebook@Vinzap-Finds c8a9ef79",
   "13:00:39 READY 374be0f0 Telescopic Pull Back Stunt Car Toy For Kids (auto-approved)",
-  "13:00:42 POSTED facebook@Vinzap-Finds 374be0f0: 1428352113685678_122127038229501659"
+  "13:00:42 POSTED facebook@Vinzap-Finds 374be0f0: 1428352113685678_122127038229501659",
+  "13:31:08 READY c2567487 Flushing Toilet Cleaner Long Lasting | Home Essentials (auto-approved)",
+  "13:31:13 POSTED facebook@Vinzap-Finds c2567487: 4738532629727235",
+  "13:31:18 POSTED facebook@Vijayendra-Singh c2567487: 1919298576154845",
+  "13:31:25 STORY POSTED facebook@Vinzap-Finds c2567487",
+  "13:31:33 STORY POSTED facebook@Vijayendra-Singh c2567487"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797751839.371413,
-  "facebook@Vijayendra-Singh": 1797748243.0264778,
+  "facebook@Vinzap-Finds": 1797753668.9771023,
+  "facebook@Vijayendra-Singh": 1797753668.9771023,
   "youtube": 1797750064.2165573
  },
- "n": 1280
+ "n": 1281
 }
