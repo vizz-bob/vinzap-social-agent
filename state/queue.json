@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "9b373fc5",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797501676.2473376,
-     "id": "1143310088492222",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797501676.2473376,
-     "id": "5sUfsuong6s",
-     "dry": false
-    }
-   },
-   "created": 1797501657.7028296,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "9b373fc5.mp4",
-   "thumb": "9b373fc5_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1063729046749295"
-    }
-   }
-  },
-  {
    "id": "0a11eee4",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/fd19d14c-34c9-46d1-880e-31cb230368cf",
    "file": "243906b9.jpg",
    "thumb": "243906b9.jpg"
+  },
+  {
+   "id": "939e3722",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Handheld Sponge Mop Squeeze Cleaner",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 90,
+    "was": 270,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Handheld Sponge Mop Squeeze Cleaner | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Handheld Sponge Mop Squeeze Cleaner"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nHandheld Sponge Mop Squeeze Cleaner\n✔ Cash on Delivery available\n\nOnly ₹90 (was ₹270). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #trendingshorts #kitchenhacks",
+   "title": "Handheld Sponge Mop Squeeze Cleaner | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797786088.6130698,
+     "id": "1174318368570940",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797786088.6130698,
+     "id": "1920189766081917",
+     "dry": false
+    }
+   },
+   "created": 1797786069.5896804,
+   "after": 0,
+   "handle": "a16dafb4-8e78-437d-a7ab-b514e31ea26b",
+   "product_url": "https://www.vinzapstore.in/product/a16dafb4-8e78-437d-a7ab-b514e31ea26b",
+   "file": "939e3722.mp4",
+   "thumb": "939e3722_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2396936607510390"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "4658944007727639"
+    }
+   }
   }
  ],
- "last_post": 1797784259.6598935,
+ "last_post": 1797786088.6130698,
  "log": [
-  "13:00:45 POSTED facebook@Vinzap-Finds b959d2a6: 1428352113685678_122126627001501659",
-  "13:31:12 READY 12bb0177 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
-  "13:31:18 POSTED facebook@Vinzap-Finds 12bb0177: 4305424786416864",
-  "13:31:23 POSTED facebook@Vijayendra-Singh 12bb0177: 2065193070792136",
-  "13:31:33 STORY POSTED facebook@Vinzap-Finds 12bb0177",
   "13:31:41 STORY POSTED facebook@Vijayendra-Singh 12bb0177",
   "14:00:37 READY 027d1266 Electric Toothbrush (auto-approved)",
   "14:00:41 POSTED facebook@Vinzap-Finds 027d1266: 1428352113685678_122126633541501659",
@@ -4636,13 +4635,18 @@
   "21:31:18 POSTED youtube 7df4b3c0: tGyIsoEsDLc",
   "21:31:28 STORY POSTED facebook@Vinzap-Finds 7df4b3c0",
   "22:00:59 READY 243906b9 Toothpick Dispenser Hygienic One At A Time (auto-approved)",
-  "22:01:03 POSTED facebook@Vinzap-Finds 243906b9: 1428352113685678_122127117123501659"
+  "22:01:03 POSTED facebook@Vinzap-Finds 243906b9: 1428352113685678_122127117123501659",
+  "22:31:28 READY 939e3722 Handheld Sponge Mop Squeeze Cleaner | Trending Shorts (auto-approved)",
+  "22:31:34 POSTED facebook@Vinzap-Finds 939e3722: 1174318368570940",
+  "22:31:39 POSTED facebook@Vijayendra-Singh 939e3722: 1920189766081917",
+  "22:31:48 STORY POSTED facebook@Vinzap-Finds 939e3722",
+  "22:31:56 STORY POSTED facebook@Vijayendra-Singh 939e3722"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797784259.6598935,
-  "facebook@Vijayendra-Singh": 1797780640.6298282,
+  "facebook@Vinzap-Finds": 1797786088.6130698,
+  "facebook@Vijayendra-Singh": 1797786088.6130698,
   "youtube": 1797782469.342894
  },
- "n": 1298
+ "n": 1299
 }
