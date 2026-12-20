@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "cc7656d7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "7 Day Weekly Plastic Pill Box Organizer",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 100,
-    "was": 300,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "7 Day Weekly Plastic Pill Box Organizer | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "7 Day Weekly Plastic Pill Box Organizer"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n7 Day Weekly Plastic Pill Box Organizer\n✔ Cash on Delivery available\n\nOnly ₹100 (was ₹300). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "7 Day Weekly Plastic Pill Box Organizer | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797494453.4299793,
-     "id": "1160695589697537",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797494453.4299793,
-     "id": "1123394274087939",
-     "dry": false
-    }
-   },
-   "created": 1797494434.9582267,
-   "after": 0,
-   "handle": "6f78bc7f-cdbd-43c0-bc9e-08233e7a0a9a",
-   "product_url": "https://www.vinzapstore.in/product/6f78bc7f-cdbd-43c0-bc9e-08233e7a0a9a",
-   "file": "cc7656d7.mp4",
-   "thumb": "cc7656d7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1568161418455703"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1182642764261197"
-    }
-   }
-  },
-  {
    "id": "80e06e2f",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/65f6bc6f-5176-40aa-ba6e-a0740c8b795f",
    "file": "4ecc71dc.jpg",
    "thumb": "4ecc71dc.jpg"
+  },
+  {
+   "id": "75b71c0e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Glass Bowl Set With Lids Versatile Kitchen",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 302,
+    "was": 906,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Glass Bowl Set With Lids Versatile Kitchen | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Glass Bowl Set With Lids Versatile Kitchen"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGlass Bowl Set With Lids Versatile Kitchen\n✔ Cash on Delivery available\n\nOnly ₹302 (was ₹906). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homedecorideas #trendingshorts",
+   "title": "Glass Bowl Set With Lids Versatile Kitchen | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797778870.827456,
+     "id": "1761676192277264",
+     "dry": false
+    }
+   },
+   "created": 1797778850.3565388,
+   "after": 0,
+   "handle": "64c8ea24-c30b-4dbc-abd0-d7ce97520843",
+   "product_url": "https://www.vinzapstore.in/product/64c8ea24-c30b-4dbc-abd0-d7ce97520843",
+   "file": "75b71c0e.mp4",
+   "thumb": "75b71c0e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1231270239571589"
+    }
+   }
   }
  ],
- "last_post": 1797777051.363611,
+ "last_post": 1797778870.827456,
  "log": [
-  "22:31:10 POSTED facebook@Vinzap-Finds c2451a89: 1173582521883005",
-  "22:31:14 POSTED facebook@Vijayendra-Singh c2451a89: 1180532791144150",
-  "22:31:24 STORY POSTED facebook@Vinzap-Finds c2451a89",
   "22:31:34 STORY POSTED facebook@Vijayendra-Singh c2451a89",
   "12:00:44 READY 8627dda8 Ball Design Car Push Start Button Cover (auto-approved)",
   "12:00:48 POSTED facebook@Vinzap-Finds 8627dda8: 1428352113685678_122126619669501659",
@@ -4640,13 +4627,16 @@
   "19:31:52 STORY POSTED facebook@Vinzap-Finds 61a6d9b0",
   "19:32:00 STORY POSTED facebook@Vijayendra-Singh 61a6d9b0",
   "20:00:51 READY 4ecc71dc Camping Lantern Eco Friendly Dual Charging (auto-approved)",
-  "20:00:56 POSTED facebook@Vinzap-Finds 4ecc71dc: 1428352113685678_122127095565501659"
+  "20:00:56 POSTED facebook@Vinzap-Finds 4ecc71dc: 1428352113685678_122127095565501659",
+  "20:31:10 READY 75b71c0e Glass Bowl Set With Lids Versatile Kitchen | Home Decor Ideas (auto-approved)",
+  "20:31:15 POSTED facebook@Vinzap-Finds 75b71c0e: 1761676192277264",
+  "20:31:24 STORY POSTED facebook@Vinzap-Finds 75b71c0e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797777051.363611,
+  "facebook@Vinzap-Finds": 1797778870.827456,
   "facebook@Vijayendra-Singh": 1797775294.0599427,
   "youtube": 1797771677.9308622
  },
- "n": 1294
+ "n": 1295
 }
