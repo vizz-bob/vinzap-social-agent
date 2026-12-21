@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "12bb0177",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797580872.190567,
-     "id": "4305424786416864",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797580872.190567,
-     "id": "2065193070792136",
-     "dry": false
-    }
-   },
-   "created": 1797580846.581195,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "12bb0177.mp4",
-   "thumb": "12bb0177_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1155832120571623"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1966768484306511"
-    }
-   }
-  },
-  {
    "id": "027d1266",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/6661ac74-0ea4-424d-b9b6-38c7cab91cec",
    "file": "4bceec9f.jpg",
    "thumb": "4bceec9f.jpg"
+  },
+  {
+   "id": "deeb43e2",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Flameless Decorative Candle Set Realistic",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 2640,
+    "was": 7920,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Flameless Decorative Candle Set Realistic | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Flameless Decorative Candle Set Realistic"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFlameless Decorative Candle Set Realistic\n✔ Cash on Delivery available\n\nOnly ₹2640 (was ₹7920). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Flameless Decorative Candle Set Realistic | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797865271.9636912,
+     "id": "1636191437836139",
+     "dry": false
+    }
+   },
+   "created": 1797865249.2851174,
+   "after": 0,
+   "handle": "c0980eaf-be3f-40c3-b0df-73283cc4bf1b",
+   "product_url": "https://www.vinzapstore.in/product/c0980eaf-be3f-40c3-b0df-73283cc4bf1b",
+   "file": "deeb43e2.mp4",
+   "thumb": "deeb43e2_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1425928216045777"
+    }
+   }
   }
  ],
- "last_post": 1797863456.7194474,
+ "last_post": 1797865271.9636912,
  "log": [
-  "22:31:20 POSTED facebook@Vinzap-Finds 9d176383: 1492860189705451",
-  "22:31:28 POSTED facebook@Vijayendra-Singh 9d176383: 1886929195667274",
-  "22:31:38 STORY POSTED facebook@Vinzap-Finds 9d176383",
   "22:31:46 STORY POSTED facebook@Vijayendra-Singh 9d176383",
   "12:00:41 READY 6baede71 Golden Lantern Decorative Candle Lamps (auto-approved)",
   "12:00:46 POSTED facebook@Vinzap-Finds 6baede71: 1428352113685678_122126827773501659",
@@ -4640,13 +4627,16 @@
   "19:31:31 STORY POSTED facebook@Vinzap-Finds bc2cedf2",
   "19:31:38 STORY POSTED facebook@Vijayendra-Singh bc2cedf2",
   "20:00:56 READY 4bceec9f Transparent Plastic Cup With Handle Water (auto-approved)",
-  "20:01:00 POSTED facebook@Vinzap-Finds 4bceec9f: 1428352113685678_122127370401501659"
+  "20:01:00 POSTED facebook@Vinzap-Finds 4bceec9f: 1428352113685678_122127370401501659",
+  "20:31:11 READY deeb43e2 Flameless Decorative Candle Set Realistic | Kitchen Hacks (auto-approved)",
+  "20:31:16 POSTED facebook@Vinzap-Finds deeb43e2: 1636191437836139",
+  "20:31:23 STORY POSTED facebook@Vinzap-Finds deeb43e2"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797863456.7194474,
+  "facebook@Vinzap-Finds": 1797865271.9636912,
   "facebook@Vijayendra-Singh": 1797861675.1799757,
   "youtube": 1797858070.4641635
  },
- "n": 1316
+ "n": 1317
 }
