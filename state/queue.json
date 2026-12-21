@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "15c34ba6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797588058.2538667,
-     "id": "1535058138494573",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797588058.2538667,
-     "id": "b7lp9Q-HLNw",
-     "dry": false
-    }
-   },
-   "created": 1797588044.804196,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "15c34ba6.mp4",
-   "thumb": "15c34ba6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "995665340006068"
-    }
-   }
-  },
-  {
    "id": "ca54fa01",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/8043e611-0c17-4041-bddb-56a276b42b3b",
    "file": "1f880eff.jpg",
    "thumb": "1f880eff.jpg"
+  },
+  {
+   "id": "70d1e580",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Rotating Candy Dish Flower Shape Multi",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 998,
+    "was": 2994,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Rotating Candy Dish Flower Shape Multi | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Rotating Candy Dish Flower Shape Multi"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRotating Candy Dish Flower Shape Multi\n✔ Cash on Delivery available\n\nOnly ₹998 (was ₹2994). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Rotating Candy Dish Flower Shape Multi | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797872472.903692,
+     "id": "1188006563987229",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797872472.903692,
+     "id": "1478787811088020",
+     "dry": false
+    }
+   },
+   "created": 1797872451.63442,
+   "after": 0,
+   "handle": "67412934-cd7b-4f40-adf1-e854b2f3d695",
+   "product_url": "https://www.vinzapstore.in/product/67412934-cd7b-4f40-adf1-e854b2f3d695",
+   "file": "70d1e580.mp4",
+   "thumb": "70d1e580_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1471274904649550"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1919467909418556"
+    }
+   }
   }
  ],
- "last_post": 1797870639.7847438,
+ "last_post": 1797872472.903692,
  "log": [
-  "13:01:11 POSTED facebook@Vinzap-Finds f85dfb23: 1428352113685678_122126834643501659",
-  "13:31:33 READY bb6b388d Carry Hand Bag Secure Lock Eco Friendly | Cooking (auto-approved)",
-  "13:31:36 POSTED facebook@Vinzap-Finds bb6b388d: 1160026783592725",
-  "13:31:40 POSTED facebook@Vijayendra-Singh bb6b388d: 1153424024360831",
-  "13:31:47 STORY POSTED facebook@Vinzap-Finds bb6b388d",
   "13:31:54 STORY POSTED facebook@Vijayendra-Singh bb6b388d",
   "14:00:45 READY 39bb203d Kitchen Funnel Mess Free Pouring For Oil (auto-approved)",
   "14:00:49 POSTED facebook@Vinzap-Finds 39bb203d: 1428352113685678_122126841057501659",
@@ -4636,13 +4635,18 @@
   "21:31:21 POSTED youtube 0db1e97c: 34xoSJnSmEg",
   "21:31:31 STORY POSTED facebook@Vinzap-Finds 0db1e97c",
   "22:00:39 READY 1f880eff Gold Wire Cup Brush Metal Cleaning Tool (auto-approved)",
-  "22:00:43 POSTED facebook@Vinzap-Finds 1f880eff: 1428352113685678_122127402279501659"
+  "22:00:43 POSTED facebook@Vinzap-Finds 1f880eff: 1428352113685678_122127402279501659",
+  "22:31:12 READY 70d1e580 Rotating Candy Dish Flower Shape Multi | Home Decor Ideas (auto-approved)",
+  "22:31:18 POSTED facebook@Vinzap-Finds 70d1e580: 1188006563987229",
+  "22:31:24 POSTED facebook@Vijayendra-Singh 70d1e580: 1478787811088020",
+  "22:31:35 STORY POSTED facebook@Vinzap-Finds 70d1e580",
+  "22:31:43 STORY POSTED facebook@Vijayendra-Singh 70d1e580"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797870639.7847438,
-  "facebook@Vijayendra-Singh": 1797867044.6144125,
+  "facebook@Vinzap-Finds": 1797872472.903692,
+  "facebook@Vijayendra-Singh": 1797872472.903692,
   "youtube": 1797868870.9886813
  },
- "n": 1320
+ "n": 1321
 }
