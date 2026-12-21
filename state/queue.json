@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "027d1266",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797582637.6789155,
-     "id": "1428352113685678_122126633541501659",
-     "dry": false
-    }
-   },
-   "created": 1797582636.3630579,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "027d1266.jpg",
-   "thumb": "027d1266.jpg"
-  },
-  {
    "id": "561ce7f0",
    "status": "scheduled",
    "kind": "reel",
@@ -4427,13 +4379,64 @@
      "id": "1425928216045777"
     }
    }
+  },
+  {
+   "id": "f85d2d6d",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fluffy Faux Fur Carpet Mat 92 X 56 Cm",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 790,
+    "was": 2370,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Fluffy Faux Fur Carpet Mat 92 X 56 Cm | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fluffy Faux Fur Carpet Mat 92 X 56 Cm"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFluffy Faux Fur Carpet Mat 92 X 56 Cm\n✔ Cash on Delivery available\n\nOnly ₹790 (was ₹2370). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #petlovers #petessentials #kitchenorganization #cooking",
+   "title": "Fluffy Faux Fur Carpet Mat 92 X 56 Cm",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797867044.6144125,
+     "id": "1428352113685678_122127380949501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797867044.6144125,
+     "id": "1317760538089559_122143037007480728",
+     "dry": false
+    }
+   },
+   "created": 1797867041.7543871,
+   "after": 0,
+   "handle": "b59feb0f-6e00-429c-b152-a59c11aaaffc",
+   "product_url": "https://www.vinzapstore.in/product/b59feb0f-6e00-429c-b152-a59c11aaaffc",
+   "file": "f85d2d6d.jpg",
+   "thumb": "f85d2d6d.jpg"
   }
  ],
- "last_post": 1797865271.9636912,
+ "last_post": 1797867044.6144125,
  "log": [
-  "22:31:46 STORY POSTED facebook@Vijayendra-Singh 9d176383",
-  "12:00:41 READY 6baede71 Golden Lantern Decorative Candle Lamps (auto-approved)",
-  "12:00:46 POSTED facebook@Vinzap-Finds 6baede71: 1428352113685678_122126827773501659",
   "12:00:51 POSTED facebook@Vijayendra-Singh 6baede71: 1317760538089559_122142231933480728",
   "12:31:23 READY 47b9a5d0 Spray Nozzle Trigger Head Replacement | Home Essentials (auto-approved)",
   "12:31:26 POSTED facebook@Vinzap-Finds 47b9a5d0: 3155291388135724",
@@ -4630,13 +4633,16 @@
   "20:01:00 POSTED facebook@Vinzap-Finds 4bceec9f: 1428352113685678_122127370401501659",
   "20:31:11 READY deeb43e2 Flameless Decorative Candle Set Realistic | Kitchen Hacks (auto-approved)",
   "20:31:16 POSTED facebook@Vinzap-Finds deeb43e2: 1636191437836139",
-  "20:31:23 STORY POSTED facebook@Vinzap-Finds deeb43e2"
+  "20:31:23 STORY POSTED facebook@Vinzap-Finds deeb43e2",
+  "21:00:44 READY f85d2d6d Fluffy Faux Fur Carpet Mat 92 X 56 Cm (auto-approved)",
+  "21:00:48 POSTED facebook@Vinzap-Finds f85d2d6d: 1428352113685678_122127380949501659",
+  "21:00:52 POSTED facebook@Vijayendra-Singh f85d2d6d: 1317760538089559_122143037007480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797865271.9636912,
-  "facebook@Vijayendra-Singh": 1797861675.1799757,
-  "youtube": 1797858070.4641635
+  "facebook@Vinzap-Finds": 1797867044.6144125,
+  "facebook@Vijayendra-Singh": 1797867044.6144125,
+  "youtube": 1797857650.4641635
  },
- "n": 1317
+ "n": 1318
 }
