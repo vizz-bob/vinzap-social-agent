@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "fb2fb019",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797508860.0124433,
-     "id": "1025540120054166",
-     "dry": false
-    }
-   },
-   "created": 1797508839.102882,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "fb2fb019.mp4",
-   "thumb": "fb2fb019_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1708335007590141"
-    }
-   }
-  },
-  {
    "id": "49ff3100",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/1591240d-91b7-4cf2-b910-31bcf1f6889f",
    "file": "fb440cc8.jpg",
    "thumb": "fb440cc8.jpg"
+  },
+  {
+   "id": "72c15934",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Egg Whisk Hand Push Rotary Blender 27 Cm",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 96,
+    "was": 288,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Egg Whisk Hand Push Rotary Blender 27 Cm"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nEgg Whisk Hand Push Rotary Blender 27 Cm\n✔ Cash on Delivery available\n\nOnly ₹96 (was ₹288). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797840077.8140166,
+     "id": "1864004388181422",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797840077.8140166,
+     "id": "1531735965488505",
+     "dry": false
+    }
+   },
+   "created": 1797840059.0078533,
+   "after": 0,
+   "handle": "3a01443c-723e-40a4-8459-e4b418997361",
+   "product_url": "https://www.vinzapstore.in/product/3a01443c-723e-40a4-8459-e4b418997361",
+   "file": "72c15934.mp4",
+   "thumb": "72c15934_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2054824965192326"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "4612107695743776"
+    }
+   }
   }
  ],
- "last_post": 1797838240.3773456,
+ "last_post": 1797840077.8140166,
  "log": [
-  "15:30:58 READY 15c34ba6 Electric Toothbrush | Home Decor Ideas (auto-approved)",
-  "15:31:04 POSTED facebook@Vinzap-Finds 15c34ba6: 1535058138494573",
-  "15:31:09 POSTED youtube 15c34ba6: b7lp9Q-HLNw",
-  "15:31:19 STORY POSTED facebook@Vinzap-Finds 15c34ba6",
-  "16:00:41 READY ca54fa01 Ball Design Car Push Start Button Cover (auto-approved)",
   "16:00:45 POSTED facebook@Vinzap-Finds ca54fa01: 1428352113685678_122126649135501659",
   "16:31:46 READY 1a249328 Electric Toothbrush | Home Decor Ideas (auto-approved)",
   "16:31:50 POSTED facebook@Vinzap-Finds 1a249328: 1143857345075575",
@@ -4642,13 +4647,18 @@
   "12:31:04 POSTED youtube 7196511e: Ps-mpqfXT_c",
   "12:31:11 STORY POSTED facebook@Vinzap-Finds 7196511e",
   "13:00:40 READY fb440cc8 Vacuum Insulated Water Bottle Steel (auto-approved)",
-  "13:00:45 POSTED facebook@Vinzap-Finds fb440cc8: 1428352113685678_122127281259501659"
+  "13:00:45 POSTED facebook@Vinzap-Finds fb440cc8: 1428352113685678_122127281259501659",
+  "13:31:17 READY 72c15934 Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking (auto-approved)",
+  "13:31:23 POSTED facebook@Vinzap-Finds 72c15934: 1864004388181422",
+  "13:31:27 POSTED facebook@Vijayendra-Singh 72c15934: 1531735965488505",
+  "13:31:35 STORY POSTED facebook@Vinzap-Finds 72c15934",
+  "13:31:44 STORY POSTED facebook@Vijayendra-Singh 72c15934"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797838240.3773456,
-  "facebook@Vijayendra-Singh": 1797834656.8623168,
+  "facebook@Vinzap-Finds": 1797840077.8140166,
+  "facebook@Vijayendra-Singh": 1797840077.8140166,
   "youtube": 1797836456.463503
  },
- "n": 1302
+ "n": 1303
 }
