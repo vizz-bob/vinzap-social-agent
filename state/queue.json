@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "c7888ef9",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797577257.1553943,
-     "id": "1050248050668219",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797577257.1553943,
-     "id": "Ml0kiSiHBdY",
-     "dry": false
-    }
-   },
-   "created": 1797577240.237936,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "c7888ef9.mp4",
-   "thumb": "c7888ef9_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1783990759331967"
-    }
-   }
-  },
-  {
    "id": "b959d2a6",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/f4af99e1-64d2-4fdd-90ac-1b6ecb45c529",
    "file": "607c695d.jpg",
    "thumb": "607c695d.jpg"
+  },
+  {
+   "id": "bc2cedf2",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Peacock Kumkum Dani Kankavati Pooja Ritual",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 60,
+    "was": 180,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Peacock Kumkum Dani Kankavati Pooja Ritual"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPeacock Kumkum Dani Kankavati Pooja Ritual\n✔ Cash on Delivery available\n\nOnly ₹60 (was ₹180). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797861675.1799757,
+     "id": "1480613226914140",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797861675.1799757,
+     "id": "1541607084562272",
+     "dry": false
+    }
+   },
+   "created": 1797861658.1806953,
+   "after": 0,
+   "handle": "b58d3266-33a6-4b94-b16e-ca044b81a076",
+   "product_url": "https://www.vinzapstore.in/product/b58d3266-33a6-4b94-b16e-ca044b81a076",
+   "file": "bc2cedf2.mp4",
+   "thumb": "bc2cedf2_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1471750467909520"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1202063229237919"
+    }
+   }
   }
  ],
- "last_post": 1797859851.6156018,
+ "last_post": 1797861675.1799757,
  "log": [
-  "21:31:41 READY 1654d85e Plastic S Shape Multi Hook Hanger For Shoes | Cooking (auto-approved)",
-  "21:31:47 POSTED facebook@Vinzap-Finds 1654d85e: 1841613860290676",
-  "21:31:52 POSTED youtube 1654d85e: gNzNxN3cEJs",
-  "21:32:03 STORY POSTED facebook@Vinzap-Finds 1654d85e",
-  "22:00:41 READY eff32125 360 Degree Car Rear View Mirror Mobile (auto-approved)",
   "22:00:45 POSTED facebook@Vinzap-Finds eff32125: 1428352113685678_122126709969501659",
   "22:31:12 READY 9d176383 Blanket Storage Bag Large 60X47X33 Cm | Home Decor (auto-approved)",
   "22:31:20 POSTED facebook@Vinzap-Finds 9d176383: 1492860189705451",
@@ -4636,13 +4635,18 @@
   "18:31:22 POSTED youtube 40158c57: MxrrI2XdEdo",
   "18:31:30 STORY POSTED facebook@Vinzap-Finds 40158c57",
   "19:00:51 READY 607c695d Disposable Hotel Slippers Hygienic Single (auto-approved)",
-  "19:00:56 POSTED facebook@Vinzap-Finds 607c695d: 1428352113685678_122127362037501659"
+  "19:00:56 POSTED facebook@Vinzap-Finds 607c695d: 1428352113685678_122127362037501659",
+  "19:31:15 READY bc2cedf2 Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks (auto-approved)",
+  "19:31:20 POSTED facebook@Vinzap-Finds bc2cedf2: 1480613226914140",
+  "19:31:23 POSTED facebook@Vijayendra-Singh bc2cedf2: 1541607084562272",
+  "19:31:31 STORY POSTED facebook@Vinzap-Finds bc2cedf2",
+  "19:31:38 STORY POSTED facebook@Vijayendra-Singh bc2cedf2"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797859851.6156018,
-  "facebook@Vijayendra-Singh": 1797856245.5652854,
+  "facebook@Vinzap-Finds": 1797861675.1799757,
+  "facebook@Vijayendra-Singh": 1797861675.1799757,
   "youtube": 1797858070.4641635
  },
- "n": 1314
+ "n": 1315
 }
