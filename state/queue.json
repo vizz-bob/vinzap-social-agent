@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "47b9a5d0",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Spray Nozzle Trigger Head Replacement",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 48,
-    "was": 144,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Spray Nozzle Trigger Head Replacement | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Spray Nozzle Trigger Head Replacement"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSpray Nozzle Trigger Head Replacement\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #bottle #homeessentials #kitchengadgets",
-   "title": "Spray Nozzle Trigger Head Replacement | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797663683.2419317,
-     "id": "3155291388135724",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797663683.2419317,
-     "id": "S49XIQw-ius",
-     "dry": false
-    }
-   },
-   "created": 1797663656.4496279,
-   "after": 0,
-   "handle": "67845c5b-4bb1-48ce-ab30-3afe7ee9152a",
-   "product_url": "https://www.vinzapstore.in/product/67845c5b-4bb1-48ce-ab30-3afe7ee9152a",
-   "file": "47b9a5d0.mp4",
-   "thumb": "47b9a5d0_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "29450738641235274"
-    }
-   }
-  },
-  {
    "id": "f85dfb23",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/2d70b7ca-4fbf-43d9-9f7c-291bed967692",
    "file": "6b205656.jpg",
    "thumb": "6b205656.jpg"
+  },
+  {
+   "id": "44b94cf8",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Car Bike Tubeless Tire Repair Nails",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 36,
+    "was": 108,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Car Bike Tubeless Tire Repair Nails | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Car Bike Tubeless Tire Repair Nails"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nCar Bike Tubeless Tire Repair Nails\n✔ Cash on Delivery available\n\nOnly ₹36 (was ₹108). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
+   "title": "Car Bike Tubeless Tire Repair Nails | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797948069.37234,
+     "id": "1171856985655044",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797948069.37234,
+     "id": "1124392470644931",
+     "dry": false
+    }
+   },
+   "created": 1797948045.3030784,
+   "after": 0,
+   "handle": "5747d342-b667-4e60-ac4d-aaa3f5392f3f",
+   "product_url": "https://www.vinzapstore.in/product/5747d342-b667-4e60-ac4d-aaa3f5392f3f",
+   "file": "44b94cf8.mp4",
+   "thumb": "44b94cf8_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "3828752800595845"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "4738123899800391"
+    }
+   }
   }
  ],
- "last_post": 1797946274.9259458,
+ "last_post": 1797948069.37234,
  "log": [
-  "21:32:40 READY 4b3ec5a6 102 Clip Motion Sensor Light For Garden | Cooking (auto-approved)",
-  "21:32:45 POSTED facebook@Vinzap-Finds 4b3ec5a6: 1651673489478598",
-  "21:32:51 POSTED youtube 4b3ec5a6: SUlKToVv0Lk",
-  "21:33:01 STORY POSTED facebook@Vinzap-Finds 4b3ec5a6",
-  "22:00:43 READY b28cead4 Glass Oil Dispenser Bottle With Brush (auto-approved)",
   "22:00:46 POSTED facebook@Vinzap-Finds b28cead4: 1428352113685678_122126928465501659",
   "22:31:08 READY 0da8ba9b Big Dough Scraper Cutter 22 X 12 Cm | Kitchen Organization (auto-approved)",
   "22:31:12 POSTED facebook@Vinzap-Finds 0da8ba9b: 1802341654944662",
@@ -4636,13 +4635,18 @@
   "18:31:44 POSTED youtube d5fa40d7: iuam2W-LmiA",
   "18:31:57 STORY POSTED facebook@Vinzap-Finds d5fa40d7",
   "19:01:14 READY 6b205656 Car Seat Protector 104 X 48 Cm Baby Child (auto-approved)",
-  "19:01:19 POSTED facebook@Vinzap-Finds 6b205656: 1428352113685678_122127559965501659"
+  "19:01:19 POSTED facebook@Vinzap-Finds 6b205656: 1428352113685678_122127559965501659",
+  "19:31:09 READY 44b94cf8 Car Bike Tubeless Tire Repair Nails | Trending Shorts (auto-approved)",
+  "19:31:14 POSTED facebook@Vinzap-Finds 44b94cf8: 1171856985655044",
+  "19:31:19 POSTED facebook@Vijayendra-Singh 44b94cf8: 1124392470644931",
+  "19:31:28 STORY POSTED facebook@Vinzap-Finds 44b94cf8",
+  "19:31:37 STORY POSTED facebook@Vijayendra-Singh 44b94cf8"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797946274.9259458,
-  "facebook@Vijayendra-Singh": 1797942646.0735915,
+  "facebook@Vinzap-Finds": 1797948069.37234,
+  "facebook@Vijayendra-Singh": 1797948069.37234,
   "youtube": 1797944491.3718767
  },
- "n": 1336
+ "n": 1337
 }
