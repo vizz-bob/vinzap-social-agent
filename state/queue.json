@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "39bb203d",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Kitchen Funnel Mess Free Pouring For Oil",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 134,
-    "was": 402,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Kitchen Funnel Mess Free Pouring For Oil | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Kitchen Funnel Mess Free Pouring For Oil"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nKitchen Funnel Mess Free Pouring For Oil\n✔ Cash on Delivery available\n\nOnly ₹134 (was ₹402). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Kitchen Funnel Mess Free Pouring For Oil",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797669045.7117195,
-     "id": "1428352113685678_122126841057501659",
-     "dry": false
-    }
-   },
-   "created": 1797669043.8309178,
-   "after": 0,
-   "handle": "a57da134-79cb-4a66-b433-97b03c9f481a",
-   "product_url": "https://www.vinzapstore.in/product/a57da134-79cb-4a66-b433-97b03c9f481a",
-   "file": "39bb203d.jpg",
-   "thumb": "39bb203d.jpg"
-  },
-  {
    "id": "943c576e",
    "status": "scheduled",
    "kind": "reel",
@@ -4427,13 +4379,64 @@
      "id": "1725385255834705"
     }
    }
+  },
+  {
+   "id": "5b4f0343",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Rebound Abdominal Exercise Roller Wheel",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1990,
+    "was": 5970,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Rebound Abdominal Exercise Roller Wheel | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Rebound Abdominal Exercise Roller Wheel"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRebound Abdominal Exercise Roller Wheel\n✔ Cash on Delivery available\n\nOnly ₹1990 (was ₹5970). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Rebound Abdominal Exercise Roller Wheel",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797953451.3145535,
+     "id": "1428352113685678_122127581949501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797953451.3145535,
+     "id": "1317760538089559_122143483053480728",
+     "dry": false
+    }
+   },
+   "created": 1797953448.5635397,
+   "after": 0,
+   "handle": "a68665e9-8290-4ed9-8840-af9f7e7d0af8",
+   "product_url": "https://www.vinzapstore.in/product/a68665e9-8290-4ed9-8840-af9f7e7d0af8",
+   "file": "5b4f0343.jpg",
+   "thumb": "5b4f0343.jpg"
   }
  ],
- "last_post": 1797951675.9080422,
+ "last_post": 1797953451.3145535,
  "log": [
-  "22:31:33 STORY POSTED facebook@Vijayendra-Singh 0da8ba9b",
-  "12:00:43 READY 9a5a12e6 Car Motorbike Accessories Key Protector (auto-approved)",
-  "12:00:46 POSTED facebook@Vinzap-Finds 9a5a12e6: 1428352113685678_122127030903501659",
   "12:00:50 POSTED facebook@Vijayendra-Singh 9a5a12e6: 1317760538089559_122142524565480728",
   "12:31:04 READY c8a9ef79 Safety Goggles Impact Resistant | Home Essentials (auto-approved)",
   "12:31:11 POSTED facebook@Vinzap-Finds c8a9ef79: 1488881939274619",
@@ -4630,13 +4633,16 @@
   "20:01:30 POSTED facebook@Vinzap-Finds b68488c9: 1428352113685678_122127570303501659",
   "20:31:15 READY 387f2f4c Disposable Cleaning Cloth Roll Microfiber | Home Decor (auto-approved)",
   "20:31:24 POSTED facebook@Vinzap-Finds 387f2f4c: 1489917112740834",
-  "20:31:32 STORY POSTED facebook@Vinzap-Finds 387f2f4c"
+  "20:31:32 STORY POSTED facebook@Vinzap-Finds 387f2f4c",
+  "21:00:51 READY 5b4f0343 Rebound Abdominal Exercise Roller Wheel (auto-approved)",
+  "21:00:57 POSTED facebook@Vinzap-Finds 5b4f0343: 1428352113685678_122127581949501659",
+  "21:01:03 POSTED facebook@Vijayendra-Singh 5b4f0343: 1317760538089559_122143483053480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797951675.9080422,
-  "facebook@Vijayendra-Singh": 1797948069.37234,
-  "youtube": 1797944491.3718767
+  "facebook@Vinzap-Finds": 1797953451.3145535,
+  "facebook@Vijayendra-Singh": 1797953451.3145535,
+  "youtube": 1797944071.3718767
  },
- "n": 1339
+ "n": 1340
 }
