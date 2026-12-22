@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "f7399bf6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Cartoon Microfiber Hanging Hand Towel Quick",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 150,
-    "was": 450,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Cartoon Microfiber Hanging Hand Towel Quick | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Cartoon Microfiber Hanging Hand Towel Quick"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCartoon Microfiber Hanging Hand Towel Quick\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Cartoon Microfiber Hanging Hand Towel Quick | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797674457.6919532,
-     "id": "1492260769542971",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797674457.6919532,
-     "id": "3dIxLRSvv_A",
-     "dry": false
-    }
-   },
-   "created": 1797674440.3298686,
-   "after": 0,
-   "handle": "fb038f2d-65ed-4d67-936f-4e864025d5c7",
-   "product_url": "https://www.vinzapstore.in/product/fb038f2d-65ed-4d67-936f-4e864025d5c7",
-   "file": "f7399bf6.mp4",
-   "thumb": "f7399bf6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2671251200057829"
-    }
-   }
-  },
-  {
    "id": "38aabc07",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/87f57145-a594-40bd-b594-a64ba1d11d88",
    "file": "33af0632.jpg",
    "thumb": "33af0632.jpg"
+  },
+  {
+   "id": "b75b9d29",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Hygiene Kit 3 In 1 Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 48,
+    "was": 144,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Hygiene Kit 3 In 1 Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Hygiene Kit 3 In 1 Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797959020.6194787,
+     "id": "1967424638001160",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797959020.6194787,
+     "id": "1705133961316054",
+     "dry": false
+    }
+   },
+   "created": 1797958999.30505,
+   "after": 0,
+   "handle": "76ebb78c-154d-44e4-baed-0254888fc1e5",
+   "product_url": "https://www.vinzapstore.in/product/76ebb78c-154d-44e4-baed-0254888fc1e5",
+   "file": "b75b9d29.mp4",
+   "thumb": "b75b9d29_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1951018502547354"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1531302265045037"
+    }
+   }
   }
  ],
- "last_post": 1797957042.0007966,
+ "last_post": 1797959020.6194787,
  "log": [
-  "13:00:42 POSTED facebook@Vinzap-Finds 374be0f0: 1428352113685678_122127038229501659",
-  "13:31:08 READY c2567487 Flushing Toilet Cleaner Long Lasting | Home Essentials (auto-approved)",
-  "13:31:13 POSTED facebook@Vinzap-Finds c2567487: 4738532629727235",
-  "13:31:18 POSTED facebook@Vijayendra-Singh c2567487: 1919298576154845",
-  "13:31:25 STORY POSTED facebook@Vinzap-Finds c2567487",
   "13:31:33 STORY POSTED facebook@Vijayendra-Singh c2567487",
   "14:00:45 READY a1fe53d4 2 Step Ladder With Padded Handrail Steel (auto-approved)",
   "14:00:48 POSTED facebook@Vinzap-Finds a1fe53d4: 1428352113685678_122127044469501659",
@@ -4636,13 +4635,18 @@
   "21:31:08 POSTED youtube ac1ddc8f: faTH5yy-gmQ",
   "21:31:17 STORY POSTED facebook@Vinzap-Finds ac1ddc8f",
   "22:00:41 READY 33af0632 Hanging Garment Dust Cover Keeps Clothes (auto-approved)",
-  "22:00:45 POSTED facebook@Vinzap-Finds 33af0632: 1428352113685678_122127593913501659"
+  "22:00:45 POSTED facebook@Vinzap-Finds 33af0632: 1428352113685678_122127593913501659",
+  "22:33:40 READY b75b9d29 Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization (auto-approved)",
+  "22:33:46 POSTED facebook@Vinzap-Finds b75b9d29: 1967424638001160",
+  "22:33:51 POSTED facebook@Vijayendra-Singh b75b9d29: 1705133961316054",
+  "22:33:59 STORY POSTED facebook@Vinzap-Finds b75b9d29",
+  "22:34:09 STORY POSTED facebook@Vijayendra-Singh b75b9d29"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797957042.0007966,
-  "facebook@Vijayendra-Singh": 1797953451.3145535,
+  "facebook@Vinzap-Finds": 1797959020.6194787,
+  "facebook@Vijayendra-Singh": 1797959020.6194787,
   "youtube": 1797955256.9680064
  },
- "n": 1342
+ "n": 1343
 }
