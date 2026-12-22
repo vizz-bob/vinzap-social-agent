@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "c771aeb7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797602471.021773,
-     "id": "1179689507811547",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797602471.021773,
-     "id": "1750160770170857",
-     "dry": false
-    }
-   },
-   "created": 1797602446.1815798,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "c771aeb7.mp4",
-   "thumb": "c771aeb7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "29573162455638069"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1151942827736188"
-    }
-   }
-  },
-  {
    "id": "e0d2a1c7",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/102b3f97-990b-4f31-96a9-df81c0c8928b",
    "file": "3602a909.jpg",
    "thumb": "3602a909.jpg"
+  },
+  {
+   "id": "a18e78c9",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 444,
+    "was": 899,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Toothbrush | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Toothbrush | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797933683.5114417,
+     "id": "1516521947237711",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797933683.5114417,
+     "id": "CVrIk83XwYU",
+     "dry": false
+    }
+   },
+   "created": 1797933666.1815977,
+   "after": 0,
+   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "file": "a18e78c9.mp4",
+   "thumb": "a18e78c9_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2664821170659235"
+    }
+   }
   }
  ],
- "last_post": 1797931846.135333,
+ "last_post": 1797933683.5114417,
  "log": [
-  "17:31:22 READY b3fca090 Printed Knot Hairband Comfortable For Women | Trending Shorts (auto-approved)",
-  "17:31:27 POSTED facebook@Vinzap-Finds b3fca090: 3210087776049504",
-  "17:31:35 STORY POSTED facebook@Vinzap-Finds b3fca090",
-  "18:00:40 READY fccd1295 Digital Mantra Jaap Counter Lcd Beads (auto-approved)",
   "18:00:44 POSTED facebook@Vinzap-Finds fccd1295: 1428352113685678_122126880513501659",
   "18:00:47 POSTED facebook@Vijayendra-Singh fccd1295: 1317760538089559_122142321003480728",
   "18:31:08 READY cd832a35 4 In 1 Bottle Cleaning Brush Hygienic | Trending Shorts (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:47 STORY POSTED facebook@Vinzap-Finds 55dd23a6",
   "15:00:46 READY 3602a909 Handheld Fan Detachable Stand (auto-approved)",
   "15:00:49 POSTED facebook@Vinzap-Finds 3602a909: 1428352113685678_122127519921501659",
-  "15:00:53 POSTED facebook@Vijayendra-Singh 3602a909: 1317760538089559_122143312275480728"
+  "15:00:53 POSTED facebook@Vijayendra-Singh 3602a909: 1317760538089559_122143312275480728",
+  "15:31:23 READY a18e78c9 Electric Toothbrush | Home Decor Ideas (auto-approved)",
+  "15:31:28 POSTED facebook@Vinzap-Finds a18e78c9: 1516521947237711",
+  "15:31:36 POSTED youtube a18e78c9: CVrIk83XwYU",
+  "15:31:44 STORY POSTED facebook@Vinzap-Finds a18e78c9"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797931846.135333,
+  "facebook@Vinzap-Finds": 1797933683.5114417,
   "facebook@Vijayendra-Singh": 1797931846.135333,
-  "youtube": 1797922435.6503398
+  "youtube": 1797933683.5114417
  },
- "n": 1328
+ "n": 1329
 }
