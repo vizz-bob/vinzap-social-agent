@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "682eb211",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797595270.7634494,
-     "id": "2319761778589564",
-     "dry": false
-    }
-   },
-   "created": 1797595252.7638032,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "682eb211.mp4",
-   "thumb": "682eb211_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2056009578406465"
-    }
-   }
-  },
-  {
    "id": "b419bdef",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/7e2551bb-30c1-4793-a1e3-94b05e40e5b6",
    "file": "efbdfe99.jpg",
    "thumb": "efbdfe99.jpg"
+  },
+  {
+   "id": "6daeaca3",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Tabletop Ironing Board Iron Board",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1404,
+    "was": 4212,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Tabletop Ironing Board Iron Board | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Tabletop Ironing Board Iron Board"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTabletop Ironing Board Iron Board\n✔ Cash on Delivery available\n\nOnly ₹1404 (was ₹4212). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Tabletop Ironing Board Iron Board | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797926474.076239,
+     "id": "1709390504304162",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797926474.076239,
+     "id": "28928001616876942",
+     "dry": false
+    }
+   },
+   "created": 1797926451.1528325,
+   "after": 0,
+   "handle": "ee6514da-6efd-4f72-bebf-56bf02c15d90",
+   "product_url": "https://www.vinzapstore.in/product/ee6514da-6efd-4f72-bebf-56bf02c15d90",
+   "file": "6daeaca3.mp4",
+   "thumb": "6daeaca3_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4512968758968246"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1700886861574012"
+    }
+   }
   }
  ],
- "last_post": 1797924646.4371195,
+ "last_post": 1797926474.076239,
  "log": [
-  "15:30:57 READY f7399bf6 Cartoon Microfiber Hanging Hand Towel Quick | Home Decor (auto-approved)",
-  "15:31:03 POSTED facebook@Vinzap-Finds f7399bf6: 1492260769542971",
-  "15:31:09 POSTED youtube f7399bf6: 3dIxLRSvv_A",
-  "15:31:17 STORY POSTED facebook@Vinzap-Finds f7399bf6",
-  "16:00:43 READY 38aabc07 Wall Mounted Hook Rack Space Saving Rose (auto-approved)",
   "16:00:47 POSTED facebook@Vinzap-Finds 38aabc07: 1428352113685678_122126863575501659",
   "16:31:21 READY 5df2aef6 Glass Liquid Soap Dispenser Bottle | Trending Shorts (auto-approved)",
   "16:31:25 POSTED facebook@Vinzap-Finds 5df2aef6: 1727458092273338",
@@ -4642,13 +4647,18 @@
   "12:31:05 POSTED youtube 4e90d9bf: Hp0BdzYqzfc",
   "12:31:12 STORY POSTED facebook@Vinzap-Finds 4e90d9bf",
   "13:00:46 READY efbdfe99 A4 Document Folder Secure Water Resistant (auto-approved)",
-  "13:00:50 POSTED facebook@Vinzap-Finds efbdfe99: 1428352113685678_122127506007501659"
+  "13:00:50 POSTED facebook@Vinzap-Finds efbdfe99: 1428352113685678_122127506007501659",
+  "13:31:14 READY 6daeaca3 Tabletop Ironing Board Iron Board | Cooking (auto-approved)",
+  "13:31:18 POSTED facebook@Vinzap-Finds 6daeaca3: 1709390504304162",
+  "13:31:23 POSTED facebook@Vijayendra-Singh 6daeaca3: 28928001616876942",
+  "13:31:30 STORY POSTED facebook@Vinzap-Finds 6daeaca3",
+  "13:31:36 STORY POSTED facebook@Vijayendra-Singh 6daeaca3"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797924646.4371195,
-  "facebook@Vijayendra-Singh": 1797921044.228638,
+  "facebook@Vinzap-Finds": 1797926474.076239,
+  "facebook@Vijayendra-Singh": 1797926474.076239,
   "youtube": 1797922855.6503398
  },
- "n": 1324
+ "n": 1325
 }
