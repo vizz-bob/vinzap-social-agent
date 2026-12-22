@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "825db907",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797600681.25393,
-     "id": "1428352113685678_122126676051501659",
-     "dry": false
-    }
-   },
-   "created": 1797600679.6190577,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "825db907.jpg",
-   "thumb": "825db907.jpg"
-  },
-  {
    "id": "c771aeb7",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1038108266043188"
     }
    }
+  },
+  {
+   "id": "3602a909",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Handheld Fan Detachable Stand",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 262,
+    "was": 786,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Handheld Fan Detachable Stand | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Handheld Fan Detachable Stand"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nHandheld Fan Detachable Stand\n✔ Cash on Delivery available\n\nOnly ₹262 (was ₹786). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "Handheld Fan Detachable Stand",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797931846.135333,
+     "id": "1428352113685678_122127519921501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1797931846.135333,
+     "id": "1317760538089559_122143312275480728",
+     "dry": false
+    }
+   },
+   "created": 1797931844.2130134,
+   "after": 0,
+   "handle": "102b3f97-990b-4f31-96a9-df81c0c8928b",
+   "product_url": "https://www.vinzapstore.in/product/102b3f97-990b-4f31-96a9-df81c0c8928b",
+   "file": "3602a909.jpg",
+   "thumb": "3602a909.jpg"
   }
  ],
- "last_post": 1797930095.730648,
+ "last_post": 1797931846.135333,
  "log": [
-  "16:31:44 STORY POSTED facebook@Vijayendra-Singh 5df2aef6",
-  "17:01:24 READY 0b3088fe Electronic Musical Keyboard Toy Multiple (auto-approved)",
-  "17:01:28 POSTED facebook@Vinzap-Finds 0b3088fe: 1428352113685678_122126871345501659",
   "17:31:22 READY b3fca090 Printed Knot Hairband Comfortable For Women | Trending Shorts (auto-approved)",
   "17:31:27 POSTED facebook@Vinzap-Finds b3fca090: 3210087776049504",
   "17:31:35 STORY POSTED facebook@Vinzap-Finds b3fca090",
@@ -4640,13 +4643,16 @@
   "14:01:21 POSTED facebook@Vinzap-Finds fd4f5df6: 1428352113685678_122127512727501659",
   "14:31:35 READY 55dd23a6 Golden Serving Spoon Set Design | Cooking (auto-approved)",
   "14:31:39 POSTED facebook@Vinzap-Finds 55dd23a6: 1447690640469003",
-  "14:31:47 STORY POSTED facebook@Vinzap-Finds 55dd23a6"
+  "14:31:47 STORY POSTED facebook@Vinzap-Finds 55dd23a6",
+  "15:00:46 READY 3602a909 Handheld Fan Detachable Stand (auto-approved)",
+  "15:00:49 POSTED facebook@Vinzap-Finds 3602a909: 1428352113685678_122127519921501659",
+  "15:00:53 POSTED facebook@Vijayendra-Singh 3602a909: 1317760538089559_122143312275480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797930095.730648,
-  "facebook@Vijayendra-Singh": 1797926474.076239,
-  "youtube": 1797922855.6503398
+  "facebook@Vinzap-Finds": 1797931846.135333,
+  "facebook@Vijayendra-Singh": 1797931846.135333,
+  "youtube": 1797922435.6503398
  },
- "n": 1327
+ "n": 1328
 }
