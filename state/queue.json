@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "bb6b388d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Carry Hand Bag Secure Lock Eco Friendly",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 64,
-    "was": 192,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Carry Hand Bag Secure Lock Eco Friendly | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Carry Hand Bag Secure Lock Eco Friendly"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCarry Hand Bag Secure Lock Eco Friendly\n✔ Cash on Delivery available\n\nOnly ₹64 (was ₹192). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Carry Hand Bag Secure Lock Eco Friendly | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797667293.3452888,
-     "id": "1160026783592725",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797667293.3452888,
-     "id": "1153424024360831",
-     "dry": false
-    }
-   },
-   "created": 1797667274.5315316,
-   "after": 0,
-   "handle": "b8617076-eb4d-4f2f-a6ee-7d2442d5f597",
-   "product_url": "https://www.vinzapstore.in/product/b8617076-eb4d-4f2f-a6ee-7d2442d5f597",
-   "file": "bb6b388d.mp4",
-   "thumb": "bb6b388d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1186181843755902"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1820844222465306"
-    }
-   }
-  },
-  {
    "id": "39bb203d",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/761ede92-ff1d-4636-be39-b138d3533c83",
    "file": "b68488c9.jpg",
    "thumb": "b68488c9.jpg"
+  },
+  {
+   "id": "387f2f4c",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Disposable Cleaning Cloth Roll Microfiber",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 296,
+    "was": 888,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Disposable Cleaning Cloth Roll Microfiber | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Disposable Cleaning Cloth Roll Microfiber"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nDisposable Cleaning Cloth Roll Microfiber\n✔ Cash on Delivery available\n\nOnly ₹296 (was ₹888). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #homedecor #homedecorideas",
+   "title": "Disposable Cleaning Cloth Roll Microfiber | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797951675.9080422,
+     "id": "1489917112740834",
+     "dry": false
+    }
+   },
+   "created": 1797951650.2809384,
+   "after": 0,
+   "handle": "9f937bb0-477c-4593-990b-c88e30e49827",
+   "product_url": "https://www.vinzapstore.in/product/9f937bb0-477c-4593-990b-c88e30e49827",
+   "file": "387f2f4c.mp4",
+   "thumb": "387f2f4c_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1725385255834705"
+    }
+   }
   }
  ],
- "last_post": 1797949887.1716955,
+ "last_post": 1797951675.9080422,
  "log": [
-  "22:31:12 POSTED facebook@Vinzap-Finds 0da8ba9b: 1802341654944662",
-  "22:31:17 POSTED facebook@Vijayendra-Singh 0da8ba9b: 1800801411216563",
-  "22:31:26 STORY POSTED facebook@Vinzap-Finds 0da8ba9b",
   "22:31:33 STORY POSTED facebook@Vijayendra-Singh 0da8ba9b",
   "12:00:43 READY 9a5a12e6 Car Motorbike Accessories Key Protector (auto-approved)",
   "12:00:46 POSTED facebook@Vinzap-Finds 9a5a12e6: 1428352113685678_122127030903501659",
@@ -4640,13 +4627,16 @@
   "19:31:28 STORY POSTED facebook@Vinzap-Finds 44b94cf8",
   "19:31:37 STORY POSTED facebook@Vijayendra-Singh 44b94cf8",
   "20:01:27 READY b68488c9 Baby Walking Assistance Belt Supportive (auto-approved)",
-  "20:01:30 POSTED facebook@Vinzap-Finds b68488c9: 1428352113685678_122127570303501659"
+  "20:01:30 POSTED facebook@Vinzap-Finds b68488c9: 1428352113685678_122127570303501659",
+  "20:31:15 READY 387f2f4c Disposable Cleaning Cloth Roll Microfiber | Home Decor (auto-approved)",
+  "20:31:24 POSTED facebook@Vinzap-Finds 387f2f4c: 1489917112740834",
+  "20:31:32 STORY POSTED facebook@Vinzap-Finds 387f2f4c"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797949887.1716955,
+  "facebook@Vinzap-Finds": 1797951675.9080422,
   "facebook@Vijayendra-Singh": 1797948069.37234,
   "youtube": 1797944491.3718767
  },
- "n": 1338
+ "n": 1339
 }
