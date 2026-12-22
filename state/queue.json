@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "1a249328",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797591706.9930995,
-     "id": "1143857345075575",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797591706.9930995,
-     "id": "2047674242573199",
-     "dry": false
-    }
-   },
-   "created": 1797591689.7183297,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "1a249328.mp4",
-   "thumb": "1a249328_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1074152752357300"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "29568616042792835"
-    }
-   }
-  },
-  {
    "id": "fe93b074",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/b3cd30b1-d567-44f8-b7d4-791f03c08af3",
    "file": "7fc47851.jpg",
    "thumb": "7fc47851.jpg"
+  },
+  {
+   "id": "4e90d9bf",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Push Grip Towel Holder Wall Mounted Kitchen",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 24,
+    "was": 72,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Push Grip Towel Holder Wall Mounted Kitchen | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Push Grip Towel Holder Wall Mounted Kitchen"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPush Grip Towel Holder Wall Mounted Kitchen\n✔ Cash on Delivery available\n\nOnly ₹24 (was ₹72). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #kitchenhacks #homeessentials",
+   "title": "Push Grip Towel Holder Wall Mounted Kitchen | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1797922855.6503398,
+     "id": "1199432102564237",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1797922855.6503398,
+     "id": "Hp0BdzYqzfc",
+     "dry": false
+    }
+   },
+   "created": 1797922841.4745197,
+   "after": 0,
+   "handle": "b738c529-374b-4c6f-a8e2-0b4457c0e4ca",
+   "product_url": "https://www.vinzapstore.in/product/b738c529-374b-4c6f-a8e2-0b4457c0e4ca",
+   "file": "4e90d9bf.mp4",
+   "thumb": "4e90d9bf_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1034185953082495"
+    }
+   }
   }
  ],
- "last_post": 1797921044.228638,
+ "last_post": 1797922855.6503398,
  "log": [
-  "14:30:56 READY 943c576e Oval Chalkboard Sticker Labels With Marker | Home Decor (auto-approved)",
-  "14:31:00 POSTED facebook@Vinzap-Finds 943c576e: 1900344194718383",
-  "14:31:09 STORY POSTED facebook@Vinzap-Finds 943c576e",
-  "15:00:59 READY 6b1d1cde Cloth Storage Basket With Handle (auto-approved)",
   "15:01:03 POSTED facebook@Vinzap-Finds 6b1d1cde: 1428352113685678_122126854383501659",
   "15:01:06 POSTED facebook@Vijayendra-Singh 6b1d1cde: 1317760538089559_122142277647480728",
   "15:30:57 READY f7399bf6 Cartoon Microfiber Hanging Hand Towel Quick | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:43 STORY POSTED facebook@Vijayendra-Singh 70d1e580",
   "12:00:44 READY 7fc47851 Kumkum Holder Meenakari Floral Design (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds 7fc47851: 1428352113685678_122127496857501659",
-  "12:00:51 POSTED facebook@Vijayendra-Singh 7fc47851: 1317760538089559_122143258767480728"
+  "12:00:51 POSTED facebook@Vijayendra-Singh 7fc47851: 1317760538089559_122143258767480728",
+  "12:30:55 READY 4e90d9bf Push Grip Towel Holder Wall Mounted Kitchen | Kitchen Hacks (auto-approved)",
+  "12:31:00 POSTED facebook@Vinzap-Finds 4e90d9bf: 1199432102564237",
+  "12:31:05 POSTED youtube 4e90d9bf: Hp0BdzYqzfc",
+  "12:31:12 STORY POSTED facebook@Vinzap-Finds 4e90d9bf"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1797921044.228638,
+  "facebook@Vinzap-Finds": 1797922855.6503398,
   "facebook@Vijayendra-Singh": 1797921044.228638,
-  "youtube": 1797868450.9886813
+  "youtube": 1797922855.6503398
  },
- "n": 1322
+ "n": 1323
 }
