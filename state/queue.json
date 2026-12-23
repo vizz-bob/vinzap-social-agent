@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "a1fe53d4",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "2 Step Ladder With Padded Handrail Steel",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 2918,
-    "was": 8754,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "2 Step Ladder With Padded Handrail Steel | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "2 Step Ladder With Padded Handrail Steel"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n2 Step Ladder With Padded Handrail Steel\n✔ Cash on Delivery available\n\nOnly ₹2918 (was ₹8754). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "2 Step Ladder With Padded Handrail Steel",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797755445.4830616,
-     "id": "1428352113685678_122127044469501659",
-     "dry": false
-    }
-   },
-   "created": 1797755443.263377,
-   "after": 0,
-   "handle": "763be401-b78f-4a50-b336-77c37688e6a7",
-   "product_url": "https://www.vinzapstore.in/product/763be401-b78f-4a50-b336-77c37688e6a7",
-   "file": "a1fe53d4.jpg",
-   "thumb": "a1fe53d4.jpg"
-  },
-  {
    "id": "f375e43a",
    "status": "scheduled",
    "kind": "reel",
@@ -4427,13 +4379,64 @@
      "id": "3769135639904949"
     }
    }
+  },
+  {
+   "id": "2c45e68d",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Golden Christmas Tree Tealight Candles",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 912,
+    "was": 2736,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Golden Christmas Tree Tealight Candles | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Golden Christmas Tree Tealight Candles"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGolden Christmas Tree Tealight Candles\n✔ Cash on Delivery available\n\nOnly ₹912 (was ₹2736). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Golden Christmas Tree Tealight Candles",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798040824.981288,
+     "id": "1428352113685678_122127831921501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798040824.981288,
+     "id": "1317760538089559_122143898325480728",
+     "dry": false
+    }
+   },
+   "created": 1798040821.3109987,
+   "after": 0,
+   "handle": "d08ac44d-f671-4e6f-b5a6-b196a0ae5cdf",
+   "product_url": "https://www.vinzapstore.in/product/d08ac44d-f671-4e6f-b5a6-b196a0ae5cdf",
+   "file": "2c45e68d.jpg",
+   "thumb": "2c45e68d.jpg"
   }
  ],
- "last_post": 1798038953.0944927,
+ "last_post": 1798040824.981288,
  "log": [
-  "22:31:56 STORY POSTED facebook@Vijayendra-Singh 939e3722",
-  "12:00:56 READY 3db3315e Toilet Bowl Cleaning Block Dual Colour (auto-approved)",
-  "12:01:00 POSTED facebook@Vinzap-Finds 3db3315e: 1428352113685678_122127272355501659",
   "12:01:03 POSTED facebook@Vijayendra-Singh 3db3315e: 1317760538089559_122142862131480728",
   "12:30:56 READY 7196511e Big Garden Lantern Pathway Stake Light | Trending Shorts (auto-approved)",
   "12:30:59 POSTED facebook@Vinzap-Finds 7196511e: 1783001692798307",
@@ -4630,13 +4633,16 @@
   "20:15:46 POSTED facebook@Vinzap-Finds 26434710: 1428352113685678_122127817269501659",
   "20:45:53 READY aef6b4cf Dumpling Gujiya Maker Easy To Use | Cooking (auto-approved)",
   "20:45:57 POSTED facebook@Vinzap-Finds aef6b4cf: 4563603817213754",
-  "20:46:05 STORY POSTED facebook@Vinzap-Finds aef6b4cf"
+  "20:46:05 STORY POSTED facebook@Vinzap-Finds aef6b4cf",
+  "21:17:04 READY 2c45e68d Golden Christmas Tree Tealight Candles (auto-approved)",
+  "21:17:08 POSTED facebook@Vinzap-Finds 2c45e68d: 1428352113685678_122127831921501659",
+  "21:17:12 POSTED facebook@Vijayendra-Singh 2c45e68d: 1317760538089559_122143898325480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798038953.0944927,
-  "facebook@Vijayendra-Singh": 1798035359.936429,
-  "youtube": 1798031842.8258073
+  "facebook@Vinzap-Finds": 1798040824.981288,
+  "facebook@Vijayendra-Singh": 1798040824.981288,
+  "youtube": 1798031422.8258073
  },
- "n": 1361
+ "n": 1362
 }
