@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "b115d99c",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ice Face Bowl Instant Glow Cooling Facial",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 218,
-    "was": 654,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Ice Face Bowl Instant Glow Cooling Facial | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ice Face Bowl Instant Glow Cooling Facial"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nIce Face Bowl Instant Glow Cooling Facial\n✔ Cash on Delivery available\n\nOnly ₹218 (was ₹654). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Ice Face Bowl Instant Glow Cooling Facial | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797688860.455128,
-     "id": "1457102239738830",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797688860.455128,
-     "id": "1667723711485894",
-     "dry": false
-    }
-   },
-   "created": 1797688842.9728508,
-   "after": 0,
-   "handle": "4ac16dac-2830-464c-878d-d70ffc179f6c",
-   "product_url": "https://www.vinzapstore.in/product/4ac16dac-2830-464c-878d-d70ffc179f6c",
-   "file": "b115d99c.mp4",
-   "thumb": "b115d99c_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2312875266311965"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "990622167232503"
-    }
-   }
-  },
-  {
    "id": "3a3ea69c",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/84362dbc-0bf1-4d72-9199-22074280fb05",
    "file": "842d2669.jpg",
    "thumb": "842d2669.jpg"
+  },
+  {
+   "id": "fc09e974",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "13 Section Flower Shape Transparent Plastic",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 90,
+    "was": 270,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "13 Section Flower Shape Transparent Plastic | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "13 Section Flower Shape Transparent Plastic"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n13 Section Flower Shape Transparent Plastic\n✔ Cash on Delivery available\n\nOnly ₹90 (was ₹270). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #kitchenhacks #homeessentials",
+   "title": "13 Section Flower Shape Transparent Plastic | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798020074.3266723,
+     "id": "1172616141847655",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798020074.3266723,
+     "id": "IszO9fe5ons",
+     "dry": false
+    }
+   },
+   "created": 1798020056.910923,
+   "after": 0,
+   "handle": "44aed691-cbde-41b0-8e55-31e19506ab08",
+   "product_url": "https://www.vinzapstore.in/product/44aed691-cbde-41b0-8e55-31e19506ab08",
+   "file": "fc09e974.mp4",
+   "thumb": "fc09e974_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1577468567542022"
+    }
+   }
   }
  ],
- "last_post": 1798018258.8089702,
+ "last_post": 1798020074.3266723,
  "log": [
-  "17:30:58 READY b6c71ce7 Handle Claw Hammer Steel Head For Carpentry | Home Decor Ideas (auto-approved)",
-  "17:31:03 POSTED facebook@Vinzap-Finds b6c71ce7: 2374667633332357",
-  "17:31:11 STORY POSTED facebook@Vinzap-Finds b6c71ce7",
-  "18:00:41 READY 801b4d87 Square 3D Flexible Mirror Sticker (auto-approved)",
   "18:00:45 POSTED facebook@Vinzap-Finds 801b4d87: 1428352113685678_122127077073501659",
   "18:00:48 POSTED facebook@Vijayendra-Singh 801b4d87: 1317760538089559_122142607893480728",
   "18:31:17 READY 8db0e23b Microfiber Chenille Hanging Hand Towel | Home Essentials (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:28 STORY POSTED facebook@Vinzap-Finds 91f322a7",
   "15:00:58 READY 842d2669 Crystal Glass Turtle With Plate Tray Set (auto-approved)",
   "15:01:01 POSTED facebook@Vinzap-Finds 842d2669: 1428352113685678_122127767505501659",
-  "15:01:05 POSTED facebook@Vijayendra-Singh 842d2669: 1317760538089559_122143718343480728"
+  "15:01:05 POSTED facebook@Vijayendra-Singh 842d2669: 1317760538089559_122143718343480728",
+  "15:31:14 READY fc09e974 13 Section Flower Shape Transparent Plastic | Kitchen Hacks (auto-approved)",
+  "15:31:21 POSTED facebook@Vinzap-Finds fc09e974: 1172616141847655",
+  "15:31:25 POSTED youtube fc09e974: IszO9fe5ons",
+  "15:31:32 STORY POSTED facebook@Vinzap-Finds fc09e974"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798018258.8089702,
+  "facebook@Vinzap-Finds": 1798020074.3266723,
   "facebook@Vijayendra-Singh": 1798018258.8089702,
-  "youtube": 1798008851.0651786
+  "youtube": 1798020074.3266723
  },
- "n": 1350
+ "n": 1351
 }
