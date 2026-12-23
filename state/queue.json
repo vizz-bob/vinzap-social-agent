@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "03afad0c",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Cartoon Adhesive Wall Hook Hold No Drilling",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 10,
-    "was": 30,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Cartoon Adhesive Wall Hook Hold No Drilling | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Cartoon Adhesive Wall Hook Hold No Drilling"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCartoon Adhesive Wall Hook Hold No Drilling\n✔ Cash on Delivery available\n\nOnly ₹10 (was ₹30). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Cartoon Adhesive Wall Hook Hold No Drilling",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797759060.9209926,
-     "id": "1428352113685678_122127052425501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797759060.9209926,
-     "id": "1317760538089559_122142558975480728",
-     "dry": false
-    }
-   },
-   "created": 1797759058.134587,
-   "after": 0,
-   "handle": "ec12aaf0-6042-461b-9699-6c87ebf8ac08",
-   "product_url": "https://www.vinzapstore.in/product/ec12aaf0-6042-461b-9699-6c87ebf8ac08",
-   "file": "03afad0c.jpg",
-   "thumb": "03afad0c.jpg"
-  },
-  {
    "id": "0d83c970",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4385,58 @@
      "id": "1827512725147526"
     }
    }
+  },
+  {
+   "id": "64e7c9da",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Kankavati Kumkum Box Traditional Storage",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 32,
+    "was": 96,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Kankavati Kumkum Box Traditional Storage | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Kankavati Kumkum Box Traditional Storage"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nKankavati Kumkum Box Traditional Storage\n✔ Cash on Delivery available\n\nOnly ₹32 (was ₹96). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #homedecor #homedecorideas",
+   "title": "Kankavati Kumkum Box Traditional Storage",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798044707.4328043,
+     "id": "1428352113685678_122127848205501659",
+     "dry": false
+    }
+   },
+   "created": 1798044704.2372289,
+   "after": 0,
+   "handle": "b1328b79-0f4a-4710-846f-4a2b9fafd35f",
+   "product_url": "https://www.vinzapstore.in/product/b1328b79-0f4a-4710-846f-4a2b9fafd35f",
+   "file": "64e7c9da.jpg",
+   "thumb": "64e7c9da.jpg"
   }
  ],
- "last_post": 1798042562.0631752,
+ "last_post": 1798044707.4328043,
  "log": [
-  "12:31:11 STORY POSTED facebook@Vinzap-Finds 7196511e",
-  "13:00:40 READY fb440cc8 Vacuum Insulated Water Bottle Steel (auto-approved)",
   "13:00:45 POSTED facebook@Vinzap-Finds fb440cc8: 1428352113685678_122127281259501659",
   "13:31:17 READY 72c15934 Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking (auto-approved)",
   "13:31:23 POSTED facebook@Vinzap-Finds 72c15934: 1864004388181422",
@@ -4642,13 +4634,15 @@
   "21:46:02 READY ee33f478 Manual Neck Shoulder Roller Massager | Kitchen Organization (auto-approved)",
   "21:46:06 POSTED facebook@Vinzap-Finds ee33f478: 1119427141112217",
   "21:46:11 POSTED youtube ee33f478: 9H8cJed0iO8",
-  "21:46:20 STORY POSTED facebook@Vinzap-Finds ee33f478"
+  "21:46:20 STORY POSTED facebook@Vinzap-Finds ee33f478",
+  "22:21:47 READY 64e7c9da Kankavati Kumkum Box Traditional Storage (auto-approved)",
+  "22:21:50 POSTED facebook@Vinzap-Finds 64e7c9da: 1428352113685678_122127848205501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798042562.0631752,
+  "facebook@Vinzap-Finds": 1798044707.4328043,
   "facebook@Vijayendra-Singh": 1798040824.981288,
   "youtube": 1798042562.0631752
  },
- "n": 1363
+ "n": 1364
 }
