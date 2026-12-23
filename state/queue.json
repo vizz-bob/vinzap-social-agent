@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "4b3ec5a6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "102 Clip Motion Sensor Light For Garden",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 918,
-    "was": 2754,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "102 Clip Motion Sensor Light For Garden | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "102 Clip Motion Sensor Light For Garden"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n102 Clip Motion Sensor Light For Garden\n✔ Cash on Delivery available\n\nOnly ₹918 (was ₹2754). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "102 Clip Motion Sensor Light For Garden | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797696160.8555002,
-     "id": "1651673489478598",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797696160.8555002,
-     "id": "SUlKToVv0Lk",
-     "dry": false
-    }
-   },
-   "created": 1797696138.9005294,
-   "after": 0,
-   "handle": "776e1c23-cb85-416b-bcc0-8b0b378aab7b",
-   "product_url": "https://www.vinzapstore.in/product/776e1c23-cb85-416b-bcc0-8b0b378aab7b",
-   "file": "4b3ec5a6.mp4",
-   "thumb": "4b3ec5a6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2153373132205793"
-    }
-   }
-  },
-  {
    "id": "b28cead4",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/64e3bf92-762d-4605-a476-245d65027769",
    "file": "5906a3fd.jpg",
    "thumb": "5906a3fd.jpg"
+  },
+  {
+   "id": "71db083a",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Water Jug With Tap Dispenser 3. Plastic",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 314,
+    "was": 942,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Water Jug With Tap Dispenser 3. Plastic | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Water Jug With Tap Dispenser 3. Plastic"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nWater Jug With Tap Dispenser 3. Plastic\n✔ Cash on Delivery available\n\nOnly ₹314 (was ₹942). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Water Jug With Tap Dispenser 3. Plastic | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798027306.6927452,
+     "id": "1041713811669688",
+     "dry": false
+    }
+   },
+   "created": 1798027287.4834087,
+   "after": 0,
+   "handle": "43469760-3fd6-4a87-a143-86b57c1acae3",
+   "product_url": "https://www.vinzapstore.in/product/43469760-3fd6-4a87-a143-86b57c1acae3",
+   "file": "71db083a.mp4",
+   "thumb": "71db083a_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1173366345102563"
+    }
+   }
   }
  ],
- "last_post": 1798025449.0672143,
+ "last_post": 1798027306.6927452,
  "log": [
-  "19:31:39 POSTED facebook@Vinzap-Finds 61a6d9b0: 1157686843820672",
-  "19:31:44 POSTED facebook@Vijayendra-Singh 61a6d9b0: 30036025989367376",
-  "19:31:52 STORY POSTED facebook@Vinzap-Finds 61a6d9b0",
   "19:32:00 STORY POSTED facebook@Vijayendra-Singh 61a6d9b0",
   "20:00:51 READY 4ecc71dc Camping Lantern Eco Friendly Dual Charging (auto-approved)",
   "20:00:56 POSTED facebook@Vinzap-Finds 4ecc71dc: 1428352113685678_122127095565501659",
@@ -4646,13 +4637,16 @@
   "16:31:32 STORY POSTED facebook@Vinzap-Finds afdb7ea6",
   "16:31:43 STORY POSTED facebook@Vijayendra-Singh afdb7ea6",
   "17:00:49 READY 5906a3fd Suit Cover Space Saving Non Woven Clothes (auto-approved)",
-  "17:00:54 POSTED facebook@Vinzap-Finds 5906a3fd: 1428352113685678_122127786741501659"
+  "17:00:54 POSTED facebook@Vinzap-Finds 5906a3fd: 1428352113685678_122127786741501659",
+  "17:31:46 READY 71db083a Water Jug With Tap Dispenser 3. Plastic | Cooking (auto-approved)",
+  "17:31:51 POSTED facebook@Vinzap-Finds 71db083a: 1041713811669688",
+  "17:32:01 STORY POSTED facebook@Vinzap-Finds 71db083a"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798025449.0672143,
+  "facebook@Vinzap-Finds": 1798027306.6927452,
   "facebook@Vijayendra-Singh": 1798023672.0565834,
   "youtube": 1798020074.3266723
  },
- "n": 1354
+ "n": 1355
 }
