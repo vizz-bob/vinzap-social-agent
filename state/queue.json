@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "0d83c970",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Panda Reading Night Light Cute Bedside Lamp",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 150,
-    "was": 450,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Panda Reading Night Light Cute Bedside Lamp | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Panda Reading Night Light Cute Bedside Lamp"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPanda Reading Night Light Cute Bedside Lamp\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Panda Reading Night Light Cute Bedside Lamp | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797760881.3274798,
-     "id": "1475693567514473",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797760881.3274798,
-     "id": "62V4SJFGx8s",
-     "dry": false
-    }
-   },
-   "created": 1797760862.3693392,
-   "after": 0,
-   "handle": "4b1ae350-51fc-4bca-8216-fec56c65b2f9",
-   "product_url": "https://www.vinzapstore.in/product/4b1ae350-51fc-4bca-8216-fec56c65b2f9",
-   "file": "0d83c970.mp4",
-   "thumb": "0d83c970_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2565672177192840"
-    }
-   }
-  },
-  {
    "id": "05c92e6e",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/b1328b79-0f4a-4710-846f-4a2b9fafd35f",
    "file": "64e7c9da.jpg",
    "thumb": "64e7c9da.jpg"
+  },
+  {
+   "id": "2e6e0926",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "2 In 1 Plastic Double Drain Basket Multi",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 170,
+    "was": 510,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "2 In 1 Plastic Double Drain Basket Multi | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "2 In 1 Plastic Double Drain Basket Multi"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Plastic Double Drain Basket Multi\n✔ Cash on Delivery available\n\nOnly ₹170 (was ₹510). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "2 In 1 Plastic Double Drain Basket Multi | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798046200.6288116,
+     "id": "1496620906009576",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798046200.6288116,
+     "id": "4121454934815009",
+     "dry": false
+    }
+   },
+   "created": 1798046181.0726392,
+   "after": 0,
+   "handle": "0485b3fb-6241-437f-a588-81390b3f6166",
+   "product_url": "https://www.vinzapstore.in/product/0485b3fb-6241-437f-a588-81390b3f6166",
+   "file": "2e6e0926.mp4",
+   "thumb": "2e6e0926_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1710825107096587"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1487802149474748"
+    }
+   }
   }
  ],
- "last_post": 1798044707.4328043,
+ "last_post": 1798046200.6288116,
  "log": [
-  "13:00:45 POSTED facebook@Vinzap-Finds fb440cc8: 1428352113685678_122127281259501659",
-  "13:31:17 READY 72c15934 Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking (auto-approved)",
-  "13:31:23 POSTED facebook@Vinzap-Finds 72c15934: 1864004388181422",
-  "13:31:27 POSTED facebook@Vijayendra-Singh 72c15934: 1531735965488505",
-  "13:31:35 STORY POSTED facebook@Vinzap-Finds 72c15934",
   "13:31:44 STORY POSTED facebook@Vijayendra-Singh 72c15934",
   "14:00:48 READY 5b6b8b6a 2 In 1 Press Soap Pump Dispenser (auto-approved)",
   "14:00:52 POSTED facebook@Vinzap-Finds 5b6b8b6a: 1428352113685678_122127293457501659",
@@ -4636,13 +4635,18 @@
   "21:46:11 POSTED youtube ee33f478: 9H8cJed0iO8",
   "21:46:20 STORY POSTED facebook@Vinzap-Finds ee33f478",
   "22:21:47 READY 64e7c9da Kankavati Kumkum Box Traditional Storage (auto-approved)",
-  "22:21:50 POSTED facebook@Vinzap-Finds 64e7c9da: 1428352113685678_122127848205501659"
+  "22:21:50 POSTED facebook@Vinzap-Finds 64e7c9da: 1428352113685678_122127848205501659",
+  "22:46:40 READY 2e6e0926 2 In 1 Plastic Double Drain Basket Multi | Cooking (auto-approved)",
+  "22:46:44 POSTED facebook@Vinzap-Finds 2e6e0926: 1496620906009576",
+  "22:46:49 POSTED facebook@Vijayendra-Singh 2e6e0926: 4121454934815009",
+  "22:46:58 STORY POSTED facebook@Vinzap-Finds 2e6e0926",
+  "22:47:06 STORY POSTED facebook@Vijayendra-Singh 2e6e0926"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798044707.4328043,
-  "facebook@Vijayendra-Singh": 1798040824.981288,
+  "facebook@Vinzap-Finds": 1798046200.6288116,
+  "facebook@Vijayendra-Singh": 1798046200.6288116,
   "youtube": 1798042562.0631752
  },
- "n": 1364
+ "n": 1365
 }
