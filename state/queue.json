@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "0da8ba9b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Big Dough Scraper Cutter 22 X 12 Cm",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 188,
-    "was": 564,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Big Dough Scraper Cutter 22 X 12 Cm | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Big Dough Scraper Cutter 22 X 12 Cm"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBig Dough Scraper Cutter 22 X 12 Cm\n✔ Cash on Delivery available\n\nOnly ₹188 (was ₹564). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
-   "title": "Big Dough Scraper Cutter 22 X 12 Cm | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797699668.255848,
-     "id": "1802341654944662",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797699668.255848,
-     "id": "1800801411216563",
-     "dry": false
-    }
-   },
-   "created": 1797699645.0298443,
-   "after": 0,
-   "handle": "e0682627-b20c-4959-875a-04c7572f2758",
-   "product_url": "https://www.vinzapstore.in/product/e0682627-b20c-4959-875a-04c7572f2758",
-   "file": "0da8ba9b.mp4",
-   "thumb": "0da8ba9b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2360850128038512"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1527597566234510"
-    }
-   }
-  },
-  {
    "id": "9a5a12e6",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/49ff7821-9b96-4e08-9cdf-6c5380740055",
    "file": "ce420307.jpg",
    "thumb": "ce420307.jpg"
+  },
+  {
+   "id": "95f6ba2d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ice Bag For Pain Relief Cold Therapy",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 176,
+    "was": 528,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Ice Bag For Pain Relief Cold Therapy | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ice Bag For Pain Relief Cold Therapy"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nIce Bag For Pain Relief Cold Therapy\n✔ Cash on Delivery available\n\nOnly ₹176 (was ₹528). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Ice Bag For Pain Relief Cold Therapy | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798031765.1834764,
+     "id": "1515710844962488",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798031765.1834764,
+     "id": "zBkVy_qkVx0",
+     "dry": false
+    }
+   },
+   "created": 1798031739.9808195,
+   "after": 0,
+   "handle": "2bcdd6e4-cbdf-407b-a5ab-2ee6b21a00b9",
+   "product_url": "https://www.vinzapstore.in/product/2bcdd6e4-cbdf-407b-a5ab-2ee6b21a00b9",
+   "file": "95f6ba2d.mp4",
+   "thumb": "95f6ba2d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1663505891413009"
+    }
+   }
   }
  ],
- "last_post": 1798029055.8208084,
+ "last_post": 1798031765.1834764,
  "log": [
-  "20:31:10 READY 75b71c0e Glass Bowl Set With Lids Versatile Kitchen | Home Decor Ideas (auto-approved)",
-  "20:31:15 POSTED facebook@Vinzap-Finds 75b71c0e: 1761676192277264",
-  "20:31:24 STORY POSTED facebook@Vinzap-Finds 75b71c0e",
-  "21:00:40 READY 27e2d0a4 Multifunctional Cleaning Brush For Bottles (auto-approved)",
   "21:00:44 POSTED facebook@Vinzap-Finds 27e2d0a4: 1428352113685678_122127103185501659",
   "21:00:47 POSTED facebook@Vijayendra-Singh 27e2d0a4: 1317760538089559_122142660375480728",
   "21:31:09 READY 7df4b3c0 Mobile Pouch Universal Fit With Seal | Kitchen Organization (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:32:01 STORY POSTED facebook@Vinzap-Finds 71db083a",
   "18:00:55 READY ce420307 Golden Cartoon Spoon Set Tableware (auto-approved)",
   "18:00:59 POSTED facebook@Vinzap-Finds ce420307: 1428352113685678_122127793749501659",
-  "18:01:02 POSTED facebook@Vijayendra-Singh ce420307: 1317760538089559_122143814127480728"
+  "18:01:02 POSTED facebook@Vijayendra-Singh ce420307: 1317760538089559_122143814127480728",
+  "18:46:05 READY 95f6ba2d Ice Bag For Pain Relief Cold Therapy | Home Decor (auto-approved)",
+  "18:46:11 POSTED facebook@Vinzap-Finds 95f6ba2d: 1515710844962488",
+  "18:46:19 POSTED youtube 95f6ba2d: zBkVy_qkVx0",
+  "18:46:27 STORY POSTED facebook@Vinzap-Finds 95f6ba2d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798029055.8208084,
+  "facebook@Vinzap-Finds": 1798031765.1834764,
   "facebook@Vijayendra-Singh": 1798029055.8208084,
-  "youtube": 1798019654.3266723
+  "youtube": 1798031765.1834764
  },
- "n": 1356
+ "n": 1357
 }
