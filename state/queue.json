@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "eabb077d",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Buy Crocs Inspired Tote Bag Spacious",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1026,
-    "was": 3078,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Buy Crocs Inspired Tote Bag Spacious | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Buy Crocs Inspired Tote Bag Spacious"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBuy Crocs Inspired Tote Bag Spacious\n✔ Cash on Delivery available\n\nOnly ₹1026 (was ₹3078). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
-   "title": "Buy Crocs Inspired Tote Bag Spacious",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797687058.4738986,
-     "id": "1428352113685678_122126893791501659",
-     "dry": false
-    }
-   },
-   "created": 1797687056.0821464,
-   "after": 0,
-   "handle": "ddc92a03-4b1a-450e-a279-649e6d773401",
-   "product_url": "https://www.vinzapstore.in/product/ddc92a03-4b1a-450e-a279-649e6d773401",
-   "file": "eabb077d.jpg",
-   "thumb": "eabb077d.jpg"
-  },
-  {
    "id": "b115d99c",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1948091443232961"
     }
    }
+  },
+  {
+   "id": "842d2669",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Crystal Glass Turtle With Plate Tray Set",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 228,
+    "was": 684,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Crystal Glass Turtle With Plate Tray Set | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Crystal Glass Turtle With Plate Tray Set"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nCrystal Glass Turtle With Plate Tray Set\n✔ Cash on Delivery available\n\nOnly ₹228 (was ₹684). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Crystal Glass Turtle With Plate Tray Set",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798018258.8089702,
+     "id": "1428352113685678_122127767505501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798018258.8089702,
+     "id": "1317760538089559_122143718343480728",
+     "dry": false
+    }
+   },
+   "created": 1798018256.0499246,
+   "after": 0,
+   "handle": "84362dbc-0bf1-4d72-9199-22074280fb05",
+   "product_url": "https://www.vinzapstore.in/product/84362dbc-0bf1-4d72-9199-22074280fb05",
+   "file": "842d2669.jpg",
+   "thumb": "842d2669.jpg"
   }
  ],
- "last_post": 1798016475.5295317,
+ "last_post": 1798018258.8089702,
  "log": [
-  "16:31:49 STORY POSTED facebook@Vijayendra-Singh 891b0ab1",
-  "17:00:43 READY 2ad962e4 Round Multi Clip Drying Hanger For Socks (auto-approved)",
-  "17:00:48 POSTED facebook@Vinzap-Finds 2ad962e4: 1428352113685678_122127068043501659",
   "17:30:58 READY b6c71ce7 Handle Claw Hammer Steel Head For Carpentry | Home Decor Ideas (auto-approved)",
   "17:31:03 POSTED facebook@Vinzap-Finds b6c71ce7: 2374667633332357",
   "17:31:11 STORY POSTED facebook@Vinzap-Finds b6c71ce7",
@@ -4640,13 +4643,16 @@
   "14:00:42 POSTED facebook@Vinzap-Finds d414df30: 1428352113685678_122127714495501659",
   "14:31:15 READY 91f322a7 Blanket Storage Bag Large 60X47X33 Cm | Home Decor (auto-approved)",
   "14:31:19 POSTED facebook@Vinzap-Finds 91f322a7: 1944521700262021",
-  "14:31:28 STORY POSTED facebook@Vinzap-Finds 91f322a7"
+  "14:31:28 STORY POSTED facebook@Vinzap-Finds 91f322a7",
+  "15:00:58 READY 842d2669 Crystal Glass Turtle With Plate Tray Set (auto-approved)",
+  "15:01:01 POSTED facebook@Vinzap-Finds 842d2669: 1428352113685678_122127767505501659",
+  "15:01:05 POSTED facebook@Vijayendra-Singh 842d2669: 1317760538089559_122143718343480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798016475.5295317,
-  "facebook@Vijayendra-Singh": 1798012868.4998276,
-  "youtube": 1798009271.0651786
+  "facebook@Vinzap-Finds": 1798018258.8089702,
+  "facebook@Vijayendra-Singh": 1798018258.8089702,
+  "youtube": 1798008851.0651786
  },
- "n": 1349
+ "n": 1350
 }
