@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "c2567487",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Flushing Toilet Cleaner Long Lasting",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 122,
-    "was": 366,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Flushing Toilet Cleaner Long Lasting | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Flushing Toilet Cleaner Long Lasting"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nFlushing Toilet Cleaner Long Lasting\n✔ Cash on Delivery available\n\nOnly ₹122 (was ₹366). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #homeessentials #kitchengadgets",
-   "title": "Flushing Toilet Cleaner Long Lasting | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797753668.9771023,
-     "id": "4738532629727235",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797753668.9771023,
-     "id": "1919298576154845",
-     "dry": false
-    }
-   },
-   "created": 1797753645.1079528,
-   "after": 0,
-   "handle": "fa44d0c9-4463-4f67-b285-8912327cfb46",
-   "product_url": "https://www.vinzapstore.in/product/fa44d0c9-4463-4f67-b285-8912327cfb46",
-   "file": "c2567487.mp4",
-   "thumb": "c2567487_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1192837906532578"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1482978890651010"
-    }
-   }
-  },
-  {
    "id": "a1fe53d4",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/a911e48d-070c-405f-ae55-674a24adb341",
    "file": "26434710.jpg",
    "thumb": "26434710.jpg"
+  },
+  {
+   "id": "aef6b4cf",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Dumpling Gujiya Maker Easy To Use",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 106,
+    "was": 318,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Dumpling Gujiya Maker Easy To Use | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Dumpling Gujiya Maker Easy To Use"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nDumpling Gujiya Maker Easy To Use\n✔ Cash on Delivery available\n\nOnly ₹106 (was ₹318). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
+   "title": "Dumpling Gujiya Maker Easy To Use | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798038953.0944927,
+     "id": "4563603817213754",
+     "dry": false
+    }
+   },
+   "created": 1798038934.3592844,
+   "after": 0,
+   "handle": "ae4c91a8-1812-466c-a0a6-36424f2d8ea9",
+   "product_url": "https://www.vinzapstore.in/product/ae4c91a8-1812-466c-a0a6-36424f2d8ea9",
+   "file": "aef6b4cf.mp4",
+   "thumb": "aef6b4cf_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "3769135639904949"
+    }
+   }
   }
  ],
- "last_post": 1798037142.8946478,
+ "last_post": 1798038953.0944927,
  "log": [
-  "22:31:34 POSTED facebook@Vinzap-Finds 939e3722: 1174318368570940",
-  "22:31:39 POSTED facebook@Vijayendra-Singh 939e3722: 1920189766081917",
-  "22:31:48 STORY POSTED facebook@Vinzap-Finds 939e3722",
   "22:31:56 STORY POSTED facebook@Vijayendra-Singh 939e3722",
   "12:00:56 READY 3db3315e Toilet Bowl Cleaning Block Dual Colour (auto-approved)",
   "12:01:00 POSTED facebook@Vinzap-Finds 3db3315e: 1428352113685678_122127272355501659",
@@ -4640,13 +4627,16 @@
   "19:46:18 STORY POSTED facebook@Vinzap-Finds c30c2e03",
   "19:46:27 STORY POSTED facebook@Vijayendra-Singh c30c2e03",
   "20:15:42 READY 26434710 Wrench Keychain Metal Spanner Key Ring (auto-approved)",
-  "20:15:46 POSTED facebook@Vinzap-Finds 26434710: 1428352113685678_122127817269501659"
+  "20:15:46 POSTED facebook@Vinzap-Finds 26434710: 1428352113685678_122127817269501659",
+  "20:45:53 READY aef6b4cf Dumpling Gujiya Maker Easy To Use | Cooking (auto-approved)",
+  "20:45:57 POSTED facebook@Vinzap-Finds aef6b4cf: 4563603817213754",
+  "20:46:05 STORY POSTED facebook@Vinzap-Finds aef6b4cf"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798037142.8946478,
+  "facebook@Vinzap-Finds": 1798038953.0944927,
   "facebook@Vijayendra-Singh": 1798035359.936429,
   "youtube": 1798031842.8258073
  },
- "n": 1360
+ "n": 1361
 }
