@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "c8a9ef79",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Safety Goggles Impact Resistant",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 188,
-    "was": 564,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Safety Goggles Impact Resistant | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Safety Goggles Impact Resistant"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSafety Goggles Impact Resistant\n✔ Cash on Delivery available\n\nOnly ₹188 (was ₹564). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Safety Goggles Impact Resistant | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797750064.2165573,
-     "id": "1488881939274619",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797750064.2165573,
-     "id": "UidK3zfLwI8",
-     "dry": false
-    }
-   },
-   "created": 1797750042.675391,
-   "after": 0,
-   "handle": "5dfce3bc-8092-43fe-9fc7-a1cc184598d9",
-   "product_url": "https://www.vinzapstore.in/product/5dfce3bc-8092-43fe-9fc7-a1cc184598d9",
-   "file": "c8a9ef79.mp4",
-   "thumb": "c8a9ef79_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2392791787792476"
-    }
-   }
-  },
-  {
    "id": "374be0f0",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/069f9f17-171b-4187-8397-ecf18801c632",
    "file": "3bf6bdeb.jpg",
    "thumb": "3bf6bdeb.jpg"
+  },
+  {
+   "id": "c30c2e03",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Long Reach Clothes Hook Rod 86 Cm For Easy",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 96,
+    "was": 288,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Long Reach Clothes Hook Rod 86 Cm For Easy | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Long Reach Clothes Hook Rod 86 Cm For Easy"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nLong Reach Clothes Hook Rod 86 Cm For Easy\n✔ Cash on Delivery available\n\nOnly ₹96 (was ₹288). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
+   "title": "Long Reach Clothes Hook Rod 86 Cm For Easy | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798035359.936429,
+     "id": "2117228672320894",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798035359.936429,
+     "id": "2394185881382305",
+     "dry": false
+    }
+   },
+   "created": 1798035336.446086,
+   "after": 0,
+   "handle": "21de758f-b61f-42fa-954e-2514e459ad36",
+   "product_url": "https://www.vinzapstore.in/product/21de758f-b61f-42fa-954e-2514e459ad36",
+   "file": "c30c2e03.mp4",
+   "thumb": "c30c2e03_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2273611826531807"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1036108666239966"
+    }
+   }
   }
  ],
- "last_post": 1798033550.8101873,
+ "last_post": 1798035359.936429,
  "log": [
-  "21:31:09 READY 7df4b3c0 Mobile Pouch Universal Fit With Seal | Kitchen Organization (auto-approved)",
-  "21:31:14 POSTED facebook@Vinzap-Finds 7df4b3c0: 1625806986252309",
-  "21:31:18 POSTED youtube 7df4b3c0: tGyIsoEsDLc",
-  "21:31:28 STORY POSTED facebook@Vinzap-Finds 7df4b3c0",
-  "22:00:59 READY 243906b9 Toothpick Dispenser Hygienic One At A Time (auto-approved)",
   "22:01:03 POSTED facebook@Vinzap-Finds 243906b9: 1428352113685678_122127117123501659",
   "22:31:28 READY 939e3722 Handheld Sponge Mop Squeeze Cleaner | Trending Shorts (auto-approved)",
   "22:31:34 POSTED facebook@Vinzap-Finds 939e3722: 1174318368570940",
@@ -4636,13 +4635,18 @@
   "18:47:31 POSTED youtube 1ca1bebe: 3knZkMxjkxM",
   "18:47:38 STORY POSTED facebook@Vinzap-Finds 1ca1bebe",
   "19:15:50 READY 3bf6bdeb Grinder 150W For Coffee Spice And Mas (auto-approved)",
-  "19:15:55 POSTED facebook@Vinzap-Finds 3bf6bdeb: 1428352113685678_122127807153501659"
+  "19:15:55 POSTED facebook@Vinzap-Finds 3bf6bdeb: 1428352113685678_122127807153501659",
+  "19:45:59 READY c30c2e03 Long Reach Clothes Hook Rod 86 Cm For Easy | Trending Shorts (auto-approved)",
+  "19:46:04 POSTED facebook@Vinzap-Finds c30c2e03: 2117228672320894",
+  "19:46:09 POSTED facebook@Vijayendra-Singh c30c2e03: 2394185881382305",
+  "19:46:18 STORY POSTED facebook@Vinzap-Finds c30c2e03",
+  "19:46:27 STORY POSTED facebook@Vijayendra-Singh c30c2e03"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798033550.8101873,
-  "facebook@Vijayendra-Singh": 1798029055.8208084,
+  "facebook@Vinzap-Finds": 1798035359.936429,
+  "facebook@Vijayendra-Singh": 1798035359.936429,
   "youtube": 1798031842.8258073
  },
- "n": 1358
+ "n": 1359
 }
