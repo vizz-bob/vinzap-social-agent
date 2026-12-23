@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "b3fca090",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Printed Knot Hairband Comfortable For Women",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 40,
-    "was": 120,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Printed Knot Hairband Comfortable For Women | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Printed Knot Hairband Comfortable For Women"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPrinted Knot Hairband Comfortable For Women\n✔ Cash on Delivery available\n\nOnly ₹40 (was ₹120). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
-   "title": "Printed Knot Hairband Comfortable For Women | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797681682.4107115,
-     "id": "3210087776049504",
-     "dry": false
-    }
-   },
-   "created": 1797681664.562847,
-   "after": 0,
-   "handle": "137257cc-a9fb-4f30-b247-e4bc5dac1038",
-   "product_url": "https://www.vinzapstore.in/product/137257cc-a9fb-4f30-b247-e4bc5dac1038",
-   "file": "b3fca090.mp4",
-   "thumb": "b3fca090_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1844776376854779"
-    }
-   }
-  },
-  {
    "id": "fccd1295",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/a3cd8869-4238-434e-a3b6-26cbde53f8f4",
    "file": "f96c69d1.jpg",
    "thumb": "f96c69d1.jpg"
+  },
+  {
+   "id": "1c65f157",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Chopsticks With Chinese Print Design",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 28,
+    "was": 84,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Chopsticks With Chinese Print Design | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Chopsticks With Chinese Print Design"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nChopsticks With Chinese Print Design\n✔ Cash on Delivery available\n\nOnly ₹28 (was ₹84). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
+   "title": "Chopsticks With Chinese Print Design | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798012868.4998276,
+     "id": "1711403337438855",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798012868.4998276,
+     "id": "1673318870916481",
+     "dry": false
+    }
+   },
+   "created": 1798012844.81634,
+   "after": 0,
+   "handle": "4d0d14aa-6589-4d59-b6e8-6085f70ed31a",
+   "product_url": "https://www.vinzapstore.in/product/4d0d14aa-6589-4d59-b6e8-6085f70ed31a",
+   "file": "1c65f157.mp4",
+   "thumb": "1c65f157_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1923736052392979"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "3024093904627896"
+    }
+   }
   }
  ],
- "last_post": 1798011043.1921353,
+ "last_post": 1798012868.4998276,
  "log": [
-  "15:31:21 READY 0d83c970 Panda Reading Night Light Cute Bedside Lamp | Home Essentials (auto-approved)",
-  "15:31:25 POSTED facebook@Vinzap-Finds 0d83c970: 1475693567514473",
-  "15:31:31 POSTED youtube 0d83c970: 62V4SJFGx8s",
-  "15:31:40 STORY POSTED facebook@Vinzap-Finds 0d83c970",
-  "16:00:41 READY 05c92e6e Crystal Glass Tumbler Set Ribbed Design (auto-approved)",
   "16:00:45 POSTED facebook@Vinzap-Finds 05c92e6e: 1428352113685678_122127059673501659",
   "16:31:25 READY 891b0ab1 Mobile Phone Stand Desk Accessory | Cooking (auto-approved)",
   "16:31:30 POSTED facebook@Vinzap-Finds 891b0ab1: 1014858427914369",
@@ -4642,13 +4647,18 @@
   "12:31:20 POSTED youtube 1a0e266d: u97v0bztp9c",
   "12:31:29 STORY POSTED facebook@Vinzap-Finds 1a0e266d",
   "13:00:43 READY f96c69d1 Cute Cartoon Monster Coin Purse Playful (auto-approved)",
-  "13:00:46 POSTED facebook@Vinzap-Finds f96c69d1: 1428352113685678_122127706977501659"
+  "13:00:46 POSTED facebook@Vinzap-Finds f96c69d1: 1428352113685678_122127706977501659",
+  "13:31:08 READY 1c65f157 Chopsticks With Chinese Print Design | Home Decor Ideas (auto-approved)",
+  "13:31:12 POSTED facebook@Vinzap-Finds 1c65f157: 1711403337438855",
+  "13:31:17 POSTED facebook@Vijayendra-Singh 1c65f157: 1673318870916481",
+  "13:31:24 STORY POSTED facebook@Vinzap-Finds 1c65f157",
+  "13:31:32 STORY POSTED facebook@Vijayendra-Singh 1c65f157"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798011043.1921353,
-  "facebook@Vijayendra-Singh": 1798007439.00001,
+  "facebook@Vinzap-Finds": 1798012868.4998276,
+  "facebook@Vijayendra-Singh": 1798012868.4998276,
   "youtube": 1798009271.0651786
  },
- "n": 1346
+ "n": 1347
 }
