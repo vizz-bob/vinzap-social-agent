@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "cd832a35",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "4 In 1 Bottle Cleaning Brush Hygienic",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 58,
-    "was": 174,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "4 In 1 Bottle Cleaning Brush Hygienic | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "4 In 1 Bottle Cleaning Brush Hygienic"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n4 In 1 Bottle Cleaning Brush Hygienic\n✔ Cash on Delivery available\n\nOnly ₹58 (was ₹174). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #bottle #homeessentials #trendingshorts #kitchenhacks",
-   "title": "4 In 1 Bottle Cleaning Brush Hygienic | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797685268.2319624,
-     "id": "1813756229839681",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797685268.2319624,
-     "id": "vZwwJLdVBJw",
-     "dry": false
-    }
-   },
-   "created": 1797685243.4664857,
-   "after": 0,
-   "handle": "daf1eef2-efa9-4db4-a25f-9b94cc63bdea",
-   "product_url": "https://www.vinzapstore.in/product/daf1eef2-efa9-4db4-a25f-9b94cc63bdea",
-   "file": "cd832a35.mp4",
-   "thumb": "cd832a35_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1635970017857607"
-    }
-   }
-  },
-  {
    "id": "eabb077d",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/c5b8fbeb-a0e9-44a4-b2f2-667165bc6eb8",
    "file": "d414df30.jpg",
    "thumb": "d414df30.jpg"
+  },
+  {
+   "id": "91f322a7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Blanket Storage Bag Large 60X47X33 Cm",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 438,
+    "was": 1314,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Blanket Storage Bag Large 60X47X33 Cm | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Blanket Storage Bag Large 60X47X33 Cm"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBlanket Storage Bag Large 60X47X33 Cm\n✔ Cash on Delivery available\n\nOnly ₹438 (was ₹1314). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homedecor #homedecorideas",
+   "title": "Blanket Storage Bag Large 60X47X33 Cm | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798016475.5295317,
+     "id": "1944521700262021",
+     "dry": false
+    }
+   },
+   "created": 1798016453.9330134,
+   "after": 0,
+   "handle": "b1a67395-9d8e-4946-b94c-b11f94c00215",
+   "product_url": "https://www.vinzapstore.in/product/b1a67395-9d8e-4946-b94c-b11f94c00215",
+   "file": "91f322a7.mp4",
+   "thumb": "91f322a7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1948091443232961"
+    }
+   }
   }
  ],
- "last_post": 1798014639.1981134,
+ "last_post": 1798016475.5295317,
  "log": [
-  "16:31:30 POSTED facebook@Vinzap-Finds 891b0ab1: 1014858427914369",
-  "16:31:35 POSTED facebook@Vijayendra-Singh 891b0ab1: 1720815586370664",
-  "16:31:41 STORY POSTED facebook@Vinzap-Finds 891b0ab1",
   "16:31:49 STORY POSTED facebook@Vijayendra-Singh 891b0ab1",
   "17:00:43 READY 2ad962e4 Round Multi Clip Drying Hanger For Socks (auto-approved)",
   "17:00:48 POSTED facebook@Vinzap-Finds 2ad962e4: 1428352113685678_122127068043501659",
@@ -4646,13 +4637,16 @@
   "13:31:24 STORY POSTED facebook@Vinzap-Finds 1c65f157",
   "13:31:32 STORY POSTED facebook@Vijayendra-Singh 1c65f157",
   "14:00:39 READY d414df30 Elastic Hairband Set Gentle Grip Vibrant (auto-approved)",
-  "14:00:42 POSTED facebook@Vinzap-Finds d414df30: 1428352113685678_122127714495501659"
+  "14:00:42 POSTED facebook@Vinzap-Finds d414df30: 1428352113685678_122127714495501659",
+  "14:31:15 READY 91f322a7 Blanket Storage Bag Large 60X47X33 Cm | Home Decor (auto-approved)",
+  "14:31:19 POSTED facebook@Vinzap-Finds 91f322a7: 1944521700262021",
+  "14:31:28 STORY POSTED facebook@Vinzap-Finds 91f322a7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798014639.1981134,
+  "facebook@Vinzap-Finds": 1798016475.5295317,
   "facebook@Vijayendra-Singh": 1798012868.4998276,
   "youtube": 1798009271.0651786
  },
- "n": 1348
+ "n": 1349
 }
