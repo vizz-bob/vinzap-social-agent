@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "fccd1295",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Digital Mantra Jaap Counter Lcd Beads",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 246,
-    "was": 738,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Digital Mantra Jaap Counter Lcd Beads | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Digital Mantra Jaap Counter Lcd Beads"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nDigital Mantra Jaap Counter Lcd Beads\n✔ Cash on Delivery available\n\nOnly ₹246 (was ₹738). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "Digital Mantra Jaap Counter Lcd Beads",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797683440.862263,
-     "id": "1428352113685678_122126880513501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797683440.862263,
-     "id": "1317760538089559_122142321003480728",
-     "dry": false
-    }
-   },
-   "created": 1797683438.593933,
-   "after": 0,
-   "handle": "3b5b9392-6cb4-48fe-a8fa-c67257e4ea35",
-   "product_url": "https://www.vinzapstore.in/product/3b5b9392-6cb4-48fe-a8fa-c67257e4ea35",
-   "file": "fccd1295.jpg",
-   "thumb": "fccd1295.jpg"
-  },
-  {
    "id": "cd832a35",
    "status": "scheduled",
    "kind": "reel",
@@ -4449,12 +4395,58 @@
      "id": "3024093904627896"
     }
    }
+  },
+  {
+   "id": "d414df30",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Elastic Hairband Set Gentle Grip Vibrant",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 84,
+    "was": 252,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Elastic Hairband Set Gentle Grip Vibrant | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Elastic Hairband Set Gentle Grip Vibrant"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElastic Hairband Set Gentle Grip Vibrant\n✔ Cash on Delivery available\n\nOnly ₹84 (was ₹252). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Elastic Hairband Set Gentle Grip Vibrant",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798014639.1981134,
+     "id": "1428352113685678_122127714495501659",
+     "dry": false
+    }
+   },
+   "created": 1798014636.3504548,
+   "after": 0,
+   "handle": "c5b8fbeb-a0e9-44a4-b2f2-667165bc6eb8",
+   "product_url": "https://www.vinzapstore.in/product/c5b8fbeb-a0e9-44a4-b2f2-667165bc6eb8",
+   "file": "d414df30.jpg",
+   "thumb": "d414df30.jpg"
   }
  ],
- "last_post": 1798012868.4998276,
+ "last_post": 1798014639.1981134,
  "log": [
-  "16:00:45 POSTED facebook@Vinzap-Finds 05c92e6e: 1428352113685678_122127059673501659",
-  "16:31:25 READY 891b0ab1 Mobile Phone Stand Desk Accessory | Cooking (auto-approved)",
   "16:31:30 POSTED facebook@Vinzap-Finds 891b0ab1: 1014858427914369",
   "16:31:35 POSTED facebook@Vijayendra-Singh 891b0ab1: 1720815586370664",
   "16:31:41 STORY POSTED facebook@Vinzap-Finds 891b0ab1",
@@ -4652,13 +4644,15 @@
   "13:31:12 POSTED facebook@Vinzap-Finds 1c65f157: 1711403337438855",
   "13:31:17 POSTED facebook@Vijayendra-Singh 1c65f157: 1673318870916481",
   "13:31:24 STORY POSTED facebook@Vinzap-Finds 1c65f157",
-  "13:31:32 STORY POSTED facebook@Vijayendra-Singh 1c65f157"
+  "13:31:32 STORY POSTED facebook@Vijayendra-Singh 1c65f157",
+  "14:00:39 READY d414df30 Elastic Hairband Set Gentle Grip Vibrant (auto-approved)",
+  "14:00:42 POSTED facebook@Vinzap-Finds d414df30: 1428352113685678_122127714495501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798012868.4998276,
+  "facebook@Vinzap-Finds": 1798014639.1981134,
   "facebook@Vijayendra-Singh": 1798012868.4998276,
   "youtube": 1798009271.0651786
  },
- "n": 1347
+ "n": 1348
 }
