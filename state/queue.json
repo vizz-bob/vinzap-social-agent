@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "f375e43a",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Juicing Cup Blender For Smoothies Shakes",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1170,
-    "was": 3510,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Juicing Cup Blender For Smoothies Shakes | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Juicing Cup Blender For Smoothies Shakes"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nJuicing Cup Blender For Smoothies Shakes\n✔ Cash on Delivery available\n\nOnly ₹1170 (was ₹3510). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Juicing Cup Blender For Smoothies Shakes | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797757256.5835786,
-     "id": "1199909905744718",
-     "dry": false
-    }
-   },
-   "created": 1797757240.0255404,
-   "after": 0,
-   "handle": "afc7be94-ec3e-49ee-aa7b-f8f7f7d7567d",
-   "product_url": "https://www.vinzapstore.in/product/afc7be94-ec3e-49ee-aa7b-f8f7f7d7567d",
-   "file": "f375e43a.mp4",
-   "thumb": "f375e43a_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1879779289930845"
-    }
-   }
-  },
-  {
    "id": "03afad0c",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/d08ac44d-f671-4e6f-b5a6-b196a0ae5cdf",
    "file": "2c45e68d.jpg",
    "thumb": "2c45e68d.jpg"
+  },
+  {
+   "id": "ee33f478",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Manual Neck Shoulder Roller Massager",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 170,
+    "was": 510,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Manual Neck Shoulder Roller Massager | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Manual Neck Shoulder Roller Massager"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nManual Neck Shoulder Roller Massager\n✔ Cash on Delivery available\n\nOnly ₹170 (was ₹510). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Manual Neck Shoulder Roller Massager | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798042562.0631752,
+     "id": "1119427141112217",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798042562.0631752,
+     "id": "9H8cJed0iO8",
+     "dry": false
+    }
+   },
+   "created": 1798042537.0558383,
+   "after": 0,
+   "handle": "976b74d5-83fe-4470-9039-30b8edfecc6e",
+   "product_url": "https://www.vinzapstore.in/product/976b74d5-83fe-4470-9039-30b8edfecc6e",
+   "file": "ee33f478.mp4",
+   "thumb": "ee33f478_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1827512725147526"
+    }
+   }
   }
  ],
- "last_post": 1798040824.981288,
+ "last_post": 1798042562.0631752,
  "log": [
-  "12:01:03 POSTED facebook@Vijayendra-Singh 3db3315e: 1317760538089559_122142862131480728",
-  "12:30:56 READY 7196511e Big Garden Lantern Pathway Stake Light | Trending Shorts (auto-approved)",
-  "12:30:59 POSTED facebook@Vinzap-Finds 7196511e: 1783001692798307",
-  "12:31:04 POSTED youtube 7196511e: Ps-mpqfXT_c",
   "12:31:11 STORY POSTED facebook@Vinzap-Finds 7196511e",
   "13:00:40 READY fb440cc8 Vacuum Insulated Water Bottle Steel (auto-approved)",
   "13:00:45 POSTED facebook@Vinzap-Finds fb440cc8: 1428352113685678_122127281259501659",
@@ -4636,13 +4638,17 @@
   "20:46:05 STORY POSTED facebook@Vinzap-Finds aef6b4cf",
   "21:17:04 READY 2c45e68d Golden Christmas Tree Tealight Candles (auto-approved)",
   "21:17:08 POSTED facebook@Vinzap-Finds 2c45e68d: 1428352113685678_122127831921501659",
-  "21:17:12 POSTED facebook@Vijayendra-Singh 2c45e68d: 1317760538089559_122143898325480728"
+  "21:17:12 POSTED facebook@Vijayendra-Singh 2c45e68d: 1317760538089559_122143898325480728",
+  "21:46:02 READY ee33f478 Manual Neck Shoulder Roller Massager | Kitchen Organization (auto-approved)",
+  "21:46:06 POSTED facebook@Vinzap-Finds ee33f478: 1119427141112217",
+  "21:46:11 POSTED youtube ee33f478: 9H8cJed0iO8",
+  "21:46:20 STORY POSTED facebook@Vinzap-Finds ee33f478"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798040824.981288,
+  "facebook@Vinzap-Finds": 1798042562.0631752,
   "facebook@Vijayendra-Singh": 1798040824.981288,
-  "youtube": 1798031422.8258073
+  "youtube": 1798042562.0631752
  },
- "n": 1362
+ "n": 1363
 }
