@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "8db0e23b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Chenille Hanging Hand Towel",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 228,
-    "was": 684,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Microfiber Chenille Hanging Hand Towel | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Chenille Hanging Hand Towel"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Chenille Hanging Hand Towel\n✔ Cash on Delivery available\n\nOnly ₹228 (was ₹684). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #bathroomaccessories #homeessentials",
-   "title": "Microfiber Chenille Hanging Hand Towel | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797771677.9308622,
-     "id": "1686077633563567",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797771677.9308622,
-     "id": "v4ijGHppGWQ",
-     "dry": false
-    }
-   },
-   "created": 1797771652.850159,
-   "after": 0,
-   "handle": "948e0423-6c44-4cf9-9360-c5f36018f20c",
-   "product_url": "https://www.vinzapstore.in/product/948e0423-6c44-4cf9-9360-c5f36018f20c",
-   "file": "8db0e23b.mp4",
-   "thumb": "8db0e23b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1851348629148317"
-    }
-   }
-  },
-  {
    "id": "ac1a4f93",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/04f75cbe-2dd6-4b02-9b49-731e90751c65",
    "file": "fa8c7141.jpg",
    "thumb": "fa8c7141.jpg"
+  },
+  {
+   "id": "3b024bc5",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Rubber Gloves For Household Tasks",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 90,
+    "was": 270,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Rubber Gloves For Household Tasks | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Rubber Gloves For Household Tasks"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRubber Gloves For Household Tasks\n✔ Cash on Delivery available\n\nOnly ₹90 (was ₹270). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Rubber Gloves For Household Tasks | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798102873.008518,
+     "id": "1545056601014980",
+     "dry": false
+    }
+   },
+   "created": 1798102848.2914815,
+   "after": 0,
+   "handle": "dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
+   "product_url": "https://www.vinzapstore.in/product/dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
+   "file": "3b024bc5.mp4",
+   "thumb": "3b024bc5_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1312047407791582"
+    }
+   }
   }
  ],
- "last_post": 1798101081.014822,
+ "last_post": 1798102873.008518,
  "log": [
-  "16:31:10 POSTED facebook@Vinzap-Finds 32455b7c: 1672406187705929",
-  "16:31:14 POSTED facebook@Vijayendra-Singh 32455b7c: 1150881224480852",
-  "16:31:22 STORY POSTED facebook@Vinzap-Finds 32455b7c",
   "16:31:30 STORY POSTED facebook@Vijayendra-Singh 32455b7c",
   "17:00:46 READY 13a1693e Self Adhesive Wall Hook For Easy Home (auto-approved)",
   "17:00:50 POSTED facebook@Vinzap-Finds 13a1693e: 1428352113685678_122127344199501659",
@@ -4646,13 +4637,16 @@
   "13:31:48 STORY POSTED facebook@Vinzap-Finds 05fc6926",
   "13:31:55 STORY POSTED facebook@Vijayendra-Singh 05fc6926",
   "14:01:21 READY fa8c7141 Large Carry Hand Bag Spacious Design (auto-approved)",
-  "14:01:25 POSTED facebook@Vinzap-Finds fa8c7141: 1428352113685678_122128004211501659"
+  "14:01:25 POSTED facebook@Vinzap-Finds fa8c7141: 1428352113685678_122128004211501659",
+  "14:31:12 READY 3b024bc5 Rubber Gloves For Household Tasks | Cooking (auto-approved)",
+  "14:31:18 POSTED facebook@Vinzap-Finds 3b024bc5: 1545056601014980",
+  "14:31:25 STORY POSTED facebook@Vinzap-Finds 3b024bc5"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798101081.014822,
+  "facebook@Vinzap-Finds": 1798102873.008518,
   "facebook@Vijayendra-Singh": 1798099291.7513108,
   "youtube": 1798095692.9650357
  },
- "n": 1370
+ "n": 1371
 }
