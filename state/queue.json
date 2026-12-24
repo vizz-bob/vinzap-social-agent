@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "75b71c0e",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Glass Bowl Set With Lids Versatile Kitchen",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 302,
-    "was": 906,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Glass Bowl Set With Lids Versatile Kitchen | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Glass Bowl Set With Lids Versatile Kitchen"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGlass Bowl Set With Lids Versatile Kitchen\n✔ Cash on Delivery available\n\nOnly ₹302 (was ₹906). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homedecorideas #trendingshorts",
-   "title": "Glass Bowl Set With Lids Versatile Kitchen | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797778870.827456,
-     "id": "1761676192277264",
-     "dry": false
-    }
-   },
-   "created": 1797778850.3565388,
-   "after": 0,
-   "handle": "64c8ea24-c30b-4dbc-abd0-d7ce97520843",
-   "product_url": "https://www.vinzapstore.in/product/64c8ea24-c30b-4dbc-abd0-d7ce97520843",
-   "file": "75b71c0e.mp4",
-   "thumb": "75b71c0e_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1231270239571589"
-    }
-   }
-  },
-  {
    "id": "27e2d0a4",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/4a345182-4d95-4bbb-aba9-79c1481d27ec",
    "file": "8e385584.jpg",
    "thumb": "8e385584.jpg"
+  },
+  {
+   "id": "6c10c55b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Ice Cube Tray With Lid For Easy",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 104,
+    "was": 312,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Plastic Ice Cube Tray With Lid For Easy | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Ice Cube Tray With Lid For Easy"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPlastic Ice Cube Tray With Lid For Easy\n✔ Cash on Delivery available\n\nOnly ₹104 (was ₹312). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "Plastic Ice Cube Tray With Lid For Easy | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798110058.7217245,
+     "id": "1176228635161777",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798110058.7217245,
+     "id": "1494726005321005",
+     "dry": false
+    }
+   },
+   "created": 1798110044.0383413,
+   "after": 0,
+   "handle": "471ee2a9-ae2e-4d93-a0a3-42799c0548d2",
+   "product_url": "https://www.vinzapstore.in/product/471ee2a9-ae2e-4d93-a0a3-42799c0548d2",
+   "file": "6c10c55b.mp4",
+   "thumb": "6c10c55b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2446408542780036"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1469444252019433"
+    }
+   }
   }
  ],
- "last_post": 1798108251.947705,
+ "last_post": 1798110058.7217245,
  "log": [
-  "18:31:10 READY 40158c57 Tadka Pan Ideal For Indian Cooking Tempering | Kitchen Organization (auto-approved)",
-  "18:31:14 POSTED facebook@Vinzap-Finds 40158c57: 930866056716492",
-  "18:31:22 POSTED youtube 40158c57: MxrrI2XdEdo",
-  "18:31:30 STORY POSTED facebook@Vinzap-Finds 40158c57",
-  "19:00:51 READY 607c695d Disposable Hotel Slippers Hygienic Single (auto-approved)",
   "19:00:56 POSTED facebook@Vinzap-Finds 607c695d: 1428352113685678_122127362037501659",
   "19:31:15 READY bc2cedf2 Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks (auto-approved)",
   "19:31:20 POSTED facebook@Vinzap-Finds bc2cedf2: 1480613226914140",
@@ -4642,13 +4647,18 @@
   "15:31:03 POSTED youtube 998ae4b2: G_smtV1rCTk",
   "15:31:12 STORY POSTED facebook@Vinzap-Finds 998ae4b2",
   "16:00:51 READY 8e385584 Storage Bucket Water Container Dustbin (auto-approved)",
-  "16:00:54 POSTED facebook@Vinzap-Finds 8e385584: 1428352113685678_122128019931501659"
+  "16:00:54 POSTED facebook@Vinzap-Finds 8e385584: 1428352113685678_122128019931501659",
+  "16:30:58 READY 6c10c55b Plastic Ice Cube Tray With Lid For Easy | Kitchen Hacks (auto-approved)",
+  "16:31:02 POSTED facebook@Vinzap-Finds 6c10c55b: 1176228635161777",
+  "16:31:06 POSTED facebook@Vijayendra-Singh 6c10c55b: 1494726005321005",
+  "16:31:14 STORY POSTED facebook@Vinzap-Finds 6c10c55b",
+  "16:31:21 STORY POSTED facebook@Vijayendra-Singh 6c10c55b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798108251.947705,
-  "facebook@Vijayendra-Singh": 1798104645.6768684,
+  "facebook@Vinzap-Finds": 1798110058.7217245,
+  "facebook@Vijayendra-Singh": 1798110058.7217245,
   "youtube": 1798106455.4481566
  },
- "n": 1374
+ "n": 1375
 }
