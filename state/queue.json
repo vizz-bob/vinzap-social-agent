@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "72c15934",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Egg Whisk Hand Push Rotary Blender 27 Cm",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 96,
-    "was": 288,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Egg Whisk Hand Push Rotary Blender 27 Cm"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nEgg Whisk Hand Push Rotary Blender 27 Cm\n✔ Cash on Delivery available\n\nOnly ₹96 (was ₹288). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Egg Whisk Hand Push Rotary Blender 27 Cm | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797840077.8140166,
-     "id": "1864004388181422",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797840077.8140166,
-     "id": "1531735965488505",
-     "dry": false
-    }
-   },
-   "created": 1797840059.0078533,
-   "after": 0,
-   "handle": "3a01443c-723e-40a4-8459-e4b418997361",
-   "product_url": "https://www.vinzapstore.in/product/3a01443c-723e-40a4-8459-e4b418997361",
-   "file": "72c15934.mp4",
-   "thumb": "72c15934_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2054824965192326"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "4612107695743776"
-    }
-   }
-  },
-  {
    "id": "5b6b8b6a",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/30f9372e-e9d9-4b14-bada-d0bcf7117438",
    "file": "4148fff5.jpg",
    "thumb": "4148fff5.jpg"
+  },
+  {
+   "id": "582719df",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Student Geometry Ruler Set Accurate 20Cm",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 84,
+    "was": 252,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Student Geometry Ruler Set Accurate 20Cm | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Student Geometry Ruler Set Accurate 20Cm"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nStudent Geometry Ruler Set Accurate 20Cm\n✔ Cash on Delivery available\n\nOnly ₹84 (was ₹252). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Student Geometry Ruler Set Accurate 20Cm | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798125361.7465725,
+     "id": "1173120068753283",
+     "dry": false
+    }
+   },
+   "created": 1798125337.1136405,
+   "after": 0,
+   "handle": "4b92581e-927c-472e-9d6f-97b927649ca7",
+   "product_url": "https://www.vinzapstore.in/product/4b92581e-927c-472e-9d6f-97b927649ca7",
+   "file": "582719df.mp4",
+   "thumb": "582719df_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1522431119984417"
+    }
+   }
   }
  ],
- "last_post": 1798123133.1971884,
+ "last_post": 1798125361.7465725,
  "log": [
-  "22:31:18 POSTED facebook@Vinzap-Finds 70d1e580: 1188006563987229",
-  "22:31:24 POSTED facebook@Vijayendra-Singh 70d1e580: 1478787811088020",
-  "22:31:35 STORY POSTED facebook@Vinzap-Finds 70d1e580",
   "22:31:43 STORY POSTED facebook@Vijayendra-Singh 70d1e580",
   "12:00:44 READY 7fc47851 Kumkum Holder Meenakari Floral Design (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds 7fc47851: 1428352113685678_122127496857501659",
@@ -4640,13 +4627,16 @@
   "19:31:59 STORY POSTED facebook@Vinzap-Finds 40082ed9",
   "19:32:07 STORY POSTED facebook@Vijayendra-Singh 40082ed9",
   "20:08:53 READY 4148fff5 Toilet Cleaner Tablets For Toilet Bowl (auto-approved)",
-  "20:08:58 POSTED facebook@Vinzap-Finds 4148fff5: 1428352113685678_122128058631501659"
+  "20:08:58 POSTED facebook@Vinzap-Finds 4148fff5: 1428352113685678_122128058631501659",
+  "20:46:01 READY 582719df Student Geometry Ruler Set Accurate 20Cm | Home Essentials (auto-approved)",
+  "20:46:07 POSTED facebook@Vinzap-Finds 582719df: 1173120068753283",
+  "20:46:14 STORY POSTED facebook@Vinzap-Finds 582719df"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798123133.1971884,
+  "facebook@Vinzap-Finds": 1798125361.7465725,
   "facebook@Vijayendra-Singh": 1798120905.0208697,
   "youtube": 1798117277.750374
  },
- "n": 1382
+ "n": 1383
 }
