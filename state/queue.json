@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "27e2d0a4",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Multifunctional Cleaning Brush For Bottles",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 182,
-    "was": 546,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Multifunctional Cleaning Brush For Bottles | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Multifunctional Cleaning Brush For Bottles"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMultifunctional Cleaning Brush For Bottles\n✔ Cash on Delivery available\n\nOnly ₹182 (was ₹546). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #bottle #homeessentials #homedecor #homedecorideas",
-   "title": "Multifunctional Cleaning Brush For Bottles",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797780640.6298282,
-     "id": "1428352113685678_122127103185501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797780640.6298282,
-     "id": "1317760538089559_122142660375480728",
-     "dry": false
-    }
-   },
-   "created": 1797780637.8492782,
-   "after": 0,
-   "handle": "aa23efd9-7227-450e-85cb-7c0b6b55e35e",
-   "product_url": "https://www.vinzapstore.in/product/aa23efd9-7227-450e-85cb-7c0b6b55e35e",
-   "file": "27e2d0a4.jpg",
-   "thumb": "27e2d0a4.jpg"
-  },
-  {
    "id": "7df4b3c0",
    "status": "scheduled",
    "kind": "reel",
@@ -4449,12 +4395,58 @@
      "id": "1469444252019433"
     }
    }
+  },
+  {
+   "id": "f4beddd4",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fruit Print Hanging Hand Towel Set",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1200,
+    "was": 3600,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Fruit Print Hanging Hand Towel Set | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fruit Print Hanging Hand Towel Set"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFruit Print Hanging Hand Towel Set\n✔ Cash on Delivery available\n\nOnly ₹1200 (was ₹3600). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #kitchenhacks #homeessentials",
+   "title": "Fruit Print Hanging Hand Towel Set",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798111845.6477108,
+     "id": "1428352113685678_122128028979501659",
+     "dry": false
+    }
+   },
+   "created": 1798111842.9778783,
+   "after": 0,
+   "handle": "68802ebd-227b-44b7-8337-80242ea8db4e",
+   "product_url": "https://www.vinzapstore.in/product/68802ebd-227b-44b7-8337-80242ea8db4e",
+   "file": "f4beddd4.jpg",
+   "thumb": "f4beddd4.jpg"
   }
  ],
- "last_post": 1798110058.7217245,
+ "last_post": 1798111845.6477108,
  "log": [
-  "19:00:56 POSTED facebook@Vinzap-Finds 607c695d: 1428352113685678_122127362037501659",
-  "19:31:15 READY bc2cedf2 Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks (auto-approved)",
   "19:31:20 POSTED facebook@Vinzap-Finds bc2cedf2: 1480613226914140",
   "19:31:23 POSTED facebook@Vijayendra-Singh bc2cedf2: 1541607084562272",
   "19:31:31 STORY POSTED facebook@Vinzap-Finds bc2cedf2",
@@ -4652,13 +4644,15 @@
   "16:31:02 POSTED facebook@Vinzap-Finds 6c10c55b: 1176228635161777",
   "16:31:06 POSTED facebook@Vijayendra-Singh 6c10c55b: 1494726005321005",
   "16:31:14 STORY POSTED facebook@Vinzap-Finds 6c10c55b",
-  "16:31:21 STORY POSTED facebook@Vijayendra-Singh 6c10c55b"
+  "16:31:21 STORY POSTED facebook@Vijayendra-Singh 6c10c55b",
+  "17:00:45 READY f4beddd4 Fruit Print Hanging Hand Towel Set (auto-approved)",
+  "17:00:49 POSTED facebook@Vinzap-Finds f4beddd4: 1428352113685678_122128028979501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798110058.7217245,
+  "facebook@Vinzap-Finds": 1798111845.6477108,
   "facebook@Vijayendra-Singh": 1798110058.7217245,
   "youtube": 1798106455.4481566
  },
- "n": 1375
+ "n": 1376
 }
