@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "7196511e",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Big Garden Lantern Pathway Stake Light",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1232,
-    "was": 3696,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Big Garden Lantern Pathway Stake Light | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Big Garden Lantern Pathway Stake Light"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBig Garden Lantern Pathway Stake Light\n✔ Cash on Delivery available\n\nOnly ₹1232 (was ₹3696). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
-   "title": "Big Garden Lantern Pathway Stake Light | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797836456.463503,
-     "id": "1783001692798307",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797836456.463503,
-     "id": "Ps-mpqfXT_c",
-     "dry": false
-    }
-   },
-   "created": 1797836440.5019078,
-   "after": 0,
-   "handle": "8b86ce55-ba98-478e-b499-9ef8562eaf49",
-   "product_url": "https://www.vinzapstore.in/product/8b86ce55-ba98-478e-b499-9ef8562eaf49",
-   "file": "7196511e.mp4",
-   "thumb": "7196511e_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "4641317749443135"
-    }
-   }
-  },
-  {
    "id": "fb440cc8",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/4a72a339-adc8-4a26-8ef8-5e29140a97cd",
    "file": "f5a64c8a.jpg",
    "thumb": "f5a64c8a.jpg"
+  },
+  {
+   "id": "40082ed9",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Medium Two Wheeler Cover 152X70 Cm Dust",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 608,
+    "was": 1824,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Medium Two Wheeler Cover 152X70 Cm Dust | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Medium Two Wheeler Cover 152X70 Cm Dust"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMedium Two Wheeler Cover 152X70 Cm Dust\n✔ Cash on Delivery available\n\nOnly ₹608 (was ₹1824). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Medium Two Wheeler Cover 152X70 Cm Dust | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798120905.0208697,
+     "id": "1180060964500199",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798120905.0208697,
+     "id": "4748940612004333",
+     "dry": false
+    }
+   },
+   "created": 1798120879.1398363,
+   "after": 0,
+   "handle": "35190ff3-a967-4f18-86ae-ad35a3f8b156",
+   "product_url": "https://www.vinzapstore.in/product/35190ff3-a967-4f18-86ae-ad35a3f8b156",
+   "file": "40082ed9.mp4",
+   "thumb": "40082ed9_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2046870475985258"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1485530433778826"
+    }
+   }
   }
  ],
- "last_post": 1798119045.0224655,
+ "last_post": 1798120905.0208697,
  "log": [
-  "21:31:10 READY 0db1e97c Microfiber Chenille Wash Glove For Mirror | Cooking (auto-approved)",
-  "21:31:16 POSTED facebook@Vinzap-Finds 0db1e97c: 1702973634796789",
-  "21:31:21 POSTED youtube 0db1e97c: 34xoSJnSmEg",
-  "21:31:31 STORY POSTED facebook@Vinzap-Finds 0db1e97c",
-  "22:00:39 READY 1f880eff Gold Wire Cup Brush Metal Cleaning Tool (auto-approved)",
   "22:00:43 POSTED facebook@Vinzap-Finds 1f880eff: 1428352113685678_122127402279501659",
   "22:31:12 READY 70d1e580 Rotating Candy Dish Flower Shape Multi | Home Decor Ideas (auto-approved)",
   "22:31:18 POSTED facebook@Vinzap-Finds 70d1e580: 1188006563987229",
@@ -4636,13 +4635,18 @@
   "18:31:27 POSTED youtube ac8b2d1d: 80RABf4zI1k",
   "18:31:35 STORY POSTED facebook@Vinzap-Finds ac8b2d1d",
   "19:00:45 READY f5a64c8a Heavy Duty Plastic Push Pins Reliable (auto-approved)",
-  "19:00:49 POSTED facebook@Vinzap-Finds f5a64c8a: 1428352113685678_122128046097501659"
+  "19:00:49 POSTED facebook@Vinzap-Finds f5a64c8a: 1428352113685678_122128046097501659",
+  "19:31:45 READY 40082ed9 Medium Two Wheeler Cover 152X70 Cm Dust | Kitchen Gadgets (auto-approved)",
+  "19:31:48 POSTED facebook@Vinzap-Finds 40082ed9: 1180060964500199",
+  "19:31:52 POSTED facebook@Vijayendra-Singh 40082ed9: 4748940612004333",
+  "19:31:59 STORY POSTED facebook@Vinzap-Finds 40082ed9",
+  "19:32:07 STORY POSTED facebook@Vijayendra-Singh 40082ed9"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798119045.0224655,
-  "facebook@Vijayendra-Singh": 1798115448.5956535,
+  "facebook@Vinzap-Finds": 1798120905.0208697,
+  "facebook@Vijayendra-Singh": 1798120905.0208697,
   "youtube": 1798117277.750374
  },
- "n": 1380
+ "n": 1381
 }
