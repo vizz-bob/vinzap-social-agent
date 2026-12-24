@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "ac1a4f93",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Cute Elastic Floral Baby Headband",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 32,
-    "was": 96,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Cute Elastic Floral Baby Headband | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Cute Elastic Floral Baby Headband"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCute Elastic Floral Baby Headband\n✔ Cash on Delivery available\n\nOnly ₹32 (was ₹96). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Cute Elastic Floral Baby Headband",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797773445.578757,
-     "id": "1428352113685678_122127086517501659",
-     "dry": false
-    }
-   },
-   "created": 1797773443.342348,
-   "after": 0,
-   "handle": "c37a0c72-3bcb-46a8-8db3-6b48d5f23bc9",
-   "product_url": "https://www.vinzapstore.in/product/c37a0c72-3bcb-46a8-8db3-6b48d5f23bc9",
-   "file": "ac1a4f93.jpg",
-   "thumb": "ac1a4f93.jpg"
-  },
-  {
    "id": "61a6d9b0",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1312047407791582"
     }
    }
+  },
+  {
+   "id": "3c46ca20",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Toilet Shaped Ashtray Quirky And Fun",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 118,
+    "was": 354,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Toilet Shaped Ashtray Quirky And Fun | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Toilet Shaped Ashtray Quirky And Fun"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nToilet Shaped Ashtray Quirky And Fun\n✔ Cash on Delivery available\n\nOnly ₹118 (was ₹354). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Toilet Shaped Ashtray Quirky And Fun",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798104645.6768684,
+     "id": "1428352113685678_122128010433501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798104645.6768684,
+     "id": "1317760538089559_122144093259480728",
+     "dry": false
+    }
+   },
+   "created": 1798104643.1446364,
+   "after": 0,
+   "handle": "f0957804-5e3c-447a-b402-db17f2fe3dbe",
+   "product_url": "https://www.vinzapstore.in/product/f0957804-5e3c-447a-b402-db17f2fe3dbe",
+   "file": "3c46ca20.jpg",
+   "thumb": "3c46ca20.jpg"
   }
  ],
- "last_post": 1798102873.008518,
+ "last_post": 1798104645.6768684,
  "log": [
-  "16:31:30 STORY POSTED facebook@Vijayendra-Singh 32455b7c",
-  "17:00:46 READY 13a1693e Self Adhesive Wall Hook For Easy Home (auto-approved)",
-  "17:00:50 POSTED facebook@Vinzap-Finds 13a1693e: 1428352113685678_122127344199501659",
   "17:31:15 READY d9adaf12 Self Adhesive Plastic 5 Hook Wall Hanger | Trending Shorts (auto-approved)",
   "17:31:20 POSTED facebook@Vinzap-Finds d9adaf12: 1718338193417109",
   "17:31:29 STORY POSTED facebook@Vinzap-Finds d9adaf12",
@@ -4640,13 +4643,16 @@
   "14:01:25 POSTED facebook@Vinzap-Finds fa8c7141: 1428352113685678_122128004211501659",
   "14:31:12 READY 3b024bc5 Rubber Gloves For Household Tasks | Cooking (auto-approved)",
   "14:31:18 POSTED facebook@Vinzap-Finds 3b024bc5: 1545056601014980",
-  "14:31:25 STORY POSTED facebook@Vinzap-Finds 3b024bc5"
+  "14:31:25 STORY POSTED facebook@Vinzap-Finds 3b024bc5",
+  "15:00:45 READY 3c46ca20 Toilet Shaped Ashtray Quirky And Fun (auto-approved)",
+  "15:00:49 POSTED facebook@Vinzap-Finds 3c46ca20: 1428352113685678_122128010433501659",
+  "15:00:53 POSTED facebook@Vijayendra-Singh 3c46ca20: 1317760538089559_122144093259480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798102873.008518,
-  "facebook@Vijayendra-Singh": 1798099291.7513108,
-  "youtube": 1798095692.9650357
+  "facebook@Vinzap-Finds": 1798104645.6768684,
+  "facebook@Vijayendra-Singh": 1798104645.6768684,
+  "youtube": 1798095272.9650357
  },
- "n": 1371
+ "n": 1372
 }
