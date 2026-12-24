@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "61a6d9b0",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Small Card Holder Wallet Slim Travel",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 60,
-    "was": 180,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Small Card Holder Wallet Slim Travel | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Small Card Holder Wallet Slim Travel"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSmall Card Holder Wallet Slim Travel\n✔ Cash on Delivery available\n\nOnly ₹60 (was ₹180). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Small Card Holder Wallet Slim Travel | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797775294.0599427,
-     "id": "1157686843820672",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797775294.0599427,
-     "id": "30036025989367376",
-     "dry": false
-    }
-   },
-   "created": 1797775274.7414265,
-   "after": 0,
-   "handle": "4079a6c1-6dee-4155-b49a-7e3c853594a7",
-   "product_url": "https://www.vinzapstore.in/product/4079a6c1-6dee-4155-b49a-7e3c853594a7",
-   "file": "61a6d9b0.mp4",
-   "thumb": "61a6d9b0_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2121668575156968"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2189008551749326"
-    }
-   }
-  },
-  {
    "id": "4ecc71dc",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/f0957804-5e3c-447a-b402-db17f2fe3dbe",
    "file": "3c46ca20.jpg",
    "thumb": "3c46ca20.jpg"
+  },
+  {
+   "id": "998ae4b2",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Smiley Face Glass Travel Water Bottle",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 198,
+    "was": 594,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Smiley Face Glass Travel Water Bottle | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Smiley Face Glass Travel Water Bottle"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSmiley Face Glass Travel Water Bottle\n✔ Cash on Delivery available\n\nOnly ₹198 (was ₹594). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #kitchenorganization",
+   "title": "Smiley Face Glass Travel Water Bottle | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798106455.4481566,
+     "id": "1176836675314766",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798106455.4481566,
+     "id": "G_smtV1rCTk",
+     "dry": false
+    }
+   },
+   "created": 1798106440.4914293,
+   "after": 0,
+   "handle": "8ba74968-6fd7-467f-a758-25ecac26a382",
+   "product_url": "https://www.vinzapstore.in/product/8ba74968-6fd7-467f-a758-25ecac26a382",
+   "file": "998ae4b2.mp4",
+   "thumb": "998ae4b2_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1540638127958437"
+    }
+   }
   }
  ],
- "last_post": 1798104645.6768684,
+ "last_post": 1798106455.4481566,
  "log": [
-  "17:31:15 READY d9adaf12 Self Adhesive Plastic 5 Hook Wall Hanger | Trending Shorts (auto-approved)",
-  "17:31:20 POSTED facebook@Vinzap-Finds d9adaf12: 1718338193417109",
-  "17:31:29 STORY POSTED facebook@Vinzap-Finds d9adaf12",
-  "18:00:45 READY c92143a3 Self Adhesive Dustproof Toothbrush Holder (auto-approved)",
   "18:00:49 POSTED facebook@Vinzap-Finds c92143a3: 1428352113685678_122127351975501659",
   "18:00:53 POSTED facebook@Vijayendra-Singh c92143a3: 1317760538089559_122142983439480728",
   "18:31:10 READY 40158c57 Tadka Pan Ideal For Indian Cooking Tempering | Kitchen Organization (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:25 STORY POSTED facebook@Vinzap-Finds 3b024bc5",
   "15:00:45 READY 3c46ca20 Toilet Shaped Ashtray Quirky And Fun (auto-approved)",
   "15:00:49 POSTED facebook@Vinzap-Finds 3c46ca20: 1428352113685678_122128010433501659",
-  "15:00:53 POSTED facebook@Vijayendra-Singh 3c46ca20: 1317760538089559_122144093259480728"
+  "15:00:53 POSTED facebook@Vijayendra-Singh 3c46ca20: 1317760538089559_122144093259480728",
+  "15:30:55 READY 998ae4b2 Smiley Face Glass Travel Water Bottle | Kitchen Gadgets (auto-approved)",
+  "15:30:59 POSTED facebook@Vinzap-Finds 998ae4b2: 1176836675314766",
+  "15:31:03 POSTED youtube 998ae4b2: G_smtV1rCTk",
+  "15:31:12 STORY POSTED facebook@Vinzap-Finds 998ae4b2"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798104645.6768684,
+  "facebook@Vinzap-Finds": 1798106455.4481566,
   "facebook@Vijayendra-Singh": 1798104645.6768684,
-  "youtube": 1798095272.9650357
+  "youtube": 1798106455.4481566
  },
- "n": 1372
+ "n": 1373
 }
