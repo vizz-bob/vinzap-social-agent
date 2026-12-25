@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "13a1693e",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Self Adhesive Wall Hook For Easy Home",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 40,
-    "was": 120,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Self Adhesive Wall Hook For Easy Home | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Self Adhesive Wall Hook For Easy Home"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSelf Adhesive Wall Hook For Easy Home\n✔ Cash on Delivery available\n\nOnly ₹40 (was ₹120). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Self Adhesive Wall Hook For Easy Home",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797852646.2835796,
-     "id": "1428352113685678_122127344199501659",
-     "dry": false
-    }
-   },
-   "created": 1797852643.599108,
-   "after": 0,
-   "handle": "960d4b04-3a4d-4bcb-b53e-f9aa748f42c6",
-   "product_url": "https://www.vinzapstore.in/product/960d4b04-3a4d-4bcb-b53e-f9aa748f42c6",
-   "file": "13a1693e.jpg",
-   "thumb": "13a1693e.jpg"
-  },
-  {
    "id": "d9adaf12",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "1991598348486958"
     }
    }
+  },
+  {
+   "id": "fa0395e5",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Small Rain Shoe Cover Non Slip",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 74,
+    "was": 222,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Small Rain Shoe Cover Non Slip | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Small Rain Shoe Cover Non Slip"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSmall Rain Shoe Cover Non Slip\n✔ Cash on Delivery available\n\nOnly ₹74 (was ₹222). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Small Rain Shoe Cover Non Slip",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798183876.7163973,
+     "id": "1428352113685678_122128190829501659",
+     "dry": false
+    }
+   },
+   "created": 1798183874.5470424,
+   "after": 0,
+   "handle": "f305dc8a-1334-409f-b136-e584d61d33b7",
+   "product_url": "https://www.vinzapstore.in/product/f305dc8a-1334-409f-b136-e584d61d33b7",
+   "file": "fa0395e5.jpg",
+   "thumb": "fa0395e5.jpg"
   }
  ],
- "last_post": 1798182073.3141794,
+ "last_post": 1798183876.7163973,
  "log": [
-  "15:00:49 POSTED facebook@Vinzap-Finds 3602a909: 1428352113685678_122127519921501659",
-  "15:00:53 POSTED facebook@Vijayendra-Singh 3602a909: 1317760538089559_122143312275480728",
   "15:31:23 READY a18e78c9 Electric Toothbrush | Home Decor Ideas (auto-approved)",
   "15:31:28 POSTED facebook@Vinzap-Finds a18e78c9: 1516521947237711",
   "15:31:36 POSTED youtube a18e78c9: CVrIk83XwYU",
@@ -4642,13 +4640,15 @@
   "12:31:13 READY b2bf2f56 Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets (auto-approved)",
   "12:31:17 POSTED facebook@Vinzap-Finds b2bf2f56: 1044664101359104",
   "12:31:20 POSTED youtube b2bf2f56: 5y4Zsv7oh78",
-  "12:31:27 STORY POSTED facebook@Vinzap-Finds b2bf2f56"
+  "12:31:27 STORY POSTED facebook@Vinzap-Finds b2bf2f56",
+  "13:01:16 READY fa0395e5 Small Rain Shoe Cover Non Slip (auto-approved)",
+  "13:01:21 POSTED facebook@Vinzap-Finds fa0395e5: 1428352113685678_122128190829501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798182073.3141794,
+  "facebook@Vinzap-Finds": 1798183876.7163973,
   "facebook@Vijayendra-Singh": 1798180251.2982173,
   "youtube": 1798182073.3141794
  },
- "n": 1389
+ "n": 1390
 }
