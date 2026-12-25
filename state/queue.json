@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "d9adaf12",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Self Adhesive Plastic 5 Hook Wall Hanger",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 144,
-    "was": 432,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Self Adhesive Plastic 5 Hook Wall Hanger | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Self Adhesive Plastic 5 Hook Wall Hanger"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSelf Adhesive Plastic 5 Hook Wall Hanger\n✔ Cash on Delivery available\n\nOnly ₹144 (was ₹432). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #trendingshorts #kitchenhacks",
-   "title": "Self Adhesive Plastic 5 Hook Wall Hanger | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797854475.8869624,
-     "id": "1718338193417109",
-     "dry": false
-    }
-   },
-   "created": 1797854450.7918782,
-   "after": 0,
-   "handle": "777033b2-c4bd-4e65-9e66-f765cae7a626",
-   "product_url": "https://www.vinzapstore.in/product/777033b2-c4bd-4e65-9e66-f765cae7a626",
-   "file": "d9adaf12.mp4",
-   "thumb": "d9adaf12_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1916052182720120"
-    }
-   }
-  },
-  {
    "id": "c92143a3",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/f305dc8a-1334-409f-b136-e584d61d33b7",
    "file": "fa0395e5.jpg",
    "thumb": "fa0395e5.jpg"
+  },
+  {
+   "id": "0bd03524",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Moon Shape Tealight Candle Set Golden",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 912,
+    "was": 2736,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Moon Shape Tealight Candle Set Golden | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Moon Shape Tealight Candle Set Golden"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMoon Shape Tealight Candle Set Golden\n✔ Cash on Delivery available\n\nOnly ₹912 (was ₹2736). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
+   "title": "Moon Shape Tealight Candle Set Golden | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798185664.4918532,
+     "id": "2362705914492630",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798185664.4918532,
+     "id": "1055433423751810",
+     "dry": false
+    }
+   },
+   "created": 1798185644.0180583,
+   "after": 0,
+   "handle": "f287a3b6-166b-46f2-a9b7-e83bfacbad94",
+   "product_url": "https://www.vinzapstore.in/product/f287a3b6-166b-46f2-a9b7-e83bfacbad94",
+   "file": "0bd03524.mp4",
+   "thumb": "0bd03524_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1855048442366496"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "4163123367151180"
+    }
+   }
   }
  ],
- "last_post": 1798183876.7163973,
+ "last_post": 1798185664.4918532,
  "log": [
-  "15:31:23 READY a18e78c9 Electric Toothbrush | Home Decor Ideas (auto-approved)",
-  "15:31:28 POSTED facebook@Vinzap-Finds a18e78c9: 1516521947237711",
-  "15:31:36 POSTED youtube a18e78c9: CVrIk83XwYU",
-  "15:31:44 STORY POSTED facebook@Vinzap-Finds a18e78c9",
-  "16:00:39 READY 1fc624a3 Washing Machine Anti Vibration Noise (auto-approved)",
   "16:00:42 POSTED facebook@Vinzap-Finds 1fc624a3: 1428352113685678_122127527985501659",
   "16:30:55 READY 1fb95f96 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
   "16:31:00 POSTED facebook@Vinzap-Finds 1fb95f96: 1695578842026466",
@@ -4642,13 +4647,18 @@
   "12:31:20 POSTED youtube b2bf2f56: 5y4Zsv7oh78",
   "12:31:27 STORY POSTED facebook@Vinzap-Finds b2bf2f56",
   "13:01:16 READY fa0395e5 Small Rain Shoe Cover Non Slip (auto-approved)",
-  "13:01:21 POSTED facebook@Vinzap-Finds fa0395e5: 1428352113685678_122128190829501659"
+  "13:01:21 POSTED facebook@Vinzap-Finds fa0395e5: 1428352113685678_122128190829501659",
+  "13:31:04 READY 0bd03524 Moon Shape Tealight Candle Set Golden | Cooking (auto-approved)",
+  "13:31:07 POSTED facebook@Vinzap-Finds 0bd03524: 2362705914492630",
+  "13:31:11 POSTED facebook@Vijayendra-Singh 0bd03524: 1055433423751810",
+  "13:31:19 STORY POSTED facebook@Vinzap-Finds 0bd03524",
+  "13:31:25 STORY POSTED facebook@Vijayendra-Singh 0bd03524"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798183876.7163973,
-  "facebook@Vijayendra-Singh": 1798180251.2982173,
+  "facebook@Vinzap-Finds": 1798185664.4918532,
+  "facebook@Vijayendra-Singh": 1798185664.4918532,
   "youtube": 1798182073.3141794
  },
- "n": 1390
+ "n": 1391
 }
