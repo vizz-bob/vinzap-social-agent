@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "55dd23a6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Golden Serving Spoon Set Design",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 84,
-    "was": 252,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Golden Serving Spoon Set Design | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Golden Serving Spoon Set Design"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGolden Serving Spoon Set Design\n✔ Cash on Delivery available\n\nOnly ₹84 (was ₹252). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Golden Serving Spoon Set Design | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797930095.730648,
-     "id": "1447690640469003",
-     "dry": false
-    }
-   },
-   "created": 1797930076.5959044,
-   "after": 0,
-   "handle": "b0523b02-3fa1-43cb-85c4-316fcbbb5ce3",
-   "product_url": "https://www.vinzapstore.in/product/b0523b02-3fa1-43cb-85c4-316fcbbb5ce3",
-   "file": "55dd23a6.mp4",
-   "thumb": "55dd23a6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1038108266043188"
-    }
-   }
-  },
-  {
    "id": "3602a909",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/041ba714-450c-4664-88eb-e213b6544db2",
    "file": "515d270c.jpg",
    "thumb": "515d270c.jpg"
+  },
+  {
+   "id": "cc133515",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Washing Board With Soap Holder",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 364,
+    "was": 1092,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Plastic Washing Board With Soap Holder | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Washing Board With Soap Holder"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPlastic Washing Board With Soap Holder\n✔ Cash on Delivery available\n\nOnly ₹364 (was ₹1092). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Plastic Washing Board With Soap Holder | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798214467.200611,
+     "id": "1005202902443355",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798214467.200611,
+     "id": "DHw10zT-l6k",
+     "dry": false
+    }
+   },
+   "created": 1798214445.9664779,
+   "after": 0,
+   "handle": "e0ffb05d-da4a-48b3-afe1-8bd3c58d49d2",
+   "product_url": "https://www.vinzapstore.in/product/e0ffb05d-da4a-48b3-afe1-8bd3c58d49d2",
+   "file": "cc133515.mp4",
+   "thumb": "cc133515_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2069667930391132"
+    }
+   }
   }
  ],
- "last_post": 1798212638.2950687,
+ "last_post": 1798214467.200611,
  "log": [
-  "12:00:46 POSTED facebook@Vijayendra-Singh f2be2826: 1317760538089559_122143651479480728",
-  "12:31:11 READY 1a0e266d Eagle Claw Finger Gripper Hand Grip | Home Essentials (auto-approved)",
-  "12:31:16 POSTED facebook@Vinzap-Finds 1a0e266d: 4746709908904607",
-  "12:31:20 POSTED youtube 1a0e266d: u97v0bztp9c",
   "12:31:29 STORY POSTED facebook@Vinzap-Finds 1a0e266d",
   "13:00:43 READY f96c69d1 Cute Cartoon Monster Coin Purse Playful (auto-approved)",
   "13:00:46 POSTED facebook@Vinzap-Finds f96c69d1: 1428352113685678_122127706977501659",
@@ -4636,13 +4638,17 @@
   "20:31:22 STORY POSTED facebook@Vinzap-Finds b238b7a1",
   "21:00:38 READY 515d270c Paneer Maker Mould With Lid For Cheese (auto-approved)",
   "21:00:41 POSTED facebook@Vinzap-Finds 515d270c: 1428352113685678_122128269201501659",
-  "21:00:44 POSTED facebook@Vijayendra-Singh 515d270c: 1317760538089559_122144621409480728"
+  "21:00:44 POSTED facebook@Vijayendra-Singh 515d270c: 1317760538089559_122144621409480728",
+  "21:31:07 READY cc133515 Plastic Washing Board With Soap Holder | Home Decor (auto-approved)",
+  "21:31:14 POSTED facebook@Vinzap-Finds cc133515: 1005202902443355",
+  "21:31:17 POSTED youtube cc133515: DHw10zT-l6k",
+  "21:31:27 STORY POSTED facebook@Vinzap-Finds cc133515"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798212638.2950687,
+  "facebook@Vinzap-Finds": 1798214467.200611,
   "facebook@Vijayendra-Singh": 1798212638.2950687,
-  "youtube": 1798203271.727618
+  "youtube": 1798214467.200611
  },
- "n": 1406
+ "n": 1407
 }
