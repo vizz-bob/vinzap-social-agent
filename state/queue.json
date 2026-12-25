@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "4e90d9bf",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Push Grip Towel Holder Wall Mounted Kitchen",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 24,
-    "was": 72,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Push Grip Towel Holder Wall Mounted Kitchen | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Push Grip Towel Holder Wall Mounted Kitchen"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPush Grip Towel Holder Wall Mounted Kitchen\n✔ Cash on Delivery available\n\nOnly ₹24 (was ₹72). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #kitchenhacks #homeessentials",
-   "title": "Push Grip Towel Holder Wall Mounted Kitchen | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797922855.6503398,
-     "id": "1199432102564237",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797922855.6503398,
-     "id": "Hp0BdzYqzfc",
-     "dry": false
-    }
-   },
-   "created": 1797922841.4745197,
-   "after": 0,
-   "handle": "b738c529-374b-4c6f-a8e2-0b4457c0e4ca",
-   "product_url": "https://www.vinzapstore.in/product/b738c529-374b-4c6f-a8e2-0b4457c0e4ca",
-   "file": "4e90d9bf.mp4",
-   "thumb": "4e90d9bf_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1034185953082495"
-    }
-   }
-  },
-  {
    "id": "efbdfe99",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/b56bf0eb-7384-47ad-9653-fb4b8994dfd1",
    "file": "af78a76f.jpg",
    "thumb": "af78a76f.jpg"
+  },
+  {
+   "id": "eea9baf8",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Working Lamp With Hanging Hook For Camping",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 738,
+    "was": 2214,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Working Lamp With Hanging Hook For Camping | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Working Lamp With Hanging Hook For Camping"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nWorking Lamp With Hanging Hook For Camping\n✔ Cash on Delivery available\n\nOnly ₹738 (was ₹2214). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "Working Lamp With Hanging Hook For Camping | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798207272.456286,
+     "id": "1141772831825202",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798207272.456286,
+     "id": "1182677554515346",
+     "dry": false
+    }
+   },
+   "created": 1798207246.4998646,
+   "after": 0,
+   "handle": "8d02e48e-cc8c-49f0-a0bd-3e80ee2bef80",
+   "product_url": "https://www.vinzapstore.in/product/8d02e48e-cc8c-49f0-a0bd-3e80ee2bef80",
+   "file": "eea9baf8.mp4",
+   "thumb": "eea9baf8_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1741425290930838"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1150048584515609"
+    }
+   }
   }
  ],
- "last_post": 1798205447.359161,
+ "last_post": 1798207272.456286,
  "log": [
-  "21:30:56 READY ac1ddc8f Manual Fruit Picker Tool With Cotton Bag | Cooking (auto-approved)",
-  "21:31:02 POSTED facebook@Vinzap-Finds ac1ddc8f: 4587042468107172",
-  "21:31:08 POSTED youtube ac1ddc8f: faTH5yy-gmQ",
-  "21:31:17 STORY POSTED facebook@Vinzap-Finds ac1ddc8f",
-  "22:00:41 READY 33af0632 Hanging Garment Dust Cover Keeps Clothes (auto-approved)",
   "22:00:45 POSTED facebook@Vinzap-Finds 33af0632: 1428352113685678_122127593913501659",
   "22:33:40 READY b75b9d29 Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization (auto-approved)",
   "22:33:46 POSTED facebook@Vinzap-Finds b75b9d29: 1967424638001160",
@@ -4636,13 +4635,18 @@
   "18:31:43 POSTED youtube 9a5676e7: OuKG7iqX52Q",
   "18:31:50 STORY POSTED facebook@Vinzap-Finds 9a5676e7",
   "19:00:47 READY af78a76f Wide Blade Putty Knife Scraper With Handle (auto-approved)",
-  "19:00:52 POSTED facebook@Vinzap-Finds af78a76f: 1428352113685678_122128243887501659"
+  "19:00:52 POSTED facebook@Vinzap-Finds af78a76f: 1428352113685678_122128243887501659",
+  "19:31:12 READY eea9baf8 Working Lamp With Hanging Hook For Camping | Kitchen Hacks (auto-approved)",
+  "19:31:17 POSTED facebook@Vinzap-Finds eea9baf8: 1141772831825202",
+  "19:31:23 POSTED facebook@Vijayendra-Singh eea9baf8: 1182677554515346",
+  "19:31:32 STORY POSTED facebook@Vinzap-Finds eea9baf8",
+  "19:31:39 STORY POSTED facebook@Vijayendra-Singh eea9baf8"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798205447.359161,
-  "facebook@Vijayendra-Singh": 1798201841.141894,
+  "facebook@Vinzap-Finds": 1798207272.456286,
+  "facebook@Vijayendra-Singh": 1798207272.456286,
   "youtube": 1798203691.727618
  },
- "n": 1402
+ "n": 1403
 }
