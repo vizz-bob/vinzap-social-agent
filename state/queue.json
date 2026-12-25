@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "efbdfe99",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "A4 Document Folder Secure Water Resistant",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 38,
-    "was": 114,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "A4 Document Folder Secure Water Resistant | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "A4 Document Folder Secure Water Resistant"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nA4 Document Folder Secure Water Resistant\n✔ Cash on Delivery available\n\nOnly ₹38 (was ₹114). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "A4 Document Folder Secure Water Resistant",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797924646.4371195,
-     "id": "1428352113685678_122127506007501659",
-     "dry": false
-    }
-   },
-   "created": 1797924644.3300154,
-   "after": 0,
-   "handle": "7e2551bb-30c1-4793-a1e3-94b05e40e5b6",
-   "product_url": "https://www.vinzapstore.in/product/7e2551bb-30c1-4793-a1e3-94b05e40e5b6",
-   "file": "efbdfe99.jpg",
-   "thumb": "efbdfe99.jpg"
-  },
-  {
    "id": "6daeaca3",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,12 +4389,58 @@
      "id": "1150048584515609"
     }
    }
+  },
+  {
+   "id": "48118d5a",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Garment Steamer Ironing Glove Steaming Mitt",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 330,
+    "was": 990,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Garment Steamer Ironing Glove Steaming Mitt | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Garment Steamer Ironing Glove Steaming Mitt"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGarment Steamer Ironing Glove Steaming Mitt\n✔ Cash on Delivery available\n\nOnly ₹330 (was ₹990). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Garment Steamer Ironing Glove Steaming Mitt",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798209043.6053524,
+     "id": "1428352113685678_122128260741501659",
+     "dry": false
+    }
+   },
+   "created": 1798209041.4962451,
+   "after": 0,
+   "handle": "35167ffc-aa37-4853-b8f3-1bccfc4cad1b",
+   "product_url": "https://www.vinzapstore.in/product/35167ffc-aa37-4853-b8f3-1bccfc4cad1b",
+   "file": "48118d5a.jpg",
+   "thumb": "48118d5a.jpg"
   }
  ],
- "last_post": 1798207272.456286,
+ "last_post": 1798209043.6053524,
  "log": [
-  "22:00:45 POSTED facebook@Vinzap-Finds 33af0632: 1428352113685678_122127593913501659",
-  "22:33:40 READY b75b9d29 Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization (auto-approved)",
   "22:33:46 POSTED facebook@Vinzap-Finds b75b9d29: 1967424638001160",
   "22:33:51 POSTED facebook@Vijayendra-Singh b75b9d29: 1705133961316054",
   "22:33:59 STORY POSTED facebook@Vinzap-Finds b75b9d29",
@@ -4640,13 +4638,15 @@
   "19:31:17 POSTED facebook@Vinzap-Finds eea9baf8: 1141772831825202",
   "19:31:23 POSTED facebook@Vijayendra-Singh eea9baf8: 1182677554515346",
   "19:31:32 STORY POSTED facebook@Vinzap-Finds eea9baf8",
-  "19:31:39 STORY POSTED facebook@Vijayendra-Singh eea9baf8"
+  "19:31:39 STORY POSTED facebook@Vijayendra-Singh eea9baf8",
+  "20:00:43 READY 48118d5a Garment Steamer Ironing Glove Steaming Mitt (auto-approved)",
+  "20:00:47 POSTED facebook@Vinzap-Finds 48118d5a: 1428352113685678_122128260741501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798207272.456286,
+  "facebook@Vinzap-Finds": 1798209043.6053524,
   "facebook@Vijayendra-Singh": 1798207272.456286,
   "youtube": 1798203691.727618
  },
- "n": 1403
+ "n": 1404
 }
