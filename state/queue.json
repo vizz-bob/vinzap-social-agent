@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "0db1e97c",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Chenille Wash Glove For Mirror",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 98,
-    "was": 294,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Microfiber Chenille Wash Glove For Mirror | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Chenille Wash Glove For Mirror"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Chenille Wash Glove For Mirror\n✔ Cash on Delivery available\n\nOnly ₹98 (was ₹294). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #cooking #homedecor",
-   "title": "Microfiber Chenille Wash Glove For Mirror | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797868870.9886813,
-     "id": "1702973634796789",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797868870.9886813,
-     "id": "34xoSJnSmEg",
-     "dry": false
-    }
-   },
-   "created": 1797868845.8655884,
-   "after": 0,
-   "handle": "8991e5f1-d3c3-4400-b03a-24e9a9602c1a",
-   "product_url": "https://www.vinzapstore.in/product/8991e5f1-d3c3-4400-b03a-24e9a9602c1a",
-   "file": "0db1e97c.mp4",
-   "thumb": "0db1e97c_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1175421868214135"
-    }
-   }
-  },
-  {
    "id": "1f880eff",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/07e4c942-3801-4156-bbe7-bf280145b3fb",
    "file": "4b3a849c.jpg",
    "thumb": "4b3a849c.jpg"
+  },
+  {
+   "id": "e15990b2",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Microfiber Cleaning Cloth Highly Absorbent",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 70,
+    "was": 210,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Microfiber Cleaning Cloth Highly Absorbent"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Cleaning Cloth Highly Absorbent\n✔ Cash on Delivery available\n\nOnly ₹70 (was ₹210). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #kitchengadgets #kitchenorganization",
+   "title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798200071.9585273,
+     "id": "1173765618710706",
+     "dry": false
+    }
+   },
+   "created": 1798200052.4182887,
+   "after": 0,
+   "handle": "89f09f27-c368-49be-aed2-4efd735f67d5",
+   "product_url": "https://www.vinzapstore.in/product/89f09f27-c368-49be-aed2-4efd735f67d5",
+   "file": "e15990b2.mp4",
+   "thumb": "e15990b2_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1145188881889073"
+    }
+   }
   }
  ],
- "last_post": 1798198244.3154953,
+ "last_post": 1798200071.9585273,
  "log": [
-  "19:31:14 POSTED facebook@Vinzap-Finds 44b94cf8: 1171856985655044",
-  "19:31:19 POSTED facebook@Vijayendra-Singh 44b94cf8: 1124392470644931",
-  "19:31:28 STORY POSTED facebook@Vinzap-Finds 44b94cf8",
   "19:31:37 STORY POSTED facebook@Vijayendra-Singh 44b94cf8",
   "20:01:27 READY b68488c9 Baby Walking Assistance Belt Supportive (auto-approved)",
   "20:01:30 POSTED facebook@Vinzap-Finds b68488c9: 1428352113685678_122127570303501659",
@@ -4646,13 +4637,16 @@
   "16:31:25 STORY POSTED facebook@Vinzap-Finds 130b834d",
   "16:31:32 STORY POSTED facebook@Vijayendra-Singh 130b834d",
   "17:00:44 READY 4b3a849c Glass Oil Bottle Easy Pour Design (auto-approved)",
-  "17:00:48 POSTED facebook@Vinzap-Finds 4b3a849c: 1428352113685678_122128225989501659"
+  "17:00:48 POSTED facebook@Vinzap-Finds 4b3a849c: 1428352113685678_122128225989501659",
+  "17:31:11 READY e15990b2 Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets (auto-approved)",
+  "17:31:15 POSTED facebook@Vinzap-Finds e15990b2: 1173765618710706",
+  "17:31:22 STORY POSTED facebook@Vinzap-Finds e15990b2"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798198244.3154953,
+  "facebook@Vinzap-Finds": 1798200071.9585273,
   "facebook@Vijayendra-Singh": 1798196468.996614,
   "youtube": 1798192870.419533
  },
- "n": 1398
+ "n": 1399
 }
