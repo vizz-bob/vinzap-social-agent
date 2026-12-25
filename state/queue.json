@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "4bceec9f",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Transparent Plastic Cup With Handle Water",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 158,
-    "was": 474,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Transparent Plastic Cup With Handle Water | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Transparent Plastic Cup With Handle Water"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nTransparent Plastic Cup With Handle Water\n✔ Cash on Delivery available\n\nOnly ₹158 (was ₹474). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Transparent Plastic Cup With Handle Water",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797863456.7194474,
-     "id": "1428352113685678_122127370401501659",
-     "dry": false
-    }
-   },
-   "created": 1797863454.621498,
-   "after": 0,
-   "handle": "6661ac74-0ea4-424d-b9b6-38c7cab91cec",
-   "product_url": "https://www.vinzapstore.in/product/6661ac74-0ea4-424d-b9b6-38c7cab91cec",
-   "file": "4bceec9f.jpg",
-   "thumb": "4bceec9f.jpg"
-  },
-  {
    "id": "deeb43e2",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "2965661617148479"
     }
    }
+  },
+  {
+   "id": "07ea73f6",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Pop It Diary Fidget Notebook For Kids",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 130,
+    "was": 390,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Pop It Diary Fidget Notebook For Kids | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Pop It Diary Fidget Notebook For Kids"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPop It Diary Fidget Notebook For Kids\n✔ Cash on Delivery available\n\nOnly ₹130 (was ₹390). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Pop It Diary Fidget Notebook For Kids",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798194643.3847408,
+     "id": "1428352113685678_122128214727501659",
+     "dry": false
+    }
+   },
+   "created": 1798194641.3208091,
+   "after": 0,
+   "handle": "2aa5bb85-7816-4134-888c-e94e30d22c31",
+   "product_url": "https://www.vinzapstore.in/product/2aa5bb85-7816-4134-888c-e94e30d22c31",
+   "file": "07ea73f6.jpg",
+   "thumb": "07ea73f6.jpg"
   }
  ],
- "last_post": 1798192870.419533,
+ "last_post": 1798194643.3847408,
  "log": [
-  "18:00:50 POSTED facebook@Vinzap-Finds 7c8aa88f: 1428352113685678_122127549045501659",
-  "18:00:54 POSTED facebook@Vijayendra-Singh 7c8aa88f: 1317760538089559_122143382427480728",
   "18:31:31 READY d5fa40d7 Paper Cutter Knife Set Precise Cutting Tool | Home Decor (auto-approved)",
   "18:31:35 POSTED facebook@Vinzap-Finds d5fa40d7: 1475007131407011",
   "18:31:44 POSTED youtube d5fa40d7: iuam2W-LmiA",
@@ -4642,13 +4640,15 @@
   "15:31:10 READY 8908f1f9 Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets (auto-approved)",
   "15:31:16 POSTED facebook@Vinzap-Finds 8908f1f9: 1828153055082766",
   "15:31:20 POSTED youtube 8908f1f9: 5VSvRjRjBjU",
-  "15:31:30 STORY POSTED facebook@Vinzap-Finds 8908f1f9"
+  "15:31:30 STORY POSTED facebook@Vinzap-Finds 8908f1f9",
+  "16:00:43 READY 07ea73f6 Pop It Diary Fidget Notebook For Kids (auto-approved)",
+  "16:00:47 POSTED facebook@Vinzap-Finds 07ea73f6: 1428352113685678_122128214727501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798192870.419533,
+  "facebook@Vinzap-Finds": 1798194643.3847408,
   "facebook@Vijayendra-Singh": 1798191048.1201582,
   "youtube": 1798192870.419533
  },
- "n": 1395
+ "n": 1396
 }
