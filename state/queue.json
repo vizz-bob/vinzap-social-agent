@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "32455b7c",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Handle Claw Hammer Precise Tool",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 120,
-    "was": 360,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Handle Claw Hammer Precise Tool | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Handle Claw Hammer Precise Tool"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nHandle Claw Hammer Precise Tool\n✔ Cash on Delivery available\n\nOnly ₹120 (was ₹360). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Handle Claw Hammer Precise Tool | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797850865.0282063,
-     "id": "1672406187705929",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797850865.0282063,
-     "id": "1150881224480852",
-     "dry": false
-    }
-   },
-   "created": 1797850849.350152,
-   "after": 0,
-   "handle": "1c32406c-b9a2-4887-8082-a38b1cfddf38",
-   "product_url": "https://www.vinzapstore.in/product/1c32406c-b9a2-4887-8082-a38b1cfddf38",
-   "file": "32455b7c.mp4",
-   "thumb": "32455b7c_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1148243281380134"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2280492945842514"
-    }
-   }
-  },
-  {
    "id": "13a1693e",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/49d3a957-cb1f-4462-b2fe-c81731452d4d",
    "file": "35b7df0e.jpg",
    "thumb": "35b7df0e.jpg"
+  },
+  {
+   "id": "b2bf2f56",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Police Toy Car Realistic Pull Back Friction",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 238,
+    "was": 714,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Police Toy Car Realistic Pull Back Friction"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPolice Toy Car Realistic Pull Back Friction\n✔ Cash on Delivery available\n\nOnly ₹238 (was ₹714). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798182073.3141794,
+     "id": "1044664101359104",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798182073.3141794,
+     "id": "5y4Zsv7oh78",
+     "dry": false
+    }
+   },
+   "created": 1798182047.1590805,
+   "after": 0,
+   "handle": "6fadfcdc-181a-4335-8517-777b1e85f6c4",
+   "product_url": "https://www.vinzapstore.in/product/6fadfcdc-181a-4335-8517-777b1e85f6c4",
+   "file": "b2bf2f56.mp4",
+   "thumb": "b2bf2f56_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1991598348486958"
+    }
+   }
   }
  ],
- "last_post": 1798180251.2982173,
+ "last_post": 1798182073.3141794,
  "log": [
-  "14:31:35 READY 55dd23a6 Golden Serving Spoon Set Design | Cooking (auto-approved)",
-  "14:31:39 POSTED facebook@Vinzap-Finds 55dd23a6: 1447690640469003",
-  "14:31:47 STORY POSTED facebook@Vinzap-Finds 55dd23a6",
-  "15:00:46 READY 3602a909 Handheld Fan Detachable Stand (auto-approved)",
   "15:00:49 POSTED facebook@Vinzap-Finds 3602a909: 1428352113685678_122127519921501659",
   "15:00:53 POSTED facebook@Vijayendra-Singh 3602a909: 1317760538089559_122143312275480728",
   "15:31:23 READY a18e78c9 Electric Toothbrush | Home Decor Ideas (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:46:21 STORY POSTED facebook@Vijayendra-Singh 2623ef5a",
   "12:00:51 READY 35b7df0e Plastic Vertical File Holder Stand Keeps (auto-approved)",
   "12:00:55 POSTED facebook@Vinzap-Finds 35b7df0e: 1428352113685678_122128183359501659",
-  "12:01:00 POSTED facebook@Vijayendra-Singh 35b7df0e: 1317760538089559_122144438385480728"
+  "12:01:00 POSTED facebook@Vijayendra-Singh 35b7df0e: 1317760538089559_122144438385480728",
+  "12:31:13 READY b2bf2f56 Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets (auto-approved)",
+  "12:31:17 POSTED facebook@Vinzap-Finds b2bf2f56: 1044664101359104",
+  "12:31:20 POSTED youtube b2bf2f56: 5y4Zsv7oh78",
+  "12:31:27 STORY POSTED facebook@Vinzap-Finds b2bf2f56"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798180251.2982173,
+  "facebook@Vinzap-Finds": 1798182073.3141794,
   "facebook@Vijayendra-Singh": 1798180251.2982173,
-  "youtube": 1798128542.5703368
+  "youtube": 1798182073.3141794
  },
- "n": 1388
+ "n": 1389
 }
