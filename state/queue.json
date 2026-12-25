@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "a18e78c9",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797933683.5114417,
-     "id": "1516521947237711",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797933683.5114417,
-     "id": "CVrIk83XwYU",
-     "dry": false
-    }
-   },
-   "created": 1797933666.1815977,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "a18e78c9.mp4",
-   "thumb": "a18e78c9_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2664821170659235"
-    }
-   }
-  },
-  {
    "id": "1fc624a3",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/f7b13aaf-081e-4630-b44b-f5f9c08e9730",
    "file": "30384b90.jpg",
    "thumb": "30384b90.jpg"
+  },
+  {
+   "id": "0b005403",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fashion Sunglasses Metal Frame",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 130,
+    "was": 390,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Fashion Sunglasses Metal Frame | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fashion Sunglasses Metal Frame"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFashion Sunglasses Metal Frame\n✔ Cash on Delivery available\n\nOnly ₹130 (was ₹390). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Fashion Sunglasses Metal Frame | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798218078.6547139,
+     "id": "1465606109076976",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798218078.6547139,
+     "id": "1185144287492617",
+     "dry": false
+    }
+   },
+   "created": 1798218053.7743351,
+   "after": 0,
+   "handle": "603d48ac-10d7-4086-b642-f0b781d5cfc5",
+   "product_url": "https://www.vinzapstore.in/product/603d48ac-10d7-4086-b642-f0b781d5cfc5",
+   "file": "0b005403.mp4",
+   "thumb": "0b005403_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2211741339703583"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1010499288448070"
+    }
+   }
   }
  ],
- "last_post": 1798216244.187007,
+ "last_post": 1798218078.6547139,
  "log": [
-  "13:00:46 POSTED facebook@Vinzap-Finds f96c69d1: 1428352113685678_122127706977501659",
-  "13:31:08 READY 1c65f157 Chopsticks With Chinese Print Design | Home Decor Ideas (auto-approved)",
-  "13:31:12 POSTED facebook@Vinzap-Finds 1c65f157: 1711403337438855",
-  "13:31:17 POSTED facebook@Vijayendra-Singh 1c65f157: 1673318870916481",
-  "13:31:24 STORY POSTED facebook@Vinzap-Finds 1c65f157",
   "13:31:32 STORY POSTED facebook@Vijayendra-Singh 1c65f157",
   "14:00:39 READY d414df30 Elastic Hairband Set Gentle Grip Vibrant (auto-approved)",
   "14:00:42 POSTED facebook@Vinzap-Finds d414df30: 1428352113685678_122127714495501659",
@@ -4636,13 +4635,18 @@
   "21:31:17 POSTED youtube cc133515: DHw10zT-l6k",
   "21:31:27 STORY POSTED facebook@Vinzap-Finds cc133515",
   "22:00:44 READY 30384b90 Flipkart Courier Bags 6 X 8 Inch Tamper (auto-approved)",
-  "22:00:47 POSTED facebook@Vinzap-Finds 30384b90: 1428352113685678_122128278801501659"
+  "22:00:47 POSTED facebook@Vinzap-Finds 30384b90: 1428352113685678_122128278801501659",
+  "22:31:18 READY 0b005403 Fashion Sunglasses Metal Frame | Trending Shorts (auto-approved)",
+  "22:31:25 POSTED facebook@Vinzap-Finds 0b005403: 1465606109076976",
+  "22:31:29 POSTED facebook@Vijayendra-Singh 0b005403: 1185144287492617",
+  "22:31:37 STORY POSTED facebook@Vinzap-Finds 0b005403",
+  "22:31:45 STORY POSTED facebook@Vijayendra-Singh 0b005403"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798216244.187007,
-  "facebook@Vijayendra-Singh": 1798212638.2950687,
+  "facebook@Vinzap-Finds": 1798218078.6547139,
+  "facebook@Vijayendra-Singh": 1798218078.6547139,
   "youtube": 1798214467.200611
  },
- "n": 1408
+ "n": 1409
 }
