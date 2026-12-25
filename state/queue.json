@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "deeb43e2",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Flameless Decorative Candle Set Realistic",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 2640,
-    "was": 7920,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Flameless Decorative Candle Set Realistic | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Flameless Decorative Candle Set Realistic"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nFlameless Decorative Candle Set Realistic\n✔ Cash on Delivery available\n\nOnly ₹2640 (was ₹7920). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "Flameless Decorative Candle Set Realistic | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797865271.9636912,
-     "id": "1636191437836139",
-     "dry": false
-    }
-   },
-   "created": 1797865249.2851174,
-   "after": 0,
-   "handle": "c0980eaf-be3f-40c3-b0df-73283cc4bf1b",
-   "product_url": "https://www.vinzapstore.in/product/c0980eaf-be3f-40c3-b0df-73283cc4bf1b",
-   "file": "deeb43e2.mp4",
-   "thumb": "deeb43e2_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1425928216045777"
-    }
-   }
-  },
-  {
    "id": "f85d2d6d",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/2aa5bb85-7816-4134-888c-e94e30d22c31",
    "file": "07ea73f6.jpg",
    "thumb": "07ea73f6.jpg"
+  },
+  {
+   "id": "130b834d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Vacuum Insulated Water Bottle Cold Flask",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 698,
+    "was": 2094,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Vacuum Insulated Water Bottle Cold Flask | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Vacuum Insulated Water Bottle Cold Flask"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nVacuum Insulated Water Bottle Cold Flask\n✔ Cash on Delivery available\n\nOnly ₹698 (was ₹2094). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #trendingshorts #kitchenhacks",
+   "title": "Vacuum Insulated Water Bottle Cold Flask | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798196468.996614,
+     "id": "2540032063073708",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798196468.996614,
+     "id": "1513470560777323",
+     "dry": false
+    }
+   },
+   "created": 1798196444.5140603,
+   "after": 0,
+   "handle": "0b0f8e37-4c45-433d-a415-b3c65532d926",
+   "product_url": "https://www.vinzapstore.in/product/0b0f8e37-4c45-433d-a415-b3c65532d926",
+   "file": "130b834d.mp4",
+   "thumb": "130b834d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2186022912287599"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1681915926677104"
+    }
+   }
   }
  ],
- "last_post": 1798194643.3847408,
+ "last_post": 1798196468.996614,
  "log": [
-  "18:31:31 READY d5fa40d7 Paper Cutter Knife Set Precise Cutting Tool | Home Decor (auto-approved)",
-  "18:31:35 POSTED facebook@Vinzap-Finds d5fa40d7: 1475007131407011",
-  "18:31:44 POSTED youtube d5fa40d7: iuam2W-LmiA",
-  "18:31:57 STORY POSTED facebook@Vinzap-Finds d5fa40d7",
-  "19:01:14 READY 6b205656 Car Seat Protector 104 X 48 Cm Baby Child (auto-approved)",
   "19:01:19 POSTED facebook@Vinzap-Finds 6b205656: 1428352113685678_122127559965501659",
   "19:31:09 READY 44b94cf8 Car Bike Tubeless Tire Repair Nails | Trending Shorts (auto-approved)",
   "19:31:14 POSTED facebook@Vinzap-Finds 44b94cf8: 1171856985655044",
@@ -4642,13 +4647,18 @@
   "15:31:20 POSTED youtube 8908f1f9: 5VSvRjRjBjU",
   "15:31:30 STORY POSTED facebook@Vinzap-Finds 8908f1f9",
   "16:00:43 READY 07ea73f6 Pop It Diary Fidget Notebook For Kids (auto-approved)",
-  "16:00:47 POSTED facebook@Vinzap-Finds 07ea73f6: 1428352113685678_122128214727501659"
+  "16:00:47 POSTED facebook@Vinzap-Finds 07ea73f6: 1428352113685678_122128214727501659",
+  "16:31:08 READY 130b834d Vacuum Insulated Water Bottle Cold Flask | Trending Shorts (auto-approved)",
+  "16:31:13 POSTED facebook@Vinzap-Finds 130b834d: 2540032063073708",
+  "16:31:17 POSTED facebook@Vijayendra-Singh 130b834d: 1513470560777323",
+  "16:31:25 STORY POSTED facebook@Vinzap-Finds 130b834d",
+  "16:31:32 STORY POSTED facebook@Vijayendra-Singh 130b834d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798194643.3847408,
-  "facebook@Vijayendra-Singh": 1798191048.1201582,
+  "facebook@Vinzap-Finds": 1798196468.996614,
+  "facebook@Vijayendra-Singh": 1798196468.996614,
   "youtube": 1798192870.419533
  },
- "n": 1396
+ "n": 1397
 }
