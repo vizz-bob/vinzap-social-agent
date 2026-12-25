@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "bc2cedf2",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Peacock Kumkum Dani Kankavati Pooja Ritual",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 60,
-    "was": 180,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Peacock Kumkum Dani Kankavati Pooja Ritual"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPeacock Kumkum Dani Kankavati Pooja Ritual\n✔ Cash on Delivery available\n\nOnly ₹60 (was ₹180). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797861675.1799757,
-     "id": "1480613226914140",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797861675.1799757,
-     "id": "1541607084562272",
-     "dry": false
-    }
-   },
-   "created": 1797861658.1806953,
-   "after": 0,
-   "handle": "b58d3266-33a6-4b94-b16e-ca044b81a076",
-   "product_url": "https://www.vinzapstore.in/product/b58d3266-33a6-4b94-b16e-ca044b81a076",
-   "file": "bc2cedf2.mp4",
-   "thumb": "bc2cedf2_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1471750467909520"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1202063229237919"
-    }
-   }
-  },
-  {
    "id": "4bceec9f",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/c93ff2ee-0b12-4849-991f-11a6e478d404",
    "file": "65066eb3.jpg",
    "thumb": "65066eb3.jpg"
+  },
+  {
+   "id": "8908f1f9",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Car Cleaning Brush For Tyre Dashboard",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 230,
+    "was": 690,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Car Cleaning Brush For Tyre Dashboard"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nCar Cleaning Brush For Tyre Dashboard\n✔ Cash on Delivery available\n\nOnly ₹230 (was ₹690). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #kitchenorganization",
+   "title": "Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798192870.419533,
+     "id": "1828153055082766",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798192870.419533,
+     "id": "5VSvRjRjBjU",
+     "dry": false
+    }
+   },
+   "created": 1798192845.4457517,
+   "after": 0,
+   "handle": "3387ebbf-a5d7-491e-9fe4-65c0987a0783",
+   "product_url": "https://www.vinzapstore.in/product/3387ebbf-a5d7-491e-9fe4-65c0987a0783",
+   "file": "8908f1f9.mp4",
+   "thumb": "8908f1f9_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2965661617148479"
+    }
+   }
   }
  ],
- "last_post": 1798191048.1201582,
+ "last_post": 1798192870.419533,
  "log": [
-  "17:31:15 READY 1febe182 Plastic Dessert Knife Set For Parties | Kitchen Organization (auto-approved)",
-  "17:31:19 POSTED facebook@Vinzap-Finds 1febe182: 4771840116426528",
-  "17:31:33 STORY POSTED facebook@Vinzap-Finds 1febe182",
-  "18:00:46 READY 7c8aa88f Kids Sipper Water Bottle With Bouncing (auto-approved)",
   "18:00:50 POSTED facebook@Vinzap-Finds 7c8aa88f: 1428352113685678_122127549045501659",
   "18:00:54 POSTED facebook@Vijayendra-Singh 7c8aa88f: 1317760538089559_122143382427480728",
   "18:31:31 READY d5fa40d7 Paper Cutter Knife Set Precise Cutting Tool | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:24 STORY POSTED facebook@Vinzap-Finds b4217e45",
   "15:00:48 READY 65066eb3 Juicer Blender Bottle For Home (auto-approved)",
   "15:00:51 POSTED facebook@Vinzap-Finds 65066eb3: 1428352113685678_122128207485501659",
-  "15:00:54 POSTED facebook@Vijayendra-Singh 65066eb3: 1317760538089559_122144465439480728"
+  "15:00:54 POSTED facebook@Vijayendra-Singh 65066eb3: 1317760538089559_122144465439480728",
+  "15:31:10 READY 8908f1f9 Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets (auto-approved)",
+  "15:31:16 POSTED facebook@Vinzap-Finds 8908f1f9: 1828153055082766",
+  "15:31:20 POSTED youtube 8908f1f9: 5VSvRjRjBjU",
+  "15:31:30 STORY POSTED facebook@Vinzap-Finds 8908f1f9"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798191048.1201582,
+  "facebook@Vinzap-Finds": 1798192870.419533,
   "facebook@Vijayendra-Singh": 1798191048.1201582,
-  "youtube": 1798181653.3141794
+  "youtube": 1798192870.419533
  },
- "n": 1394
+ "n": 1395
 }
