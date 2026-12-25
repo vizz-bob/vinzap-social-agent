@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "70d1e580",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Rotating Candy Dish Flower Shape Multi",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 998,
-    "was": 2994,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Rotating Candy Dish Flower Shape Multi | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Rotating Candy Dish Flower Shape Multi"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nRotating Candy Dish Flower Shape Multi\n✔ Cash on Delivery available\n\nOnly ₹998 (was ₹2994). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Rotating Candy Dish Flower Shape Multi | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797872472.903692,
-     "id": "1188006563987229",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797872472.903692,
-     "id": "1478787811088020",
-     "dry": false
-    }
-   },
-   "created": 1797872451.63442,
-   "after": 0,
-   "handle": "67412934-cd7b-4f40-adf1-e854b2f3d695",
-   "product_url": "https://www.vinzapstore.in/product/67412934-cd7b-4f40-adf1-e854b2f3d695",
-   "file": "70d1e580.mp4",
-   "thumb": "70d1e580_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1471274904649550"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1919467909418556"
-    }
-   }
-  },
-  {
    "id": "7fc47851",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/96970ab3-ade7-4993-9f6a-609f8e131416",
    "file": "0c972697.jpg",
    "thumb": "0c972697.jpg"
+  },
+  {
+   "id": "9a5676e7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Lcd Writing Tablet With Stylus Pen For Kids",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 198,
+    "was": 594,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Lcd Writing Tablet With Stylus Pen For Kids | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Lcd Writing Tablet With Stylus Pen For Kids"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nLcd Writing Tablet With Stylus Pen For Kids\n✔ Cash on Delivery available\n\nOnly ₹198 (was ₹594). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
+   "title": "Lcd Writing Tablet With Stylus Pen For Kids | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798203691.727618,
+     "id": "1521248559978637",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798203691.727618,
+     "id": "OuKG7iqX52Q",
+     "dry": false
+    }
+   },
+   "created": 1798203673.7534783,
+   "after": 0,
+   "handle": "99f98b73-e2c4-49d6-addb-a63aded837ed",
+   "product_url": "https://www.vinzapstore.in/product/99f98b73-e2c4-49d6-addb-a63aded837ed",
+   "file": "9a5676e7.mp4",
+   "thumb": "9a5676e7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1545195957465749"
+    }
+   }
   }
  ],
- "last_post": 1798201841.141894,
+ "last_post": 1798203691.727618,
  "log": [
-  "20:31:15 READY 387f2f4c Disposable Cleaning Cloth Roll Microfiber | Home Decor (auto-approved)",
-  "20:31:24 POSTED facebook@Vinzap-Finds 387f2f4c: 1489917112740834",
-  "20:31:32 STORY POSTED facebook@Vinzap-Finds 387f2f4c",
-  "21:00:51 READY 5b4f0343 Rebound Abdominal Exercise Roller Wheel (auto-approved)",
   "21:00:57 POSTED facebook@Vinzap-Finds 5b4f0343: 1428352113685678_122127581949501659",
   "21:01:03 POSTED facebook@Vijayendra-Singh 5b4f0343: 1317760538089559_122143483053480728",
   "21:30:56 READY ac1ddc8f Manual Fruit Picker Tool With Cotton Bag | Cooking (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:31:22 STORY POSTED facebook@Vinzap-Finds e15990b2",
   "18:00:41 READY 0c972697 Cloth Hanger Garment Coat Hanger With Bar (auto-approved)",
   "18:00:45 POSTED facebook@Vinzap-Finds 0c972697: 1428352113685678_122128235091501659",
-  "18:00:48 POSTED facebook@Vijayendra-Singh 0c972697: 1317760538089559_122144545653480728"
+  "18:00:48 POSTED facebook@Vijayendra-Singh 0c972697: 1317760538089559_122144545653480728",
+  "18:31:31 READY 9a5676e7 Lcd Writing Tablet With Stylus Pen For Kids | Cooking (auto-approved)",
+  "18:31:36 POSTED facebook@Vinzap-Finds 9a5676e7: 1521248559978637",
+  "18:31:43 POSTED youtube 9a5676e7: OuKG7iqX52Q",
+  "18:31:50 STORY POSTED facebook@Vinzap-Finds 9a5676e7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798201841.141894,
+  "facebook@Vinzap-Finds": 1798203691.727618,
   "facebook@Vijayendra-Singh": 1798201841.141894,
-  "youtube": 1798192450.419533
+  "youtube": 1798203691.727618
  },
- "n": 1400
+ "n": 1401
 }
