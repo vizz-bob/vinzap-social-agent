@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "5b4f0343",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Rebound Abdominal Exercise Roller Wheel",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1990,
-    "was": 5970,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Rebound Abdominal Exercise Roller Wheel | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Rebound Abdominal Exercise Roller Wheel"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nRebound Abdominal Exercise Roller Wheel\n✔ Cash on Delivery available\n\nOnly ₹1990 (was ₹5970). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Rebound Abdominal Exercise Roller Wheel",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797953451.3145535,
-     "id": "1428352113685678_122127581949501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797953451.3145535,
-     "id": "1317760538089559_122143483053480728",
-     "dry": false
-    }
-   },
-   "created": 1797953448.5635397,
-   "after": 0,
-   "handle": "a68665e9-8290-4ed9-8840-af9f7e7d0af8",
-   "product_url": "https://www.vinzapstore.in/product/a68665e9-8290-4ed9-8840-af9f7e7d0af8",
-   "file": "5b4f0343.jpg",
-   "thumb": "5b4f0343.jpg"
-  },
-  {
    "id": "ac1ddc8f",
    "status": "scheduled",
    "kind": "reel",
@@ -4449,12 +4395,58 @@
      "id": "2368386643944790"
     }
    }
+  },
+  {
+   "id": "96d2c424",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Self Adhesive Wall Hook Easy To Install",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 24,
+    "was": 72,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Self Adhesive Wall Hook Easy To Install | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Self Adhesive Wall Hook Easy To Install"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSelf Adhesive Wall Hook Easy To Install\n✔ Cash on Delivery available\n\nOnly ₹24 (was ₹72). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Self Adhesive Wall Hook Easy To Install",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798284645.4236465,
+     "id": "1428352113685678_122128411509501659",
+     "dry": false
+    }
+   },
+   "created": 1798284643.048474,
+   "after": 0,
+   "handle": "817d6fea-e718-423d-86b4-87dfab557537",
+   "product_url": "https://www.vinzapstore.in/product/817d6fea-e718-423d-86b4-87dfab557537",
+   "file": "96d2c424.jpg",
+   "thumb": "96d2c424.jpg"
   }
  ],
- "last_post": 1798282898.8005111,
+ "last_post": 1798284645.4236465,
  "log": [
-  "19:15:55 POSTED facebook@Vinzap-Finds 3bf6bdeb: 1428352113685678_122127807153501659",
-  "19:45:59 READY c30c2e03 Long Reach Clothes Hook Rod 86 Cm For Easy | Trending Shorts (auto-approved)",
   "19:46:04 POSTED facebook@Vinzap-Finds c30c2e03: 2117228672320894",
   "19:46:09 POSTED facebook@Vijayendra-Singh c30c2e03: 2394185881382305",
   "19:46:18 STORY POSTED facebook@Vinzap-Finds c30c2e03",
@@ -4652,13 +4644,15 @@
   "16:31:43 POSTED facebook@Vinzap-Finds 357909e7: 1630038442490185",
   "16:31:47 POSTED facebook@Vijayendra-Singh 357909e7: 1162524759918102",
   "16:31:54 STORY POSTED facebook@Vinzap-Finds 357909e7",
-  "16:32:02 STORY POSTED facebook@Vijayendra-Singh 357909e7"
+  "16:32:02 STORY POSTED facebook@Vijayendra-Singh 357909e7",
+  "17:00:45 READY 96d2c424 Self Adhesive Wall Hook Easy To Install (auto-approved)",
+  "17:00:48 POSTED facebook@Vinzap-Finds 96d2c424: 1428352113685678_122128411509501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798282898.8005111,
+  "facebook@Vinzap-Finds": 1798284645.4236465,
   "facebook@Vijayendra-Singh": 1798282898.8005111,
   "youtube": 1798279282.5660002
  },
- "n": 1419
+ "n": 1420
 }
