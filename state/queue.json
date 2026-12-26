@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "f96c69d1",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Cute Cartoon Monster Coin Purse Playful",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 178,
-    "was": 534,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Cute Cartoon Monster Coin Purse Playful | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Cute Cartoon Monster Coin Purse Playful"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCute Cartoon Monster Coin Purse Playful\n✔ Cash on Delivery available\n\nOnly ₹178 (was ₹534). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
-   "title": "Cute Cartoon Monster Coin Purse Playful",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798011043.1921353,
-     "id": "1428352113685678_122127706977501659",
-     "dry": false
-    }
-   },
-   "created": 1798011041.255084,
-   "after": 0,
-   "handle": "a3cd8869-4238-434e-a3b6-26cbde53f8f4",
-   "product_url": "https://www.vinzapstore.in/product/a3cd8869-4238-434e-a3b6-26cbde53f8f4",
-   "file": "f96c69d1.jpg",
-   "thumb": "f96c69d1.jpg"
-  },
-  {
    "id": "1c65f157",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,12 +4389,58 @@
      "id": "1177097554698456"
     }
    }
+  },
+  {
+   "id": "346ce965",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Pistachio Cream Cigar Rolls Luxurious Dubai",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 120,
+    "was": 360,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Pistachio Cream Cigar Rolls Luxurious Dubai | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Pistachio Cream Cigar Rolls Luxurious Dubai"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPistachio Cream Cigar Rolls Luxurious Dubai\n✔ Cash on Delivery available\n\nOnly ₹120 (was ₹360). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #petlovers #petessentials #kitchenhacks #homeessentials",
+   "title": "Pistachio Cream Cigar Rolls Luxurious Dubai",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798295465.9758859,
+     "id": "1428352113685678_122128437945501659",
+     "dry": false
+    }
+   },
+   "created": 1798295463.6401134,
+   "after": 0,
+   "handle": "b8a60c1b-945f-4d37-aaad-048b5eb6e396",
+   "product_url": "https://www.vinzapstore.in/product/b8a60c1b-945f-4d37-aaad-048b5eb6e396",
+   "file": "346ce965.jpg",
+   "thumb": "346ce965.jpg"
   }
  ],
- "last_post": 1798293683.2366116,
+ "last_post": 1798295465.9758859,
  "log": [
-  "22:21:50 POSTED facebook@Vinzap-Finds 64e7c9da: 1428352113685678_122127848205501659",
-  "22:46:40 READY 2e6e0926 2 In 1 Plastic Double Drain Basket Multi | Cooking (auto-approved)",
   "22:46:44 POSTED facebook@Vinzap-Finds 2e6e0926: 1496620906009576",
   "22:46:49 POSTED facebook@Vijayendra-Singh 2e6e0926: 4121454934815009",
   "22:46:58 STORY POSTED facebook@Vinzap-Finds 2e6e0926",
@@ -4640,13 +4638,15 @@
   "19:31:27 POSTED facebook@Vinzap-Finds 71a2fbdc: 1599906465275689",
   "19:31:32 POSTED facebook@Vijayendra-Singh 71a2fbdc: 1534172451932516",
   "19:31:39 STORY POSTED facebook@Vinzap-Finds 71a2fbdc",
-  "19:31:46 STORY POSTED facebook@Vijayendra-Singh 71a2fbdc"
+  "19:31:46 STORY POSTED facebook@Vijayendra-Singh 71a2fbdc",
+  "20:01:05 READY 346ce965 Pistachio Cream Cigar Rolls Luxurious Dubai (auto-approved)",
+  "20:01:10 POSTED facebook@Vinzap-Finds 346ce965: 1428352113685678_122128437945501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798293683.2366116,
+  "facebook@Vinzap-Finds": 1798295465.9758859,
   "facebook@Vijayendra-Singh": 1798293683.2366116,
   "youtube": 1798290088.9752746
  },
- "n": 1425
+ "n": 1426
 }
