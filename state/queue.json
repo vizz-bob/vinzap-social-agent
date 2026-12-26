@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "842d2669",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Crystal Glass Turtle With Plate Tray Set",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 228,
-    "was": 684,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Crystal Glass Turtle With Plate Tray Set | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Crystal Glass Turtle With Plate Tray Set"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCrystal Glass Turtle With Plate Tray Set\n✔ Cash on Delivery available\n\nOnly ₹228 (was ₹684). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Crystal Glass Turtle With Plate Tray Set",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798018258.8089702,
-     "id": "1428352113685678_122127767505501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798018258.8089702,
-     "id": "1317760538089559_122143718343480728",
-     "dry": false
-    }
-   },
-   "created": 1798018256.0499246,
-   "after": 0,
-   "handle": "84362dbc-0bf1-4d72-9199-22074280fb05",
-   "product_url": "https://www.vinzapstore.in/product/84362dbc-0bf1-4d72-9199-22074280fb05",
-   "file": "842d2669.jpg",
-   "thumb": "842d2669.jpg"
-  },
-  {
    "id": "fc09e974",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4385,58 @@
      "id": "1209557611440469"
     }
    }
+  },
+  {
+   "id": "e825c526",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Rebound Abdominal Exercise Roller Wheel",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1990,
+    "was": 5970,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Rebound Abdominal Exercise Roller Wheel | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Rebound Abdominal Exercise Roller Wheel"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRebound Abdominal Exercise Roller Wheel\n✔ Cash on Delivery available\n\nOnly ₹1990 (was ₹5970). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Rebound Abdominal Exercise Roller Wheel",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798302660.8750165,
+     "id": "1428352113685678_122128456851501659",
+     "dry": false
+    }
+   },
+   "created": 1798302659.0851579,
+   "after": 0,
+   "handle": "a68665e9-8290-4ed9-8840-af9f7e7d0af8",
+   "product_url": "https://www.vinzapstore.in/product/a68665e9-8290-4ed9-8840-af9f7e7d0af8",
+   "file": "e825c526.jpg",
+   "thumb": "e825c526.jpg"
   }
  ],
- "last_post": 1798300871.2707787,
+ "last_post": 1798302660.8750165,
  "log": [
-  "12:31:54 STORY POSTED facebook@Vinzap-Finds 1d5b5134",
-  "13:00:42 READY 831d1d2b Kids Serving Tray Fun Cartoon Design (auto-approved)",
   "13:00:46 POSTED facebook@Vinzap-Finds 831d1d2b: 1428352113685678_122127996537501659",
   "13:31:31 READY 05fc6926 Plastic Drying Clothes Clips With Grip | Home Decor Ideas (auto-approved)",
   "13:31:36 POSTED facebook@Vinzap-Finds 05fc6926: 1213602647688550",
@@ -4642,13 +4634,15 @@
   "21:31:11 READY 96d6dec2 Padded Boxing Gloves Comfortable Secure Fit | Home Decor (auto-approved)",
   "21:31:14 POSTED facebook@Vinzap-Finds 96d6dec2: 1726935835507615",
   "21:31:19 POSTED youtube 96d6dec2: U6YF0hnQpVE",
-  "21:31:26 STORY POSTED facebook@Vinzap-Finds 96d6dec2"
+  "21:31:26 STORY POSTED facebook@Vinzap-Finds 96d6dec2",
+  "22:01:00 READY e825c526 Rebound Abdominal Exercise Roller Wheel (auto-approved)",
+  "22:01:03 POSTED facebook@Vinzap-Finds e825c526: 1428352113685678_122128456851501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798300871.2707787,
+  "facebook@Vinzap-Finds": 1798302660.8750165,
   "facebook@Vijayendra-Singh": 1798299051.6568837,
   "youtube": 1798300871.2707787
  },
- "n": 1429
+ "n": 1430
 }
