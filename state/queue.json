@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "fc09e974",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "13 Section Flower Shape Transparent Plastic",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 90,
-    "was": 270,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "13 Section Flower Shape Transparent Plastic | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "13 Section Flower Shape Transparent Plastic"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n13 Section Flower Shape Transparent Plastic\n✔ Cash on Delivery available\n\nOnly ₹90 (was ₹270). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #kitchenhacks #homeessentials",
-   "title": "13 Section Flower Shape Transparent Plastic | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798020074.3266723,
-     "id": "1172616141847655",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798020074.3266723,
-     "id": "IszO9fe5ons",
-     "dry": false
-    }
-   },
-   "created": 1798020056.910923,
-   "after": 0,
-   "handle": "44aed691-cbde-41b0-8e55-31e19506ab08",
-   "product_url": "https://www.vinzapstore.in/product/44aed691-cbde-41b0-8e55-31e19506ab08",
-   "file": "fc09e974.mp4",
-   "thumb": "fc09e974_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1577468567542022"
-    }
-   }
-  },
-  {
    "id": "8c2d5b70",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/a68665e9-8290-4ed9-8840-af9f7e7d0af8",
    "file": "e825c526.jpg",
    "thumb": "e825c526.jpg"
+  },
+  {
+   "id": "246de0c4",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Baby Walking Support First Steps Harness",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 240,
+    "was": 720,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Baby Walking Support First Steps Harness | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Baby Walking Support First Steps Harness"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBaby Walking Support First Steps Harness\n✔ Cash on Delivery available\n\nOnly ₹240 (was ₹720). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Baby Walking Support First Steps Harness | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798304465.05916,
+     "id": "1547558333893430",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798304465.05916,
+     "id": "3326922294159116",
+     "dry": false
+    }
+   },
+   "created": 1798304444.5254095,
+   "after": 0,
+   "handle": "0da9c1bc-5766-47b2-a764-5865585f776d",
+   "product_url": "https://www.vinzapstore.in/product/0da9c1bc-5766-47b2-a764-5865585f776d",
+   "file": "246de0c4.mp4",
+   "thumb": "246de0c4_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1197514903164280"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "2840153833053777"
+    }
+   }
   }
  ],
- "last_post": 1798302660.8750165,
+ "last_post": 1798304465.05916,
  "log": [
-  "13:00:46 POSTED facebook@Vinzap-Finds 831d1d2b: 1428352113685678_122127996537501659",
-  "13:31:31 READY 05fc6926 Plastic Drying Clothes Clips With Grip | Home Decor Ideas (auto-approved)",
-  "13:31:36 POSTED facebook@Vinzap-Finds 05fc6926: 1213602647688550",
-  "13:31:40 POSTED facebook@Vijayendra-Singh 05fc6926: 1202366975582464",
-  "13:31:48 STORY POSTED facebook@Vinzap-Finds 05fc6926",
   "13:31:55 STORY POSTED facebook@Vijayendra-Singh 05fc6926",
   "14:01:21 READY fa8c7141 Large Carry Hand Bag Spacious Design (auto-approved)",
   "14:01:25 POSTED facebook@Vinzap-Finds fa8c7141: 1428352113685678_122128004211501659",
@@ -4636,13 +4635,18 @@
   "21:31:19 POSTED youtube 96d6dec2: U6YF0hnQpVE",
   "21:31:26 STORY POSTED facebook@Vinzap-Finds 96d6dec2",
   "22:01:00 READY e825c526 Rebound Abdominal Exercise Roller Wheel (auto-approved)",
-  "22:01:03 POSTED facebook@Vinzap-Finds e825c526: 1428352113685678_122128456851501659"
+  "22:01:03 POSTED facebook@Vinzap-Finds e825c526: 1428352113685678_122128456851501659",
+  "22:31:05 READY 246de0c4 Baby Walking Support First Steps Harness | Trending Shorts (auto-approved)",
+  "22:31:08 POSTED facebook@Vinzap-Finds 246de0c4: 1547558333893430",
+  "22:31:11 POSTED facebook@Vijayendra-Singh 246de0c4: 3326922294159116",
+  "22:31:18 STORY POSTED facebook@Vinzap-Finds 246de0c4",
+  "22:31:26 STORY POSTED facebook@Vijayendra-Singh 246de0c4"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798302660.8750165,
-  "facebook@Vijayendra-Singh": 1798299051.6568837,
+  "facebook@Vinzap-Finds": 1798304465.05916,
+  "facebook@Vijayendra-Singh": 1798304465.05916,
   "youtube": 1798300871.2707787
  },
- "n": 1430
+ "n": 1431
 }
