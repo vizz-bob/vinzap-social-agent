@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "44b94cf8",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Car Bike Tubeless Tire Repair Nails",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 36,
-    "was": 108,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Car Bike Tubeless Tire Repair Nails | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Car Bike Tubeless Tire Repair Nails"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCar Bike Tubeless Tire Repair Nails\n✔ Cash on Delivery available\n\nOnly ₹36 (was ₹108). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
-   "title": "Car Bike Tubeless Tire Repair Nails | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797948069.37234,
-     "id": "1171856985655044",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797948069.37234,
-     "id": "1124392470644931",
-     "dry": false
-    }
-   },
-   "created": 1797948045.3030784,
-   "after": 0,
-   "handle": "5747d342-b667-4e60-ac4d-aaa3f5392f3f",
-   "product_url": "https://www.vinzapstore.in/product/5747d342-b667-4e60-ac4d-aaa3f5392f3f",
-   "file": "44b94cf8.mp4",
-   "thumb": "44b94cf8_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "3828752800595845"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "4738123899800391"
-    }
-   }
-  },
-  {
    "id": "b68488c9",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/4fe20a6d-bf89-414d-8571-103517b70244",
    "file": "1b14ec6f.jpg",
    "thumb": "1b14ec6f.jpg"
+  },
+  {
+   "id": "b617f415",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Baby Headband Elastic Floral Design",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 32,
+    "was": 96,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Baby Headband Elastic Floral Design | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Baby Headband Elastic Floral Design"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBaby Headband Elastic Floral Design\n✔ Cash on Delivery available\n\nOnly ₹32 (was ₹96). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Baby Headband Elastic Floral Design | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798279282.5660002,
+     "id": "1436520668294850",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798279282.5660002,
+     "id": "UVTUhlvoMxA",
+     "dry": false
+    }
+   },
+   "created": 1798279262.7779307,
+   "after": 0,
+   "handle": "97583273-35db-470a-beee-5e60d56f5444",
+   "product_url": "https://www.vinzapstore.in/product/97583273-35db-470a-beee-5e60d56f5444",
+   "file": "b617f415.mp4",
+   "thumb": "b617f415_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1047553087716973"
+    }
+   }
   }
  ],
- "last_post": 1798277438.940199,
+ "last_post": 1798279282.5660002,
  "log": [
-  "17:31:46 READY 71db083a Water Jug With Tap Dispenser 3. Plastic | Cooking (auto-approved)",
-  "17:31:51 POSTED facebook@Vinzap-Finds 71db083a: 1041713811669688",
-  "17:32:01 STORY POSTED facebook@Vinzap-Finds 71db083a",
-  "18:00:55 READY ce420307 Golden Cartoon Spoon Set Tableware (auto-approved)",
   "18:00:59 POSTED facebook@Vinzap-Finds ce420307: 1428352113685678_122127793749501659",
   "18:01:02 POSTED facebook@Vijayendra-Singh ce420307: 1317760538089559_122143814127480728",
   "18:47:22 READY 1ca1bebe Kids Watercolour Painting Book Dinosaur | Home Essentials (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:52 STORY POSTED facebook@Vinzap-Finds e0fc3fd7",
   "15:00:38 READY 1b14ec6f Tubeless Tire Repair Nails Quick Fix (auto-approved)",
   "15:00:42 POSTED facebook@Vinzap-Finds 1b14ec6f: 1428352113685678_122128392231501659",
-  "15:00:46 POSTED facebook@Vijayendra-Singh 1b14ec6f: 1317760538089559_122144833605480728"
+  "15:00:46 POSTED facebook@Vijayendra-Singh 1b14ec6f: 1317760538089559_122144833605480728",
+  "15:31:22 READY b617f415 Baby Headband Elastic Floral Design | Kitchen Hacks (auto-approved)",
+  "15:31:26 POSTED facebook@Vinzap-Finds b617f415: 1436520668294850",
+  "15:31:33 POSTED youtube b617f415: UVTUhlvoMxA",
+  "15:31:42 STORY POSTED facebook@Vinzap-Finds b617f415"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798277438.940199,
+  "facebook@Vinzap-Finds": 1798279282.5660002,
   "facebook@Vijayendra-Singh": 1798277438.940199,
-  "youtube": 1798268038.9853096
+  "youtube": 1798279282.5660002
  },
- "n": 1416
+ "n": 1417
 }
