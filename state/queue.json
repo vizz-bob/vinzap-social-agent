@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "387f2f4c",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Disposable Cleaning Cloth Roll Microfiber",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 296,
-    "was": 888,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Disposable Cleaning Cloth Roll Microfiber | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Disposable Cleaning Cloth Roll Microfiber"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nDisposable Cleaning Cloth Roll Microfiber\n✔ Cash on Delivery available\n\nOnly ₹296 (was ₹888). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #homedecor #homedecorideas",
-   "title": "Disposable Cleaning Cloth Roll Microfiber | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797951675.9080422,
-     "id": "1489917112740834",
-     "dry": false
-    }
-   },
-   "created": 1797951650.2809384,
-   "after": 0,
-   "handle": "9f937bb0-477c-4593-990b-c88e30e49827",
-   "product_url": "https://www.vinzapstore.in/product/9f937bb0-477c-4593-990b-c88e30e49827",
-   "file": "387f2f4c.mp4",
-   "thumb": "387f2f4c_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1725385255834705"
-    }
-   }
-  },
-  {
    "id": "5b4f0343",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/8e3dbbe6-8384-4c8e-889f-386e3016fd98",
    "file": "12b20ee5.jpg",
    "thumb": "12b20ee5.jpg"
+  },
+  {
+   "id": "357909e7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3 Digit Combination Helmet Cable Lock",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 150,
+    "was": 450,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "3 Digit Combination Helmet Cable Lock | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3 Digit Combination Helmet Cable Lock"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n3 Digit Combination Helmet Cable Lock\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "3 Digit Combination Helmet Cable Lock | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798282898.8005111,
+     "id": "1630038442490185",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798282898.8005111,
+     "id": "1162524759918102",
+     "dry": false
+    }
+   },
+   "created": 1798282879.7485988,
+   "after": 0,
+   "handle": "0dcc4ab0-958b-4771-8a0d-5a3b92916eeb",
+   "product_url": "https://www.vinzapstore.in/product/0dcc4ab0-958b-4771-8a0d-5a3b92916eeb",
+   "file": "357909e7.mp4",
+   "thumb": "357909e7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2238156533499835"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "2368386643944790"
+    }
+   }
   }
  ],
- "last_post": 1798281043.7453022,
+ "last_post": 1798282898.8005111,
  "log": [
-  "18:47:22 READY 1ca1bebe Kids Watercolour Painting Book Dinosaur | Home Essentials (auto-approved)",
-  "18:47:26 POSTED facebook@Vinzap-Finds 1ca1bebe: 1927432048238751",
-  "18:47:31 POSTED youtube 1ca1bebe: 3knZkMxjkxM",
-  "18:47:38 STORY POSTED facebook@Vinzap-Finds 1ca1bebe",
-  "19:15:50 READY 3bf6bdeb Grinder 150W For Coffee Spice And Mas (auto-approved)",
   "19:15:55 POSTED facebook@Vinzap-Finds 3bf6bdeb: 1428352113685678_122127807153501659",
   "19:45:59 READY c30c2e03 Long Reach Clothes Hook Rod 86 Cm For Easy | Trending Shorts (auto-approved)",
   "19:46:04 POSTED facebook@Vinzap-Finds c30c2e03: 2117228672320894",
@@ -4642,13 +4647,18 @@
   "15:31:33 POSTED youtube b617f415: UVTUhlvoMxA",
   "15:31:42 STORY POSTED facebook@Vinzap-Finds b617f415",
   "16:00:43 READY 12b20ee5 Fancy Shape Chalkboard Sticker Labels (auto-approved)",
-  "16:00:46 POSTED facebook@Vinzap-Finds 12b20ee5: 1428352113685678_122128402521501659"
+  "16:00:46 POSTED facebook@Vinzap-Finds 12b20ee5: 1428352113685678_122128402521501659",
+  "16:31:38 READY 357909e7 3 Digit Combination Helmet Cable Lock | Kitchen Gadgets (auto-approved)",
+  "16:31:43 POSTED facebook@Vinzap-Finds 357909e7: 1630038442490185",
+  "16:31:47 POSTED facebook@Vijayendra-Singh 357909e7: 1162524759918102",
+  "16:31:54 STORY POSTED facebook@Vinzap-Finds 357909e7",
+  "16:32:02 STORY POSTED facebook@Vijayendra-Singh 357909e7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798281043.7453022,
-  "facebook@Vijayendra-Singh": 1798277438.940199,
+  "facebook@Vinzap-Finds": 1798282898.8005111,
+  "facebook@Vijayendra-Singh": 1798282898.8005111,
   "youtube": 1798279282.5660002
  },
- "n": 1418
+ "n": 1419
 }
