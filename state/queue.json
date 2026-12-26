@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "6b205656",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Car Seat Protector 104 X 48 Cm Baby Child",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 298,
-    "was": 894,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Car Seat Protector 104 X 48 Cm Baby Child | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Car Seat Protector 104 X 48 Cm Baby Child"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCar Seat Protector 104 X 48 Cm Baby Child\n✔ Cash on Delivery available\n\nOnly ₹298 (was ₹894). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Car Seat Protector 104 X 48 Cm Baby Child",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797946274.9259458,
-     "id": "1428352113685678_122127559965501659",
-     "dry": false
-    }
-   },
-   "created": 1797946272.6840746,
-   "after": 0,
-   "handle": "2d70b7ca-4fbf-43d9-9f7c-291bed967692",
-   "product_url": "https://www.vinzapstore.in/product/2d70b7ca-4fbf-43d9-9f7c-291bed967692",
-   "file": "6b205656.jpg",
-   "thumb": "6b205656.jpg"
-  },
-  {
    "id": "44b94cf8",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1179686627804740"
     }
    }
+  },
+  {
+   "id": "1b14ec6f",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Tubeless Tire Repair Nails Quick Fix",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 36,
+    "was": 108,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Tubeless Tire Repair Nails Quick Fix | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Tubeless Tire Repair Nails Quick Fix"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTubeless Tire Repair Nails Quick Fix\n✔ Cash on Delivery available\n\nOnly ₹36 (was ₹108). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
+   "title": "Tubeless Tire Repair Nails Quick Fix",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798277438.940199,
+     "id": "1428352113685678_122128392231501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798277438.940199,
+     "id": "1317760538089559_122144833605480728",
+     "dry": false
+    }
+   },
+   "created": 1798277436.6353211,
+   "after": 0,
+   "handle": "4fe20a6d-bf89-414d-8571-103517b70244",
+   "product_url": "https://www.vinzapstore.in/product/4fe20a6d-bf89-414d-8571-103517b70244",
+   "file": "1b14ec6f.jpg",
+   "thumb": "1b14ec6f.jpg"
   }
  ],
- "last_post": 1798275699.9819806,
+ "last_post": 1798277438.940199,
  "log": [
-  "16:31:43 STORY POSTED facebook@Vijayendra-Singh afdb7ea6",
-  "17:00:49 READY 5906a3fd Suit Cover Space Saving Non Woven Clothes (auto-approved)",
-  "17:00:54 POSTED facebook@Vinzap-Finds 5906a3fd: 1428352113685678_122127786741501659",
   "17:31:46 READY 71db083a Water Jug With Tap Dispenser 3. Plastic | Cooking (auto-approved)",
   "17:31:51 POSTED facebook@Vinzap-Finds 71db083a: 1041713811669688",
   "17:32:01 STORY POSTED facebook@Vinzap-Finds 71db083a",
@@ -4640,13 +4643,16 @@
   "14:01:01 POSTED facebook@Vinzap-Finds d1ae60fe: 1428352113685678_122128384899501659",
   "14:31:39 READY e0fc3fd7 2 In 1 Egg Cutter Slicer And Wedger | Home Decor (auto-approved)",
   "14:31:44 POSTED facebook@Vinzap-Finds e0fc3fd7: 29500250556309768",
-  "14:31:52 STORY POSTED facebook@Vinzap-Finds e0fc3fd7"
+  "14:31:52 STORY POSTED facebook@Vinzap-Finds e0fc3fd7",
+  "15:00:38 READY 1b14ec6f Tubeless Tire Repair Nails Quick Fix (auto-approved)",
+  "15:00:42 POSTED facebook@Vinzap-Finds 1b14ec6f: 1428352113685678_122128392231501659",
+  "15:00:46 POSTED facebook@Vijayendra-Singh 1b14ec6f: 1317760538089559_122144833605480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798275699.9819806,
-  "facebook@Vijayendra-Singh": 1798272084.877883,
-  "youtube": 1798268458.9853096
+  "facebook@Vinzap-Finds": 1798277438.940199,
+  "facebook@Vijayendra-Singh": 1798277438.940199,
+  "youtube": 1798268038.9853096
  },
- "n": 1415
+ "n": 1416
 }
