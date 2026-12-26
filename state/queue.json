@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "1febe182",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Dessert Knife Set For Parties",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 96,
-    "was": 288,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Plastic Dessert Knife Set For Parties | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Dessert Knife Set For Parties"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPlastic Dessert Knife Set For Parties\n✔ Cash on Delivery available\n\nOnly ₹96 (was ₹288). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
-   "title": "Plastic Dessert Knife Set For Parties | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797940875.6244733,
-     "id": "4771840116426528",
-     "dry": false
-    }
-   },
-   "created": 1797940854.312023,
-   "after": 0,
-   "handle": "909389b0-aad0-4868-ab0c-7ce973c44882",
-   "product_url": "https://www.vinzapstore.in/product/909389b0-aad0-4868-ab0c-7ce973c44882",
-   "file": "1febe182.mp4",
-   "thumb": "1febe182_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1552184490128845"
-    }
-   }
-  },
-  {
    "id": "7c8aa88f",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
    "file": "ff5cf8aa.jpg",
    "thumb": "ff5cf8aa.jpg"
+  },
+  {
+   "id": "afec57fa",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Organizer Bag Lightweight Storage",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 234,
+    "was": 702,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Travel Organizer Bag Lightweight Storage | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Organizer Bag Lightweight Storage"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Organizer Bag Lightweight Storage\n✔ Cash on Delivery available\n\nOnly ₹234 (was ₹702). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #kitchenhacks #homeessentials",
+   "title": "Travel Organizer Bag Lightweight Storage | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798272084.877883,
+     "id": "976553275542121",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798272084.877883,
+     "id": "1977615993405529",
+     "dry": false
+    }
+   },
+   "created": 1798272066.305026,
+   "after": 0,
+   "handle": "eec110b3-bff6-411d-87b1-e253af7ef720",
+   "product_url": "https://www.vinzapstore.in/product/eec110b3-bff6-411d-87b1-e253af7ef720",
+   "file": "afec57fa.mp4",
+   "thumb": "afec57fa_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1917918406070036"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1196605809372198"
+    }
+   }
   }
  ],
- "last_post": 1798270270.4021351,
+ "last_post": 1798272084.877883,
  "log": [
-  "15:31:14 READY fc09e974 13 Section Flower Shape Transparent Plastic | Kitchen Hacks (auto-approved)",
-  "15:31:21 POSTED facebook@Vinzap-Finds fc09e974: 1172616141847655",
-  "15:31:25 POSTED youtube fc09e974: IszO9fe5ons",
-  "15:31:32 STORY POSTED facebook@Vinzap-Finds fc09e974",
-  "16:00:49 READY 8c2d5b70 Washing Machine Floating Hair Lint Catcher (auto-approved)",
   "16:00:52 POSTED facebook@Vinzap-Finds 8c2d5b70: 1428352113685678_122127777489501659",
   "16:31:12 READY afdb7ea6 Square Retro Sunglasses Oversized Gradient | Kitchen Gadgets (auto-approved)",
   "16:31:16 POSTED facebook@Vinzap-Finds afdb7ea6: 1744447803970358",
@@ -4642,13 +4647,18 @@
   "12:31:07 POSTED youtube f6978be2: 7lK-0Pypx3E",
   "12:31:14 STORY POSTED facebook@Vinzap-Finds f6978be2",
   "13:01:10 READY ff5cf8aa Ball Design Car Push Start Button Cover (auto-approved)",
-  "13:01:13 POSTED facebook@Vinzap-Finds ff5cf8aa: 1428352113685678_122128377465501659"
+  "13:01:13 POSTED facebook@Vinzap-Finds ff5cf8aa: 1428352113685678_122128377465501659",
+  "13:31:24 READY afec57fa Travel Organizer Bag Lightweight Storage | Kitchen Hacks (auto-approved)",
+  "13:31:28 POSTED facebook@Vinzap-Finds afec57fa: 976553275542121",
+  "13:31:32 POSTED facebook@Vijayendra-Singh afec57fa: 1977615993405529",
+  "13:31:40 STORY POSTED facebook@Vinzap-Finds afec57fa",
+  "13:31:46 STORY POSTED facebook@Vijayendra-Singh afec57fa"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798270270.4021351,
-  "facebook@Vijayendra-Singh": 1798266643.5288386,
+  "facebook@Vinzap-Finds": 1798272084.877883,
+  "facebook@Vijayendra-Singh": 1798272084.877883,
   "youtube": 1798268458.9853096
  },
- "n": 1412
+ "n": 1413
 }
