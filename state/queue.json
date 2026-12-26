@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "1fb95f96",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797937255.7192724,
-     "id": "1695578842026466",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797937255.7192724,
-     "id": "1229558359411802",
-     "dry": false
-    }
-   },
-   "created": 1797937240.561069,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "1fb95f96.mp4",
-   "thumb": "1fb95f96_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "994252000194996"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "30372329572368290"
-    }
-   }
-  },
-  {
    "id": "85f22c68",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
    "file": "a5a9fa39.jpg",
    "thumb": "a5a9fa39.jpg"
+  },
+  {
+   "id": "f6978be2",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Home Repairing Tool Kit With Hammer Pliers",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1930,
+    "was": 5790,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Home Repairing Tool Kit With Hammer Pliers | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Home Repairing Tool Kit With Hammer Pliers"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nHome Repairing Tool Kit With Hammer Pliers\n✔ Cash on Delivery available\n\nOnly ₹1930 (was ₹5790). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "Home Repairing Tool Kit With Hammer Pliers | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798268458.9853096,
+     "id": "928686906974640",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798268458.9853096,
+     "id": "7lK-0Pypx3E",
+     "dry": false
+    }
+   },
+   "created": 1798268443.9833233,
+   "after": 0,
+   "handle": "d7c07f77-4957-4720-a8bc-b3d7a283424e",
+   "product_url": "https://www.vinzapstore.in/product/d7c07f77-4957-4720-a8bc-b3d7a283424e",
+   "file": "f6978be2.mp4",
+   "thumb": "f6978be2_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "3037295086610388"
+    }
+   }
   }
  ],
- "last_post": 1798266643.5288386,
+ "last_post": 1798268458.9853096,
  "log": [
-  "14:31:15 READY 91f322a7 Blanket Storage Bag Large 60X47X33 Cm | Home Decor (auto-approved)",
-  "14:31:19 POSTED facebook@Vinzap-Finds 91f322a7: 1944521700262021",
-  "14:31:28 STORY POSTED facebook@Vinzap-Finds 91f322a7",
-  "15:00:58 READY 842d2669 Crystal Glass Turtle With Plate Tray Set (auto-approved)",
   "15:01:01 POSTED facebook@Vinzap-Finds 842d2669: 1428352113685678_122127767505501659",
   "15:01:05 POSTED facebook@Vijayendra-Singh 842d2669: 1317760538089559_122143718343480728",
   "15:31:14 READY fc09e974 13 Section Flower Shape Transparent Plastic | Kitchen Hacks (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:45 STORY POSTED facebook@Vijayendra-Singh 0b005403",
   "12:00:43 READY a5a9fa39 Electric Toothbrush (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds a5a9fa39: 1428352113685678_122128370703501659",
-  "12:00:51 POSTED facebook@Vijayendra-Singh a5a9fa39: 1317760538089559_122144805843480728"
+  "12:00:51 POSTED facebook@Vijayendra-Singh a5a9fa39: 1317760538089559_122144805843480728",
+  "12:30:58 READY f6978be2 Home Repairing Tool Kit With Hammer Pliers | Kitchen Organization (auto-approved)",
+  "12:31:03 POSTED facebook@Vinzap-Finds f6978be2: 928686906974640",
+  "12:31:07 POSTED youtube f6978be2: 7lK-0Pypx3E",
+  "12:31:14 STORY POSTED facebook@Vinzap-Finds f6978be2"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798266643.5288386,
+  "facebook@Vinzap-Finds": 1798268458.9853096,
   "facebook@Vijayendra-Singh": 1798266643.5288386,
-  "youtube": 1798214047.200611
+  "youtube": 1798268458.9853096
  },
- "n": 1410
+ "n": 1411
 }
