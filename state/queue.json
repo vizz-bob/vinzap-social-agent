@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "1fc624a3",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Washing Machine Anti Vibration Noise",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 30,
-    "was": 90,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Washing Machine Anti Vibration Noise | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Washing Machine Anti Vibration Noise"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nWashing Machine Anti Vibration Noise\n✔ Cash on Delivery available\n\nOnly ₹30 (was ₹90). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Washing Machine Anti Vibration Noise",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797935439.1559668,
-     "id": "1428352113685678_122127527985501659",
-     "dry": false
-    }
-   },
-   "created": 1797935437.1146526,
-   "after": 0,
-   "handle": "f1a42752-55b7-41b1-a8a7-796b2aa0b0d4",
-   "product_url": "https://www.vinzapstore.in/product/f1a42752-55b7-41b1-a8a7-796b2aa0b0d4",
-   "file": "1fc624a3.jpg",
-   "thumb": "1fc624a3.jpg"
-  },
-  {
    "id": "1fb95f96",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1010499288448070"
     }
    }
+  },
+  {
+   "id": "a5a9fa39",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 444,
+    "was": 899,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Toothbrush | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Toothbrush",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798266643.5288386,
+     "id": "1428352113685678_122128370703501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798266643.5288386,
+     "id": "1317760538089559_122144805843480728",
+     "dry": false
+    }
+   },
+   "created": 1798266641.4007661,
+   "after": 0,
+   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "file": "a5a9fa39.jpg",
+   "thumb": "a5a9fa39.jpg"
   }
  ],
- "last_post": 1798218078.6547139,
+ "last_post": 1798266643.5288386,
  "log": [
-  "13:31:32 STORY POSTED facebook@Vijayendra-Singh 1c65f157",
-  "14:00:39 READY d414df30 Elastic Hairband Set Gentle Grip Vibrant (auto-approved)",
-  "14:00:42 POSTED facebook@Vinzap-Finds d414df30: 1428352113685678_122127714495501659",
   "14:31:15 READY 91f322a7 Blanket Storage Bag Large 60X47X33 Cm | Home Decor (auto-approved)",
   "14:31:19 POSTED facebook@Vinzap-Finds 91f322a7: 1944521700262021",
   "14:31:28 STORY POSTED facebook@Vinzap-Finds 91f322a7",
@@ -4640,13 +4643,16 @@
   "22:31:25 POSTED facebook@Vinzap-Finds 0b005403: 1465606109076976",
   "22:31:29 POSTED facebook@Vijayendra-Singh 0b005403: 1185144287492617",
   "22:31:37 STORY POSTED facebook@Vinzap-Finds 0b005403",
-  "22:31:45 STORY POSTED facebook@Vijayendra-Singh 0b005403"
+  "22:31:45 STORY POSTED facebook@Vijayendra-Singh 0b005403",
+  "12:00:43 READY a5a9fa39 Electric Toothbrush (auto-approved)",
+  "12:00:47 POSTED facebook@Vinzap-Finds a5a9fa39: 1428352113685678_122128370703501659",
+  "12:00:51 POSTED facebook@Vijayendra-Singh a5a9fa39: 1317760538089559_122144805843480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798218078.6547139,
-  "facebook@Vijayendra-Singh": 1798218078.6547139,
-  "youtube": 1798214467.200611
+  "facebook@Vinzap-Finds": 1798266643.5288386,
+  "facebook@Vijayendra-Singh": 1798266643.5288386,
+  "youtube": 1798214047.200611
  },
- "n": 1409
+ "n": 1410
 }
