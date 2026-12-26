@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "d5fa40d7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Paper Cutter Knife Set Precise Cutting Tool",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 152,
-    "was": 456,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Paper Cutter Knife Set Precise Cutting Tool | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Paper Cutter Knife Set Precise Cutting Tool"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPaper Cutter Knife Set Precise Cutting Tool\n✔ Cash on Delivery available\n\nOnly ₹152 (was ₹456). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Paper Cutter Knife Set Precise Cutting Tool | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797944491.3718767,
-     "id": "1475007131407011",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797944491.3718767,
-     "id": "iuam2W-LmiA",
-     "dry": false
-    }
-   },
-   "created": 1797944471.8333716,
-   "after": 0,
-   "handle": "93a447e5-cc26-4594-b42e-3401ad4ecbe7",
-   "product_url": "https://www.vinzapstore.in/product/93a447e5-cc26-4594-b42e-3401ad4ecbe7",
-   "file": "d5fa40d7.mp4",
-   "thumb": "d5fa40d7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1805530803889462"
-    }
-   }
-  },
-  {
    "id": "6b205656",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/b42b772f-3026-4874-80ea-5ba22df9d17a",
    "file": "d1ae60fe.jpg",
    "thumb": "d1ae60fe.jpg"
+  },
+  {
+   "id": "e0fc3fd7",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "2 In 1 Egg Cutter Slicer And Wedger",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 122,
+    "was": 366,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "2 In 1 Egg Cutter Slicer And Wedger | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "2 In 1 Egg Cutter Slicer And Wedger"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Egg Cutter Slicer And Wedger\n✔ Cash on Delivery available\n\nOnly ₹122 (was ₹366). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "2 In 1 Egg Cutter Slicer And Wedger | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798275699.9819806,
+     "id": "29500250556309768",
+     "dry": false
+    }
+   },
+   "created": 1798275680.141824,
+   "after": 0,
+   "handle": "79776ed6-b2ad-4d43-bb39-dc26d69e64d1",
+   "product_url": "https://www.vinzapstore.in/product/79776ed6-b2ad-4d43-bb39-dc26d69e64d1",
+   "file": "e0fc3fd7.mp4",
+   "thumb": "e0fc3fd7_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1179686627804740"
+    }
+   }
   }
  ],
- "last_post": 1798273857.7291617,
+ "last_post": 1798275699.9819806,
  "log": [
-  "16:31:16 POSTED facebook@Vinzap-Finds afdb7ea6: 1744447803970358",
-  "16:31:20 POSTED facebook@Vijayendra-Singh afdb7ea6: 1486328766990903",
-  "16:31:32 STORY POSTED facebook@Vinzap-Finds afdb7ea6",
   "16:31:43 STORY POSTED facebook@Vijayendra-Singh afdb7ea6",
   "17:00:49 READY 5906a3fd Suit Cover Space Saving Non Woven Clothes (auto-approved)",
   "17:00:54 POSTED facebook@Vinzap-Finds 5906a3fd: 1428352113685678_122127786741501659",
@@ -4646,13 +4637,16 @@
   "13:31:40 STORY POSTED facebook@Vinzap-Finds afec57fa",
   "13:31:46 STORY POSTED facebook@Vijayendra-Singh afec57fa",
   "14:00:57 READY d1ae60fe Round Multi Clip Drying Hanger For Socks (auto-approved)",
-  "14:01:01 POSTED facebook@Vinzap-Finds d1ae60fe: 1428352113685678_122128384899501659"
+  "14:01:01 POSTED facebook@Vinzap-Finds d1ae60fe: 1428352113685678_122128384899501659",
+  "14:31:39 READY e0fc3fd7 2 In 1 Egg Cutter Slicer And Wedger | Home Decor (auto-approved)",
+  "14:31:44 POSTED facebook@Vinzap-Finds e0fc3fd7: 29500250556309768",
+  "14:31:52 STORY POSTED facebook@Vinzap-Finds e0fc3fd7"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798273857.7291617,
+  "facebook@Vinzap-Finds": 1798275699.9819806,
   "facebook@Vijayendra-Singh": 1798272084.877883,
   "youtube": 1798268458.9853096
  },
- "n": 1414
+ "n": 1415
 }
