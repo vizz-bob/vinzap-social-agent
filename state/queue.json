@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "b68488c9",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Baby Walking Assistance Belt Supportive",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 198,
-    "was": 594,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Baby Walking Assistance Belt Supportive | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Baby Walking Assistance Belt Supportive"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBaby Walking Assistance Belt Supportive\n✔ Cash on Delivery available\n\nOnly ₹198 (was ₹594). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Baby Walking Assistance Belt Supportive",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797949887.1716955,
-     "id": "1428352113685678_122127570303501659",
-     "dry": false
-    }
-   },
-   "created": 1797949884.7916942,
-   "after": 0,
-   "handle": "761ede92-ff1d-4636-be39-b138d3533c83",
-   "product_url": "https://www.vinzapstore.in/product/761ede92-ff1d-4636-be39-b138d3533c83",
-   "file": "b68488c9.jpg",
-   "thumb": "b68488c9.jpg"
-  },
-  {
    "id": "387f2f4c",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "1047553087716973"
     }
    }
+  },
+  {
+   "id": "12b20ee5",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fancy Shape Chalkboard Sticker Labels",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 96,
+    "was": 288,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Fancy Shape Chalkboard Sticker Labels | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fancy Shape Chalkboard Sticker Labels"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFancy Shape Chalkboard Sticker Labels\n✔ Cash on Delivery available\n\nOnly ₹96 (was ₹288). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Fancy Shape Chalkboard Sticker Labels",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798281043.7453022,
+     "id": "1428352113685678_122128402521501659",
+     "dry": false
+    }
+   },
+   "created": 1798281041.2847514,
+   "after": 0,
+   "handle": "8e3dbbe6-8384-4c8e-889f-386e3016fd98",
+   "product_url": "https://www.vinzapstore.in/product/8e3dbbe6-8384-4c8e-889f-386e3016fd98",
+   "file": "12b20ee5.jpg",
+   "thumb": "12b20ee5.jpg"
   }
  ],
- "last_post": 1798279282.5660002,
+ "last_post": 1798281043.7453022,
  "log": [
-  "18:00:59 POSTED facebook@Vinzap-Finds ce420307: 1428352113685678_122127793749501659",
-  "18:01:02 POSTED facebook@Vijayendra-Singh ce420307: 1317760538089559_122143814127480728",
   "18:47:22 READY 1ca1bebe Kids Watercolour Painting Book Dinosaur | Home Essentials (auto-approved)",
   "18:47:26 POSTED facebook@Vinzap-Finds 1ca1bebe: 1927432048238751",
   "18:47:31 POSTED youtube 1ca1bebe: 3knZkMxjkxM",
@@ -4642,13 +4640,15 @@
   "15:31:22 READY b617f415 Baby Headband Elastic Floral Design | Kitchen Hacks (auto-approved)",
   "15:31:26 POSTED facebook@Vinzap-Finds b617f415: 1436520668294850",
   "15:31:33 POSTED youtube b617f415: UVTUhlvoMxA",
-  "15:31:42 STORY POSTED facebook@Vinzap-Finds b617f415"
+  "15:31:42 STORY POSTED facebook@Vinzap-Finds b617f415",
+  "16:00:43 READY 12b20ee5 Fancy Shape Chalkboard Sticker Labels (auto-approved)",
+  "16:00:46 POSTED facebook@Vinzap-Finds 12b20ee5: 1428352113685678_122128402521501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798279282.5660002,
+  "facebook@Vinzap-Finds": 1798281043.7453022,
   "facebook@Vijayendra-Singh": 1798277438.940199,
   "youtube": 1798279282.5660002
  },
- "n": 1417
+ "n": 1418
 }
