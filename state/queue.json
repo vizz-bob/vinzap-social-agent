@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "b75b9d29",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Travel Hygiene Kit 3 In 1 Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 48,
-    "was": 144,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Travel Hygiene Kit 3 In 1 Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nTravel Hygiene Kit 3 In 1 Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797959020.6194787,
-     "id": "1967424638001160",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1797959020.6194787,
-     "id": "1705133961316054",
-     "dry": false
-    }
-   },
-   "created": 1797958999.30505,
-   "after": 0,
-   "handle": "76ebb78c-154d-44e4-baed-0254888fc1e5",
-   "product_url": "https://www.vinzapstore.in/product/76ebb78c-154d-44e4-baed-0254888fc1e5",
-   "file": "b75b9d29.mp4",
-   "thumb": "b75b9d29_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1951018502547354"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1531302265045037"
-    }
-   }
-  },
-  {
    "id": "f2be2826",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/bce03615-85fb-4cdb-ba58-51a8ed664dc7",
    "file": "b4abcfd8.jpg",
    "thumb": "b4abcfd8.jpg"
+  },
+  {
+   "id": "0f6f0ba3",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Juicer Easy To Use",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 618,
+    "was": 1854,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Juicer Easy To Use | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Juicer Easy To Use"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nJuicer Easy To Use\n✔ Cash on Delivery available\n\nOnly ₹618 (was ₹1854). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Juicer Easy To Use | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798290088.9752746,
+     "id": "1684743213120460",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798290088.9752746,
+     "id": "HFhNJJlkAOk",
+     "dry": false
+    }
+   },
+   "created": 1798290070.9526503,
+   "after": 0,
+   "handle": "5d1ab168-3fda-4174-8536-4cf7b8dba9b6",
+   "product_url": "https://www.vinzapstore.in/product/5d1ab168-3fda-4174-8536-4cf7b8dba9b6",
+   "file": "0f6f0ba3.mp4",
+   "thumb": "0f6f0ba3_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1871146144020616"
+    }
+   }
   }
  ],
- "last_post": 1798288067.6389103,
+ "last_post": 1798290088.9752746,
  "log": [
-  "20:45:53 READY aef6b4cf Dumpling Gujiya Maker Easy To Use | Cooking (auto-approved)",
-  "20:45:57 POSTED facebook@Vinzap-Finds aef6b4cf: 4563603817213754",
-  "20:46:05 STORY POSTED facebook@Vinzap-Finds aef6b4cf",
-  "21:17:04 READY 2c45e68d Golden Christmas Tree Tealight Candles (auto-approved)",
   "21:17:08 POSTED facebook@Vinzap-Finds 2c45e68d: 1428352113685678_122127831921501659",
   "21:17:12 POSTED facebook@Vijayendra-Singh 2c45e68d: 1317760538089559_122143898325480728",
   "21:46:02 READY ee33f478 Manual Neck Shoulder Roller Massager | Kitchen Organization (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:31:28 STORY POSTED facebook@Vinzap-Finds 22b141dd",
   "17:57:47 READY b4abcfd8 Car Key Case Pu Leather With Zipper Clip (auto-approved)",
   "17:57:51 POSTED facebook@Vinzap-Finds b4abcfd8: 1428352113685678_122128419891501659",
-  "17:57:54 POSTED facebook@Vijayendra-Singh b4abcfd8: 1317760538089559_122144926005480728"
+  "17:57:54 POSTED facebook@Vijayendra-Singh b4abcfd8: 1317760538089559_122144926005480728",
+  "18:31:28 READY 0f6f0ba3 Juicer Easy To Use | Cooking (auto-approved)",
+  "18:31:34 POSTED facebook@Vinzap-Finds 0f6f0ba3: 1684743213120460",
+  "18:31:39 POSTED youtube 0f6f0ba3: HFhNJJlkAOk",
+  "18:31:48 STORY POSTED facebook@Vinzap-Finds 0f6f0ba3"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798288067.6389103,
+  "facebook@Vinzap-Finds": 1798290088.9752746,
   "facebook@Vijayendra-Singh": 1798288067.6389103,
-  "youtube": 1798278862.5660002
+  "youtube": 1798290088.9752746
  },
- "n": 1422
+ "n": 1423
 }
