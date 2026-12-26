@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "ac1ddc8f",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Manual Fruit Picker Tool With Cotton Bag",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 310,
-    "was": 930,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Manual Fruit Picker Tool With Cotton Bag | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Manual Fruit Picker Tool With Cotton Bag"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nManual Fruit Picker Tool With Cotton Bag\n✔ Cash on Delivery available\n\nOnly ₹310 (was ₹930). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Manual Fruit Picker Tool With Cotton Bag | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1797955256.9680064,
-     "id": "4587042468107172",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1797955256.9680064,
-     "id": "faTH5yy-gmQ",
-     "dry": false
-    }
-   },
-   "created": 1797955242.010817,
-   "after": 0,
-   "handle": "914b4222-0a12-45c0-bc0b-dab779b7ae95",
-   "product_url": "https://www.vinzapstore.in/product/914b4222-0a12-45c0-bc0b-dab779b7ae95",
-   "file": "ac1ddc8f.mp4",
-   "thumb": "ac1ddc8f_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1125761353771132"
-    }
-   }
-  },
-  {
    "id": "33af0632",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/817d6fea-e718-423d-86b4-87dfab557537",
    "file": "96d2c424.jpg",
    "thumb": "96d2c424.jpg"
+  },
+  {
+   "id": "22b141dd",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Cake Pastry Brush And Spatula Set Baking",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 30,
+    "was": 90,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Cake Pastry Brush And Spatula Set Baking | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Cake Pastry Brush And Spatula Set Baking"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nCake Pastry Brush And Spatula Set Baking\n✔ Cash on Delivery available\n\nOnly ₹30 (was ₹90). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "Cake Pastry Brush And Spatula Set Baking | Cooking",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798286477.0869007,
+     "id": "3606598779513641",
+     "dry": false
+    }
+   },
+   "created": 1798286453.578365,
+   "after": 0,
+   "handle": "6458841b-834b-4124-a043-b6cbcd171a52",
+   "product_url": "https://www.vinzapstore.in/product/6458841b-834b-4124-a043-b6cbcd171a52",
+   "file": "22b141dd.mp4",
+   "thumb": "22b141dd_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1208713254826363"
+    }
+   }
   }
  ],
- "last_post": 1798284645.4236465,
+ "last_post": 1798286477.0869007,
  "log": [
-  "19:46:04 POSTED facebook@Vinzap-Finds c30c2e03: 2117228672320894",
-  "19:46:09 POSTED facebook@Vijayendra-Singh c30c2e03: 2394185881382305",
-  "19:46:18 STORY POSTED facebook@Vinzap-Finds c30c2e03",
   "19:46:27 STORY POSTED facebook@Vijayendra-Singh c30c2e03",
   "20:15:42 READY 26434710 Wrench Keychain Metal Spanner Key Ring (auto-approved)",
   "20:15:46 POSTED facebook@Vinzap-Finds 26434710: 1428352113685678_122127817269501659",
@@ -4646,13 +4637,16 @@
   "16:31:54 STORY POSTED facebook@Vinzap-Finds 357909e7",
   "16:32:02 STORY POSTED facebook@Vijayendra-Singh 357909e7",
   "17:00:45 READY 96d2c424 Self Adhesive Wall Hook Easy To Install (auto-approved)",
-  "17:00:48 POSTED facebook@Vinzap-Finds 96d2c424: 1428352113685678_122128411509501659"
+  "17:00:48 POSTED facebook@Vinzap-Finds 96d2c424: 1428352113685678_122128411509501659",
+  "17:31:17 READY 22b141dd Cake Pastry Brush And Spatula Set Baking | Cooking (auto-approved)",
+  "17:31:20 POSTED facebook@Vinzap-Finds 22b141dd: 3606598779513641",
+  "17:31:28 STORY POSTED facebook@Vinzap-Finds 22b141dd"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798284645.4236465,
+  "facebook@Vinzap-Finds": 1798286477.0869007,
   "facebook@Vijayendra-Singh": 1798282898.8005111,
   "youtube": 1798279282.5660002
  },
- "n": 1420
+ "n": 1421
 }
