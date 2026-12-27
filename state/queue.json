@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "afdb7ea6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Square Retro Sunglasses Oversized Gradient",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 138,
-    "was": 414,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Square Retro Sunglasses Oversized Gradient | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Square Retro Sunglasses Oversized Gradient"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSquare Retro Sunglasses Oversized Gradient\n✔ Cash on Delivery available\n\nOnly ₹138 (was ₹414). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Square Retro Sunglasses Oversized Gradient | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798023672.0565834,
-     "id": "1744447803970358",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798023672.0565834,
-     "id": "1486328766990903",
-     "dry": false
-    }
-   },
-   "created": 1798023651.0083587,
-   "after": 0,
-   "handle": "ded4c33e-8dc3-45f5-8d8e-dfed5900f6ef",
-   "product_url": "https://www.vinzapstore.in/product/ded4c33e-8dc3-45f5-8d8e-dfed5900f6ef",
-   "file": "afdb7ea6.mp4",
-   "thumb": "afdb7ea6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1693940898870895"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "3400092600379309"
-    }
-   }
-  },
-  {
    "id": "5906a3fd",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/abeda8f8-02ce-4a98-9612-ac17a138f602",
    "file": "d7ca10ac.jpg",
    "thumb": "d7ca10ac.jpg"
+  },
+  {
+   "id": "2b729628",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "School Craft Scissors Pen Shape Safety",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 74,
+    "was": 222,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "School Craft Scissors Pen Shape Safety | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "School Craft Scissors Pen Shape Safety"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSchool Craft Scissors Pen Shape Safety\n✔ Cash on Delivery available\n\nOnly ₹74 (was ₹222). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "School Craft Scissors Pen Shape Safety | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798354868.752598,
+     "id": "1565948925584981",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798354868.752598,
+     "id": "5aLNhjYAQO0",
+     "dry": false
+    }
+   },
+   "created": 1798354843.5739684,
+   "after": 0,
+   "handle": "e9378826-b591-4d88-a43e-d8fd6a2693db",
+   "product_url": "https://www.vinzapstore.in/product/e9378826-b591-4d88-a43e-d8fd6a2693db",
+   "file": "2b729628.mp4",
+   "thumb": "2b729628_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1156544717013379"
+    }
+   }
   }
  ],
- "last_post": 1798353047.8182628,
+ "last_post": 1798354868.752598,
  "log": [
-  "14:31:12 READY 3b024bc5 Rubber Gloves For Household Tasks | Cooking (auto-approved)",
-  "14:31:18 POSTED facebook@Vinzap-Finds 3b024bc5: 1545056601014980",
-  "14:31:25 STORY POSTED facebook@Vinzap-Finds 3b024bc5",
-  "15:00:45 READY 3c46ca20 Toilet Shaped Ashtray Quirky And Fun (auto-approved)",
   "15:00:49 POSTED facebook@Vinzap-Finds 3c46ca20: 1428352113685678_122128010433501659",
   "15:00:53 POSTED facebook@Vijayendra-Singh 3c46ca20: 1317760538089559_122144093259480728",
   "15:30:55 READY 998ae4b2 Smiley Face Glass Travel Water Bottle | Kitchen Gadgets (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:26 STORY POSTED facebook@Vijayendra-Singh 246de0c4",
   "12:00:47 READY d7ca10ac Mobile Pouch Universal Fit With Seal (auto-approved)",
   "12:00:51 POSTED facebook@Vinzap-Finds d7ca10ac: 1428352113685678_122128586541501659",
-  "12:00:55 POSTED facebook@Vijayendra-Singh d7ca10ac: 1317760538089559_122145210681480728"
+  "12:00:55 POSTED facebook@Vijayendra-Singh d7ca10ac: 1317760538089559_122145210681480728",
+  "12:31:08 READY 2b729628 School Craft Scissors Pen Shape Safety | Kitchen Organization (auto-approved)",
+  "12:31:15 POSTED facebook@Vinzap-Finds 2b729628: 1565948925584981",
+  "12:31:18 POSTED youtube 2b729628: 5aLNhjYAQO0",
+  "12:31:28 STORY POSTED facebook@Vinzap-Finds 2b729628"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798353047.8182628,
+  "facebook@Vinzap-Finds": 1798354868.752598,
   "facebook@Vijayendra-Singh": 1798353047.8182628,
-  "youtube": 1798300451.2707787
+  "youtube": 1798354868.752598
  },
- "n": 1432
+ "n": 1433
 }
