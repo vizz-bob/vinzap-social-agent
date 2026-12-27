@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "998ae4b2",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Smiley Face Glass Travel Water Bottle",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 198,
-    "was": 594,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Smiley Face Glass Travel Water Bottle | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Smiley Face Glass Travel Water Bottle"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSmiley Face Glass Travel Water Bottle\n✔ Cash on Delivery available\n\nOnly ₹198 (was ₹594). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #kitchenorganization",
-   "title": "Smiley Face Glass Travel Water Bottle | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798106455.4481566,
-     "id": "1176836675314766",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798106455.4481566,
-     "id": "G_smtV1rCTk",
-     "dry": false
-    }
-   },
-   "created": 1798106440.4914293,
-   "after": 0,
-   "handle": "8ba74968-6fd7-467f-a758-25ecac26a382",
-   "product_url": "https://www.vinzapstore.in/product/8ba74968-6fd7-467f-a758-25ecac26a382",
-   "file": "998ae4b2.mp4",
-   "thumb": "998ae4b2_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1540638127958437"
-    }
-   }
-  },
-  {
    "id": "8e385584",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/bc238e58-a2cf-47f8-b340-908c3a5115a5",
    "file": "cc507f98.jpg",
    "thumb": "cc507f98.jpg"
+  },
+  {
+   "id": "d6fc9f61",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Organizer Bag Lightweight For Easy",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 234,
+    "was": 702,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Travel Organizer Bag Lightweight For Easy | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Organizer Bag Lightweight For Easy"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Organizer Bag Lightweight For Easy\n✔ Cash on Delivery available\n\nOnly ₹234 (was ₹702). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
+   "title": "Travel Organizer Bag Lightweight For Easy | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798390891.4320428,
+     "id": "2349243562529566",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798390891.4320428,
+     "id": "2269742793956565",
+     "dry": false
+    }
+   },
+   "created": 1798390873.0985126,
+   "after": 0,
+   "handle": "61a6eb41-8acd-4769-a434-9417c88dee88",
+   "product_url": "https://www.vinzapstore.in/product/61a6eb41-8acd-4769-a434-9417c88dee88",
+   "file": "d6fc9f61.mp4",
+   "thumb": "d6fc9f61_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4862342710668792"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1652624936186496"
+    }
+   }
   }
  ],
- "last_post": 1798389050.4323926,
+ "last_post": 1798390891.4320428,
  "log": [
-  "13:01:21 POSTED facebook@Vinzap-Finds fa0395e5: 1428352113685678_122128190829501659",
-  "13:31:04 READY 0bd03524 Moon Shape Tealight Candle Set Golden | Cooking (auto-approved)",
-  "13:31:07 POSTED facebook@Vinzap-Finds 0bd03524: 2362705914492630",
-  "13:31:11 POSTED facebook@Vijayendra-Singh 0bd03524: 1055433423751810",
-  "13:31:19 STORY POSTED facebook@Vinzap-Finds 0bd03524",
   "13:31:25 STORY POSTED facebook@Vijayendra-Singh 0bd03524",
   "14:00:42 READY 4e69a8f8 Massage Bath Slippers With Foot Scrubbing (auto-approved)",
   "14:00:46 POSTED facebook@Vinzap-Finds 4e69a8f8: 1428352113685678_122128197627501659",
@@ -4636,13 +4635,18 @@
   "21:31:10 POSTED youtube b9841e73: _8fLcKpxPdA",
   "21:31:19 STORY POSTED facebook@Vinzap-Finds b9841e73",
   "22:00:50 READY cc507f98 3 In 1 Bathroom Mat Set Complete Floor (auto-approved)",
-  "22:00:55 POSTED facebook@Vinzap-Finds cc507f98: 1428352113685678_122128688199501659"
+  "22:00:55 POSTED facebook@Vinzap-Finds cc507f98: 1428352113685678_122128688199501659",
+  "22:31:31 READY d6fc9f61 Travel Organizer Bag Lightweight For Easy | Home Decor Ideas (auto-approved)",
+  "22:31:35 POSTED facebook@Vinzap-Finds d6fc9f61: 2349243562529566",
+  "22:31:39 POSTED facebook@Vijayendra-Singh d6fc9f61: 2269742793956565",
+  "22:31:47 STORY POSTED facebook@Vinzap-Finds d6fc9f61",
+  "22:31:56 STORY POSTED facebook@Vijayendra-Singh d6fc9f61"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798389050.4323926,
-  "facebook@Vijayendra-Singh": 1798385466.383523,
+  "facebook@Vinzap-Finds": 1798390891.4320428,
+  "facebook@Vijayendra-Singh": 1798390891.4320428,
   "youtube": 1798387260.5448122
  },
- "n": 1452
+ "n": 1453
 }
