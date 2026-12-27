@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "3b024bc5",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Rubber Gloves For Household Tasks",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 90,
-    "was": 270,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Rubber Gloves For Household Tasks | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Rubber Gloves For Household Tasks"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nRubber Gloves For Household Tasks\n✔ Cash on Delivery available\n\nOnly ₹90 (was ₹270). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Rubber Gloves For Household Tasks | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798102873.008518,
-     "id": "1545056601014980",
-     "dry": false
-    }
-   },
-   "created": 1798102848.2914815,
-   "after": 0,
-   "handle": "dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
-   "product_url": "https://www.vinzapstore.in/product/dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
-   "file": "3b024bc5.mp4",
-   "thumb": "3b024bc5_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1312047407791582"
-    }
-   }
-  },
-  {
    "id": "3c46ca20",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/9b3f8d78-ad5e-4983-9af7-9d7ec213ae1d",
    "file": "141f9943.jpg",
    "thumb": "141f9943.jpg"
+  },
+  {
+   "id": "b9841e73",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ornate Rectangular Pooja Thali Tray",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 42,
+    "was": 126,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Ornate Rectangular Pooja Thali Tray | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ornate Rectangular Pooja Thali Tray"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nOrnate Rectangular Pooja Thali Tray\n✔ Cash on Delivery available\n\nOnly ₹42 (was ₹126). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Ornate Rectangular Pooja Thali Tray | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798387260.5448122,
+     "id": "2283313435951334",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798387260.5448122,
+     "id": "_8fLcKpxPdA",
+     "dry": false
+    }
+   },
+   "created": 1798387239.3351865,
+   "after": 0,
+   "handle": "f7389a09-a48e-4837-8646-0d2fd9fa6a86",
+   "product_url": "https://www.vinzapstore.in/product/f7389a09-a48e-4837-8646-0d2fd9fa6a86",
+   "file": "b9841e73.mp4",
+   "thumb": "b9841e73_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1841153657171417"
+    }
+   }
   }
  ],
- "last_post": 1798385466.383523,
+ "last_post": 1798387260.5448122,
  "log": [
-  "12:01:00 POSTED facebook@Vijayendra-Singh 35b7df0e: 1317760538089559_122144438385480728",
-  "12:31:13 READY b2bf2f56 Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets (auto-approved)",
-  "12:31:17 POSTED facebook@Vinzap-Finds b2bf2f56: 1044664101359104",
-  "12:31:20 POSTED youtube b2bf2f56: 5y4Zsv7oh78",
   "12:31:27 STORY POSTED facebook@Vinzap-Finds b2bf2f56",
   "13:01:16 READY fa0395e5 Small Rain Shoe Cover Non Slip (auto-approved)",
   "13:01:21 POSTED facebook@Vinzap-Finds fa0395e5: 1428352113685678_122128190829501659",
@@ -4636,13 +4638,17 @@
   "20:31:05 STORY POSTED facebook@Vinzap-Finds 7c3013c0",
   "21:01:06 READY 141f9943 Cutlery Set With Spoon Fork Chopsticks Pouch (auto-approved)",
   "21:01:10 POSTED facebook@Vinzap-Finds 141f9943: 1428352113685678_122128674759501659",
-  "21:01:13 POSTED facebook@Vijayendra-Singh 141f9943: 1317760538089559_122145355707480728"
+  "21:01:13 POSTED facebook@Vijayendra-Singh 141f9943: 1317760538089559_122145355707480728",
+  "21:31:00 READY b9841e73 Ornate Rectangular Pooja Thali Tray | Home Essentials (auto-approved)",
+  "21:31:05 POSTED facebook@Vinzap-Finds b9841e73: 2283313435951334",
+  "21:31:10 POSTED youtube b9841e73: _8fLcKpxPdA",
+  "21:31:19 STORY POSTED facebook@Vinzap-Finds b9841e73"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798385466.383523,
+  "facebook@Vinzap-Finds": 1798387260.5448122,
   "facebook@Vijayendra-Singh": 1798385466.383523,
-  "youtube": 1798376052.072986
+  "youtube": 1798387260.5448122
  },
- "n": 1450
+ "n": 1451
 }
