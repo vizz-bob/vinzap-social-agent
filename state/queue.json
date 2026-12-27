@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "1ca1bebe",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Kids Watercolour Painting Book Dinosaur",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 74,
-    "was": 222,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Kids Watercolour Painting Book Dinosaur | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Kids Watercolour Painting Book Dinosaur"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nKids Watercolour Painting Book Dinosaur\n✔ Cash on Delivery available\n\nOnly ₹74 (was ₹222). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Kids Watercolour Painting Book Dinosaur | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798031842.8258073,
-     "id": "1927432048238751",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798031842.8258073,
-     "id": "3knZkMxjkxM",
-     "dry": false
-    }
-   },
-   "created": 1798031823.4930828,
-   "after": 0,
-   "handle": "7ab2af89-14f9-48d0-9710-6f330f9ac524",
-   "product_url": "https://www.vinzapstore.in/product/7ab2af89-14f9-48d0-9710-6f330f9ac524",
-   "file": "1ca1bebe.mp4",
-   "thumb": "1ca1bebe_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "3320883964762000"
-    }
-   }
-  },
-  {
    "id": "3bf6bdeb",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/320129a1-027f-4d85-bb49-b0fba46ac1ce",
    "file": "3423647b.jpg",
    "thumb": "3423647b.jpg"
+  },
+  {
+   "id": "59558670",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Magnetic Washing Machine Door Stopper",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 30,
+    "was": 90,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Magnetic Washing Machine Door Stopper | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Magnetic Washing Machine Door Stopper"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMagnetic Washing Machine Door Stopper\n✔ Cash on Delivery available\n\nOnly ₹30 (was ₹90). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Magnetic Washing Machine Door Stopper | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798362076.0811772,
+     "id": "4391791117621797",
+     "dry": false
+    }
+   },
+   "created": 1798362052.4483058,
+   "after": 0,
+   "handle": "7e20cda7-f21d-46a6-9152-dfdae7a56562",
+   "product_url": "https://www.vinzapstore.in/product/7e20cda7-f21d-46a6-9152-dfdae7a56562",
+   "file": "59558670.mp4",
+   "thumb": "59558670_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1836346820924230"
+    }
+   }
   }
  ],
- "last_post": 1798360248.6516879,
+ "last_post": 1798362076.0811772,
  "log": [
-  "16:31:02 POSTED facebook@Vinzap-Finds 6c10c55b: 1176228635161777",
-  "16:31:06 POSTED facebook@Vijayendra-Singh 6c10c55b: 1494726005321005",
-  "16:31:14 STORY POSTED facebook@Vinzap-Finds 6c10c55b",
   "16:31:21 STORY POSTED facebook@Vijayendra-Singh 6c10c55b",
   "17:00:45 READY f4beddd4 Fruit Print Hanging Hand Towel Set (auto-approved)",
   "17:00:49 POSTED facebook@Vinzap-Finds f4beddd4: 1428352113685678_122128028979501659",
@@ -4646,13 +4637,16 @@
   "13:31:37 STORY POSTED facebook@Vinzap-Finds aa47a826",
   "13:31:45 STORY POSTED facebook@Vijayendra-Singh aa47a826",
   "14:00:48 READY 3423647b Shock Mosquito Killer Lamp Uv Light Indoor (auto-approved)",
-  "14:00:53 POSTED facebook@Vinzap-Finds 3423647b: 1428352113685678_122128598571501659"
+  "14:00:53 POSTED facebook@Vinzap-Finds 3423647b: 1428352113685678_122128598571501659",
+  "14:31:16 READY 59558670 Magnetic Washing Machine Door Stopper | Kitchen Organization (auto-approved)",
+  "14:31:20 POSTED facebook@Vinzap-Finds 59558670: 4391791117621797",
+  "14:31:30 STORY POSTED facebook@Vinzap-Finds 59558670"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798360248.6516879,
+  "facebook@Vinzap-Finds": 1798362076.0811772,
   "facebook@Vijayendra-Singh": 1798358480.1025891,
   "youtube": 1798354868.752598
  },
- "n": 1436
+ "n": 1437
 }
