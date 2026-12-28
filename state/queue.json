@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "f4beddd4",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Fruit Print Hanging Hand Towel Set",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1200,
-    "was": 3600,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Fruit Print Hanging Hand Towel Set | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Fruit Print Hanging Hand Towel Set"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nFruit Print Hanging Hand Towel Set\n✔ Cash on Delivery available\n\nOnly ₹1200 (was ₹3600). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #kitchenhacks #homeessentials",
-   "title": "Fruit Print Hanging Hand Towel Set",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798111845.6477108,
-     "id": "1428352113685678_122128028979501659",
-     "dry": false
-    }
-   },
-   "created": 1798111842.9778783,
-   "after": 0,
-   "handle": "68802ebd-227b-44b7-8337-80242ea8db4e",
-   "product_url": "https://www.vinzapstore.in/product/68802ebd-227b-44b7-8337-80242ea8db4e",
-   "file": "f4beddd4.jpg",
-   "thumb": "f4beddd4.jpg"
-  },
-  {
    "id": "97a7b6e8",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "29390496717318813"
     }
    }
+  },
+  {
+   "id": "b2778381",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3 In 1 Kitchen Scissors Sharp Versatile",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 124,
+    "was": 372,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "3 In 1 Kitchen Scissors Sharp Versatile | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3 In 1 Kitchen Scissors Sharp Versatile"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n3 In 1 Kitchen Scissors Sharp Versatile\n✔ Cash on Delivery available\n\nOnly ₹124 (was ₹372). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
+   "title": "3 In 1 Kitchen Scissors Sharp Versatile",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798443060.253133,
+     "id": "1428352113685678_122128803015501659",
+     "dry": false
+    }
+   },
+   "created": 1798443058.1989222,
+   "after": 0,
+   "handle": "b14a3a00-6090-4665-912f-fb4b8ee648d6",
+   "product_url": "https://www.vinzapstore.in/product/b14a3a00-6090-4665-912f-fb4b8ee648d6",
+   "file": "b2778381.jpg",
+   "thumb": "b2778381.jpg"
   }
  ],
- "last_post": 1798441270.5976176,
+ "last_post": 1798443060.253133,
  "log": [
-  "15:00:51 POSTED facebook@Vinzap-Finds 65066eb3: 1428352113685678_122128207485501659",
-  "15:00:54 POSTED facebook@Vijayendra-Singh 65066eb3: 1317760538089559_122144465439480728",
   "15:31:10 READY 8908f1f9 Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets (auto-approved)",
   "15:31:16 POSTED facebook@Vinzap-Finds 8908f1f9: 1828153055082766",
   "15:31:20 POSTED youtube 8908f1f9: 5VSvRjRjBjU",
@@ -4642,13 +4640,15 @@
   "12:31:10 READY 0be364fc Double Sided Magnetic Window Cleaner | Kitchen Hacks (auto-approved)",
   "12:31:14 POSTED facebook@Vinzap-Finds 0be364fc: 30085203197750522",
   "12:31:19 POSTED youtube 0be364fc: VrKtwvQThiE",
-  "12:31:27 STORY POSTED facebook@Vinzap-Finds 0be364fc"
+  "12:31:27 STORY POSTED facebook@Vinzap-Finds 0be364fc",
+  "13:01:00 READY b2778381 3 In 1 Kitchen Scissors Sharp Versatile (auto-approved)",
+  "13:01:03 POSTED facebook@Vinzap-Finds b2778381: 1428352113685678_122128803015501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798441270.5976176,
+  "facebook@Vinzap-Finds": 1798443060.253133,
   "facebook@Vijayendra-Singh": 1798439444.7535589,
   "youtube": 1798441270.5976176
  },
- "n": 1455
+ "n": 1456
 }
