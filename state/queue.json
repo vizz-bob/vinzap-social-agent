@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "4e69a8f8",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Massage Bath Slippers With Foot Scrubbing",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 550,
-    "was": 1650,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Massage Bath Slippers With Foot Scrubbing | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Massage Bath Slippers With Foot Scrubbing"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMassage Bath Slippers With Foot Scrubbing\n✔ Cash on Delivery available\n\nOnly ₹550 (was ₹1650). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #bathroomaccessories #homeessentials #kitchengadgets",
-   "title": "Massage Bath Slippers With Foot Scrubbing",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798187442.9919903,
-     "id": "1428352113685678_122128197627501659",
-     "dry": false
-    }
-   },
-   "created": 1798187440.6419168,
-   "after": 0,
-   "handle": "8e34a4ce-70d5-493d-a94b-bb65742b9423",
-   "product_url": "https://www.vinzapstore.in/product/8e34a4ce-70d5-493d-a94b-bb65742b9423",
-   "file": "4e69a8f8.jpg",
-   "thumb": "4e69a8f8.jpg"
-  },
-  {
    "id": "b4217e45",
    "status": "scheduled",
    "kind": "reel",
@@ -4427,13 +4379,64 @@
      "id": "2623407011503274"
     }
    }
+  },
+  {
+   "id": "42654899",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Golden Christmas Tree Tealight Candles",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 912,
+    "was": 2736,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Golden Christmas Tree Tealight Candles | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Golden Christmas Tree Tealight Candles"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGolden Christmas Tree Tealight Candles\n✔ Cash on Delivery available\n\nOnly ₹912 (was ₹2736). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Golden Christmas Tree Tealight Candles",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798471881.058878,
+     "id": "1428352113685678_122128872201501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798471881.058878,
+     "id": "1317760538089559_122145797985480728",
+     "dry": false
+    }
+   },
+   "created": 1798471877.4202278,
+   "after": 0,
+   "handle": "d08ac44d-f671-4e6f-b5a6-b196a0ae5cdf",
+   "product_url": "https://www.vinzapstore.in/product/d08ac44d-f671-4e6f-b5a6-b196a0ae5cdf",
+   "file": "42654899.jpg",
+   "thumb": "42654899.jpg"
   }
  ],
- "last_post": 1798470066.714625,
+ "last_post": 1798471881.058878,
  "log": [
-  "22:31:45 STORY POSTED facebook@Vijayendra-Singh 0b005403",
-  "12:00:43 READY a5a9fa39 Electric Toothbrush (auto-approved)",
-  "12:00:47 POSTED facebook@Vinzap-Finds a5a9fa39: 1428352113685678_122128370703501659",
   "12:00:51 POSTED facebook@Vijayendra-Singh a5a9fa39: 1317760538089559_122144805843480728",
   "12:30:58 READY f6978be2 Home Repairing Tool Kit With Hammer Pliers | Kitchen Organization (auto-approved)",
   "12:31:03 POSTED facebook@Vinzap-Finds f6978be2: 928686906974640",
@@ -4630,13 +4633,16 @@
   "20:00:47 POSTED facebook@Vinzap-Finds 082a5fde: 1428352113685678_122128860393501659",
   "20:31:06 READY f0b88d0d Flower Cutter Garden Pruning Shears Grip | Home Decor (auto-approved)",
   "20:31:11 POSTED facebook@Vinzap-Finds f0b88d0d: 1196388289438824",
-  "20:31:19 STORY POSTED facebook@Vinzap-Finds f0b88d0d"
+  "20:31:19 STORY POSTED facebook@Vinzap-Finds f0b88d0d",
+  "21:01:21 READY 42654899 Golden Christmas Tree Tealight Candles (auto-approved)",
+  "21:01:25 POSTED facebook@Vinzap-Finds 42654899: 1428352113685678_122128872201501659",
+  "21:01:29 POSTED facebook@Vijayendra-Singh 42654899: 1317760538089559_122145797985480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798470066.714625,
-  "facebook@Vijayendra-Singh": 1798466459.5648246,
-  "youtube": 1798462883.01398
+  "facebook@Vinzap-Finds": 1798471881.058878,
+  "facebook@Vijayendra-Singh": 1798471881.058878,
+  "youtube": 1798462463.01398
  },
- "n": 1471
+ "n": 1472
 }
