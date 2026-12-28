@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "6c10c55b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Ice Cube Tray With Lid For Easy",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 104,
-    "was": 312,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Plastic Ice Cube Tray With Lid For Easy | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Ice Cube Tray With Lid For Easy"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPlastic Ice Cube Tray With Lid For Easy\n✔ Cash on Delivery available\n\nOnly ₹104 (was ₹312). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Plastic Ice Cube Tray With Lid For Easy | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798110058.7217245,
-     "id": "1176228635161777",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798110058.7217245,
-     "id": "1494726005321005",
-     "dry": false
-    }
-   },
-   "created": 1798110044.0383413,
-   "after": 0,
-   "handle": "471ee2a9-ae2e-4d93-a0a3-42799c0548d2",
-   "product_url": "https://www.vinzapstore.in/product/471ee2a9-ae2e-4d93-a0a3-42799c0548d2",
-   "file": "6c10c55b.mp4",
-   "thumb": "6c10c55b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2446408542780036"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1469444252019433"
-    }
-   }
-  },
-  {
    "id": "f4beddd4",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/0f8911d3-5977-40f3-8f36-ffc9185d145a",
    "file": "063c4eb8.jpg",
    "thumb": "063c4eb8.jpg"
+  },
+  {
+   "id": "0be364fc",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Double Sided Magnetic Window Cleaner",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 458,
+    "was": 1374,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Double Sided Magnetic Window Cleaner | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Double Sided Magnetic Window Cleaner"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nDouble Sided Magnetic Window Cleaner\n✔ Cash on Delivery available\n\nOnly ₹458 (was ₹1374). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #kitchenhacks #homeessentials",
+   "title": "Double Sided Magnetic Window Cleaner | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798441270.5976176,
+     "id": "30085203197750522",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798441270.5976176,
+     "id": "VrKtwvQThiE",
+     "dry": false
+    }
+   },
+   "created": 1798441245.5785103,
+   "after": 0,
+   "handle": "895a78cc-2866-4138-9f8d-d1bdcdc2c1ac",
+   "product_url": "https://www.vinzapstore.in/product/895a78cc-2866-4138-9f8d-d1bdcdc2c1ac",
+   "file": "0be364fc.mp4",
+   "thumb": "0be364fc_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "29390496717318813"
+    }
+   }
   }
  ],
- "last_post": 1798439444.7535589,
+ "last_post": 1798441270.5976176,
  "log": [
-  "14:31:08 READY b4217e45 Sports Water Bottle Capacity With Carry | Home Decor (auto-approved)",
-  "14:31:13 POSTED facebook@Vinzap-Finds b4217e45: 1748389606854297",
-  "14:31:24 STORY POSTED facebook@Vinzap-Finds b4217e45",
-  "15:00:48 READY 65066eb3 Juicer Blender Bottle For Home (auto-approved)",
   "15:00:51 POSTED facebook@Vinzap-Finds 65066eb3: 1428352113685678_122128207485501659",
   "15:00:54 POSTED facebook@Vijayendra-Singh 65066eb3: 1317760538089559_122144465439480728",
   "15:31:10 READY 8908f1f9 Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:56 STORY POSTED facebook@Vijayendra-Singh d6fc9f61",
   "12:00:44 READY 063c4eb8 Plastic Garden Hose Holder Wall Mounted (auto-approved)",
   "12:00:48 POSTED facebook@Vinzap-Finds 063c4eb8: 1428352113685678_122128795119501659",
-  "12:00:50 POSTED facebook@Vijayendra-Singh 063c4eb8: 1317760538089559_122145526911480728"
+  "12:00:50 POSTED facebook@Vijayendra-Singh 063c4eb8: 1317760538089559_122145526911480728",
+  "12:31:10 READY 0be364fc Double Sided Magnetic Window Cleaner | Kitchen Hacks (auto-approved)",
+  "12:31:14 POSTED facebook@Vinzap-Finds 0be364fc: 30085203197750522",
+  "12:31:19 POSTED youtube 0be364fc: VrKtwvQThiE",
+  "12:31:27 STORY POSTED facebook@Vinzap-Finds 0be364fc"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798439444.7535589,
+  "facebook@Vinzap-Finds": 1798441270.5976176,
   "facebook@Vijayendra-Singh": 1798439444.7535589,
-  "youtube": 1798386840.5448122
+  "youtube": 1798441270.5976176
  },
- "n": 1454
+ "n": 1455
 }
