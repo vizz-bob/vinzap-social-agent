@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "88163be3",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Animal Moulds For Cake Chocolate Soap",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 286,
-    "was": 858,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Animal Moulds For Cake Chocolate Soap | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Animal Moulds For Cake Chocolate Soap"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nAnimal Moulds For Cake Chocolate Soap\n✔ Cash on Delivery available\n\nOnly ₹286 (was ₹858). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Animal Moulds For Cake Chocolate Soap",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798130739.947865,
-     "id": "1428352113685678_122128083903501659",
-     "dry": false
-    }
-   },
-   "created": 1798130737.2112405,
-   "after": 0,
-   "handle": "12b47c0c-5a81-4d6b-8421-ee4afe832e36",
-   "product_url": "https://www.vinzapstore.in/product/12b47c0c-5a81-4d6b-8421-ee4afe832e36",
-   "file": "88163be3.jpg",
-   "thumb": "88163be3.jpg"
-  },
-  {
    "id": "2623ef5a",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "4745678242375385"
     }
    }
+  },
+  {
+   "id": "23477bc1",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Flower Packaging Bag Water Resistant Design",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 60,
+    "was": 180,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Flower Packaging Bag Water Resistant Design | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Flower Packaging Bag Water Resistant Design"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFlower Packaging Bag Water Resistant Design\n✔ Cash on Delivery available\n\nOnly ₹60 (was ₹180). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Flower Packaging Bag Water Resistant Design",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798461065.7573404,
+     "id": "1428352113685678_122128844289501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798461065.7573404,
+     "id": "1317760538089559_122145702879480728",
+     "dry": false
+    }
+   },
+   "created": 1798461063.0308104,
+   "after": 0,
+   "handle": "19a22a57-7365-48e7-9316-1801bc93013f",
+   "product_url": "https://www.vinzapstore.in/product/19a22a57-7365-48e7-9316-1801bc93013f",
+   "file": "23477bc1.jpg",
+   "thumb": "23477bc1.jpg"
   }
  ],
- "last_post": 1798459609.1454659,
+ "last_post": 1798461065.7573404,
  "log": [
-  "19:31:39 STORY POSTED facebook@Vijayendra-Singh eea9baf8",
-  "20:00:43 READY 48118d5a Garment Steamer Ironing Glove Steaming Mitt (auto-approved)",
-  "20:00:47 POSTED facebook@Vinzap-Finds 48118d5a: 1428352113685678_122128260741501659",
   "20:31:08 READY b238b7a1 Flipkart Courier Bags 6.5 X 8 Inch Tamper | Home Essentials (auto-approved)",
   "20:31:12 POSTED facebook@Vinzap-Finds b238b7a1: 2683224862141131",
   "20:31:22 STORY POSTED facebook@Vinzap-Finds b238b7a1",
@@ -4640,13 +4643,16 @@
   "17:01:04 POSTED facebook@Vinzap-Finds f4df2c57: 1428352113685678_122128836507501659",
   "17:36:49 READY 031b172a Plastic Thank You Print Gift Carry Bag | Home Essentials (auto-approved)",
   "17:36:52 POSTED facebook@Vinzap-Finds 031b172a: 1704898911308281",
-  "17:37:02 STORY POSTED facebook@Vinzap-Finds 031b172a"
+  "17:37:02 STORY POSTED facebook@Vinzap-Finds 031b172a",
+  "18:01:05 READY 23477bc1 Flower Packaging Bag Water Resistant Design (auto-approved)",
+  "18:01:09 POSTED facebook@Vinzap-Finds 23477bc1: 1428352113685678_122128844289501659",
+  "18:01:12 POSTED facebook@Vijayendra-Singh 23477bc1: 1317760538089559_122145702879480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798459609.1454659,
-  "facebook@Vijayendra-Singh": 1798455675.4887693,
-  "youtube": 1798452063.460463
+  "facebook@Vinzap-Finds": 1798461065.7573404,
+  "facebook@Vijayendra-Singh": 1798461065.7573404,
+  "youtube": 1798451643.460463
  },
- "n": 1465
+ "n": 1466
 }
