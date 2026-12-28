@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "65066eb3",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Juicer Blender Bottle For Home",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 610,
-    "was": 1830,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Juicer Blender Bottle For Home | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Juicer Blender Bottle For Home"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nJuicer Blender Bottle For Home\n✔ Cash on Delivery available\n\nOnly ₹610 (was ₹1830). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #homedecorideas #trendingshorts",
-   "title": "Juicer Blender Bottle For Home",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798191048.1201582,
-     "id": "1428352113685678_122128207485501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798191048.1201582,
-     "id": "1317760538089559_122144465439480728",
-     "dry": false
-    }
-   },
-   "created": 1798191045.9588666,
-   "after": 0,
-   "handle": "c93ff2ee-0b12-4849-991f-11a6e478d404",
-   "product_url": "https://www.vinzapstore.in/product/c93ff2ee-0b12-4849-991f-11a6e478d404",
-   "file": "65066eb3.jpg",
-   "thumb": "65066eb3.jpg"
-  },
-  {
    "id": "8908f1f9",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4385,58 @@
      "id": "2194523171186010"
     }
    }
+  },
+  {
+   "id": "3b742f92",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Utility Basket Spacious Lightweight",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 116,
+    "was": 348,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Utility Basket Spacious Lightweight | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Utility Basket Spacious Lightweight"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nUtility Basket Spacious Lightweight\n✔ Cash on Delivery available\n\nOnly ₹116 (was ₹348). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Utility Basket Spacious Lightweight",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798475454.3011365,
+     "id": "1428352113685678_122128883751501659",
+     "dry": false
+    }
+   },
+   "created": 1798475451.951714,
+   "after": 0,
+   "handle": "75ceecfb-edc0-413b-bf36-3886fa7e3fc5",
+   "product_url": "https://www.vinzapstore.in/product/75ceecfb-edc0-413b-bf36-3886fa7e3fc5",
+   "file": "3b742f92.jpg",
+   "thumb": "3b742f92.jpg"
   }
  ],
- "last_post": 1798473684.6607895,
+ "last_post": 1798475454.3011365,
  "log": [
-  "12:31:14 STORY POSTED facebook@Vinzap-Finds f6978be2",
-  "13:01:10 READY ff5cf8aa Ball Design Car Push Start Button Cover (auto-approved)",
   "13:01:13 POSTED facebook@Vinzap-Finds ff5cf8aa: 1428352113685678_122128377465501659",
   "13:31:24 READY afec57fa Travel Organizer Bag Lightweight Storage | Kitchen Hacks (auto-approved)",
   "13:31:28 POSTED facebook@Vinzap-Finds afec57fa: 976553275542121",
@@ -4642,13 +4634,15 @@
   "21:31:24 READY fe5f41e1 Mobile Pouch Cover Keeps Phones Safe Dry | Home Decor (auto-approved)",
   "21:31:29 POSTED facebook@Vinzap-Finds fe5f41e1: 1741176404401543",
   "21:31:33 POSTED youtube fe5f41e1: XXoAX335biM",
-  "21:31:42 STORY POSTED facebook@Vinzap-Finds fe5f41e1"
+  "21:31:42 STORY POSTED facebook@Vinzap-Finds fe5f41e1",
+  "22:00:54 READY 3b742f92 Utility Basket Spacious Lightweight (auto-approved)",
+  "22:01:02 POSTED facebook@Vinzap-Finds 3b742f92: 1428352113685678_122128883751501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798473684.6607895,
+  "facebook@Vinzap-Finds": 1798475454.3011365,
   "facebook@Vijayendra-Singh": 1798471881.058878,
   "youtube": 1798473684.6607895
  },
- "n": 1473
+ "n": 1474
 }
