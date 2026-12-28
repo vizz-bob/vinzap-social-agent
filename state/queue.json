@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "8908f1f9",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Car Cleaning Brush For Tyre Dashboard",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 230,
-    "was": 690,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Car Cleaning Brush For Tyre Dashboard"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCar Cleaning Brush For Tyre Dashboard\n✔ Cash on Delivery available\n\nOnly ₹230 (was ₹690). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cleaninghacks #homecleaning #kitchenorganization",
-   "title": "Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798192870.419533,
-     "id": "1828153055082766",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798192870.419533,
-     "id": "5VSvRjRjBjU",
-     "dry": false
-    }
-   },
-   "created": 1798192845.4457517,
-   "after": 0,
-   "handle": "3387ebbf-a5d7-491e-9fe4-65c0987a0783",
-   "product_url": "https://www.vinzapstore.in/product/3387ebbf-a5d7-491e-9fe4-65c0987a0783",
-   "file": "8908f1f9.mp4",
-   "thumb": "8908f1f9_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2965661617148479"
-    }
-   }
-  },
-  {
    "id": "07ea73f6",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/75ceecfb-edc0-413b-bf36-3886fa7e3fc5",
    "file": "3b742f92.jpg",
    "thumb": "3b742f92.jpg"
+  },
+  {
+   "id": "65d8ca8b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Manual Plastic Roller Foot Massager",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 274,
+    "was": 822,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Manual Plastic Roller Foot Massager | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Manual Plastic Roller Foot Massager"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nManual Plastic Roller Foot Massager\n✔ Cash on Delivery available\n\nOnly ₹274 (was ₹822). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Manual Plastic Roller Foot Massager | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798478083.667363,
+     "id": "3740928136060745",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798478083.667363,
+     "id": "2651152162034222",
+     "dry": false
+    }
+   },
+   "created": 1798478057.7572527,
+   "after": 0,
+   "handle": "ca9f17fe-ddc7-4bcc-9a9f-485b82f9679c",
+   "product_url": "https://www.vinzapstore.in/product/ca9f17fe-ddc7-4bcc-9a9f-485b82f9679c",
+   "file": "65d8ca8b.mp4",
+   "thumb": "65d8ca8b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "40981732521472910"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1157748047160321"
+    }
+   }
   }
  ],
- "last_post": 1798475454.3011365,
+ "last_post": 1798478083.667363,
  "log": [
-  "13:01:13 POSTED facebook@Vinzap-Finds ff5cf8aa: 1428352113685678_122128377465501659",
-  "13:31:24 READY afec57fa Travel Organizer Bag Lightweight Storage | Kitchen Hacks (auto-approved)",
-  "13:31:28 POSTED facebook@Vinzap-Finds afec57fa: 976553275542121",
-  "13:31:32 POSTED facebook@Vijayendra-Singh afec57fa: 1977615993405529",
-  "13:31:40 STORY POSTED facebook@Vinzap-Finds afec57fa",
   "13:31:46 STORY POSTED facebook@Vijayendra-Singh afec57fa",
   "14:00:57 READY d1ae60fe Round Multi Clip Drying Hanger For Socks (auto-approved)",
   "14:01:01 POSTED facebook@Vinzap-Finds d1ae60fe: 1428352113685678_122128384899501659",
@@ -4636,13 +4635,18 @@
   "21:31:33 POSTED youtube fe5f41e1: XXoAX335biM",
   "21:31:42 STORY POSTED facebook@Vinzap-Finds fe5f41e1",
   "22:00:54 READY 3b742f92 Utility Basket Spacious Lightweight (auto-approved)",
-  "22:01:02 POSTED facebook@Vinzap-Finds 3b742f92: 1428352113685678_122128883751501659"
+  "22:01:02 POSTED facebook@Vinzap-Finds 3b742f92: 1428352113685678_122128883751501659",
+  "22:44:43 READY 65d8ca8b Manual Plastic Roller Foot Massager | Kitchen Organization (auto-approved)",
+  "22:44:48 POSTED facebook@Vinzap-Finds 65d8ca8b: 3740928136060745",
+  "22:44:53 POSTED facebook@Vijayendra-Singh 65d8ca8b: 2651152162034222",
+  "22:45:04 STORY POSTED facebook@Vinzap-Finds 65d8ca8b",
+  "22:45:15 STORY POSTED facebook@Vijayendra-Singh 65d8ca8b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798475454.3011365,
-  "facebook@Vijayendra-Singh": 1798471881.058878,
+  "facebook@Vinzap-Finds": 1798478083.667363,
+  "facebook@Vijayendra-Singh": 1798478083.667363,
   "youtube": 1798473684.6607895
  },
- "n": 1474
+ "n": 1475
 }
