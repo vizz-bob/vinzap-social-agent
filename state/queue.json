@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "b2bf2f56",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Police Toy Car Realistic Pull Back Friction",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 238,
-    "was": 714,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Police Toy Car Realistic Pull Back Friction"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPolice Toy Car Realistic Pull Back Friction\n✔ Cash on Delivery available\n\nOnly ₹238 (was ₹714). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Police Toy Car Realistic Pull Back Friction | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798182073.3141794,
-     "id": "1044664101359104",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798182073.3141794,
-     "id": "5y4Zsv7oh78",
-     "dry": false
-    }
-   },
-   "created": 1798182047.1590805,
-   "after": 0,
-   "handle": "6fadfcdc-181a-4335-8517-777b1e85f6c4",
-   "product_url": "https://www.vinzapstore.in/product/6fadfcdc-181a-4335-8517-777b1e85f6c4",
-   "file": "b2bf2f56.mp4",
-   "thumb": "b2bf2f56_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1991598348486958"
-    }
-   }
-  },
-  {
    "id": "fa0395e5",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
    "file": "0c37fd8a.jpg",
    "thumb": "0c37fd8a.jpg"
+  },
+  {
+   "id": "af649603",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Kitchen Clamp 2 In 1 Measuring",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 80,
+    "was": 240,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Kitchen Clamp 2 In 1 Measuring"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPlastic Kitchen Clamp 2 In 1 Measuring\n✔ Cash on Delivery available\n\nOnly ₹80 (was ₹240). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798466459.5648246,
+     "id": "1181618081284652",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798466459.5648246,
+     "id": "1577759510853141",
+     "dry": false
+    }
+   },
+   "created": 1798466444.581675,
+   "after": 0,
+   "handle": "e5390057-1e69-4931-9114-b65843ca5b97",
+   "product_url": "https://www.vinzapstore.in/product/e5390057-1e69-4931-9114-b65843ca5b97",
+   "file": "af649603.mp4",
+   "thumb": "af649603_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1121466724277019"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1487579536838717"
+    }
+   }
   }
  ],
- "last_post": 1798464641.9936233,
+ "last_post": 1798466459.5648246,
  "log": [
-  "21:31:07 READY cc133515 Plastic Washing Board With Soap Holder | Home Decor (auto-approved)",
-  "21:31:14 POSTED facebook@Vinzap-Finds cc133515: 1005202902443355",
-  "21:31:17 POSTED youtube cc133515: DHw10zT-l6k",
-  "21:31:27 STORY POSTED facebook@Vinzap-Finds cc133515",
-  "22:00:44 READY 30384b90 Flipkart Courier Bags 6 X 8 Inch Tamper (auto-approved)",
   "22:00:47 POSTED facebook@Vinzap-Finds 30384b90: 1428352113685678_122128278801501659",
   "22:31:18 READY 0b005403 Fashion Sunglasses Metal Frame | Trending Shorts (auto-approved)",
   "22:31:25 POSTED facebook@Vinzap-Finds 0b005403: 1465606109076976",
@@ -4636,13 +4635,18 @@
   "18:31:35 POSTED youtube 2cda9f58: SDtZyGIFGxo",
   "18:31:44 STORY POSTED facebook@Vinzap-Finds 2cda9f58",
   "19:00:41 READY 0c37fd8a Rubber Gloves For Household Tasks (auto-approved)",
-  "19:00:45 POSTED facebook@Vinzap-Finds 0c37fd8a: 1428352113685678_122128851807501659"
+  "19:00:45 POSTED facebook@Vinzap-Finds 0c37fd8a: 1428352113685678_122128851807501659",
+  "19:30:59 READY af649603 Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas (auto-approved)",
+  "19:31:04 POSTED facebook@Vinzap-Finds af649603: 1181618081284652",
+  "19:31:09 POSTED facebook@Vijayendra-Singh af649603: 1577759510853141",
+  "19:31:16 STORY POSTED facebook@Vinzap-Finds af649603",
+  "19:31:22 STORY POSTED facebook@Vijayendra-Singh af649603"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798464641.9936233,
-  "facebook@Vijayendra-Singh": 1798461065.7573404,
+  "facebook@Vinzap-Finds": 1798466459.5648246,
+  "facebook@Vijayendra-Singh": 1798466459.5648246,
   "youtube": 1798462883.01398
  },
- "n": 1468
+ "n": 1469
 }
