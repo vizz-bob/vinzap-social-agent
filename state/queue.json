@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "97a7b6e8",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Dog Welcome Figurine Charmingly Hand",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 244,
-    "was": 732,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Dog Welcome Figurine Charmingly Hand | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Dog Welcome Figurine Charmingly Hand"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nDog Welcome Figurine Charmingly Hand\n✔ Cash on Delivery available\n\nOnly ₹244 (was ₹732). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Dog Welcome Figurine Charmingly Hand | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798113673.4072478,
-     "id": "29546365245056643",
-     "dry": false
-    }
-   },
-   "created": 1798113647.8559973,
-   "after": 0,
-   "handle": "4a768bc2-105e-4595-9ddc-7baf5efb4683",
-   "product_url": "https://www.vinzapstore.in/product/4a768bc2-105e-4595-9ddc-7baf5efb4683",
-   "file": "97a7b6e8.mp4",
-   "thumb": "97a7b6e8_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1599520522198408"
-    }
-   }
-  },
-  {
    "id": "7faa9910",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/b14a3a00-6090-4665-912f-fb4b8ee648d6",
    "file": "b2778381.jpg",
    "thumb": "b2778381.jpg"
+  },
+  {
+   "id": "7c98cbe1",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Garden Hand Trowel Steel Blade For Easy",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 402,
+    "was": 1206,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Garden Hand Trowel Steel Blade For Easy | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Garden Hand Trowel Steel Blade For Easy"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGarden Hand Trowel Steel Blade For Easy\n✔ Cash on Delivery available\n\nOnly ₹402 (was ₹1206). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Garden Hand Trowel Steel Blade For Easy | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798444855.5647526,
+     "id": "1734895061519225",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798444855.5647526,
+     "id": "1071751799275438",
+     "dry": false
+    }
+   },
+   "created": 1798444840.3605182,
+   "after": 0,
+   "handle": "1a194b27-4d0d-402c-b66d-964aa9b433b7",
+   "product_url": "https://www.vinzapstore.in/product/1a194b27-4d0d-402c-b66d-964aa9b433b7",
+   "file": "7c98cbe1.mp4",
+   "thumb": "7c98cbe1_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1735576684743225"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "2292660905468111"
+    }
+   }
   }
  ],
- "last_post": 1798443060.253133,
+ "last_post": 1798444855.5647526,
  "log": [
-  "15:31:10 READY 8908f1f9 Car Cleaning Brush For Tyre Dashboard | Kitchen Gadgets (auto-approved)",
-  "15:31:16 POSTED facebook@Vinzap-Finds 8908f1f9: 1828153055082766",
-  "15:31:20 POSTED youtube 8908f1f9: 5VSvRjRjBjU",
-  "15:31:30 STORY POSTED facebook@Vinzap-Finds 8908f1f9",
-  "16:00:43 READY 07ea73f6 Pop It Diary Fidget Notebook For Kids (auto-approved)",
   "16:00:47 POSTED facebook@Vinzap-Finds 07ea73f6: 1428352113685678_122128214727501659",
   "16:31:08 READY 130b834d Vacuum Insulated Water Bottle Cold Flask | Trending Shorts (auto-approved)",
   "16:31:13 POSTED facebook@Vinzap-Finds 130b834d: 2540032063073708",
@@ -4642,13 +4647,18 @@
   "12:31:19 POSTED youtube 0be364fc: VrKtwvQThiE",
   "12:31:27 STORY POSTED facebook@Vinzap-Finds 0be364fc",
   "13:01:00 READY b2778381 3 In 1 Kitchen Scissors Sharp Versatile (auto-approved)",
-  "13:01:03 POSTED facebook@Vinzap-Finds b2778381: 1428352113685678_122128803015501659"
+  "13:01:03 POSTED facebook@Vinzap-Finds b2778381: 1428352113685678_122128803015501659",
+  "13:30:55 READY 7c98cbe1 Garden Hand Trowel Steel Blade For Easy | Home Essentials (auto-approved)",
+  "13:30:59 POSTED facebook@Vinzap-Finds 7c98cbe1: 1734895061519225",
+  "13:31:02 POSTED facebook@Vijayendra-Singh 7c98cbe1: 1071751799275438",
+  "13:31:10 STORY POSTED facebook@Vinzap-Finds 7c98cbe1",
+  "13:31:18 STORY POSTED facebook@Vijayendra-Singh 7c98cbe1"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798443060.253133,
-  "facebook@Vijayendra-Singh": 1798439444.7535589,
+  "facebook@Vinzap-Finds": 1798444855.5647526,
+  "facebook@Vijayendra-Singh": 1798444855.5647526,
   "youtube": 1798441270.5976176
  },
- "n": 1456
+ "n": 1457
 }
