@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "0bd03524",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Moon Shape Tealight Candle Set Golden",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 912,
-    "was": 2736,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Moon Shape Tealight Candle Set Golden | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Moon Shape Tealight Candle Set Golden"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMoon Shape Tealight Candle Set Golden\n✔ Cash on Delivery available\n\nOnly ₹912 (was ₹2736). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Moon Shape Tealight Candle Set Golden | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798185664.4918532,
-     "id": "2362705914492630",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798185664.4918532,
-     "id": "1055433423751810",
-     "dry": false
-    }
-   },
-   "created": 1798185644.0180583,
-   "after": 0,
-   "handle": "f287a3b6-166b-46f2-a9b7-e83bfacbad94",
-   "product_url": "https://www.vinzapstore.in/product/f287a3b6-166b-46f2-a9b7-e83bfacbad94",
-   "file": "0bd03524.mp4",
-   "thumb": "0bd03524_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1855048442366496"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "4163123367151180"
-    }
-   }
-  },
-  {
    "id": "4e69a8f8",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/acf6140f-bebd-4a26-885d-cb59eef90a29",
    "file": "082a5fde.jpg",
    "thumb": "082a5fde.jpg"
+  },
+  {
+   "id": "f0b88d0d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Flower Cutter Garden Pruning Shears Grip",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 178,
+    "was": 534,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Flower Cutter Garden Pruning Shears Grip | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Flower Cutter Garden Pruning Shears Grip"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFlower Cutter Garden Pruning Shears Grip\n✔ Cash on Delivery available\n\nOnly ₹178 (was ₹534). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Flower Cutter Garden Pruning Shears Grip | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798470066.714625,
+     "id": "1196388289438824",
+     "dry": false
+    }
+   },
+   "created": 1798470047.4572496,
+   "after": 0,
+   "handle": "1b6bb432-152f-44ca-b266-21158608e3b6",
+   "product_url": "https://www.vinzapstore.in/product/1b6bb432-152f-44ca-b266-21158608e3b6",
+   "file": "f0b88d0d.mp4",
+   "thumb": "f0b88d0d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2623407011503274"
+    }
+   }
   }
  ],
- "last_post": 1798468243.1282675,
+ "last_post": 1798470066.714625,
  "log": [
-  "22:31:25 POSTED facebook@Vinzap-Finds 0b005403: 1465606109076976",
-  "22:31:29 POSTED facebook@Vijayendra-Singh 0b005403: 1185144287492617",
-  "22:31:37 STORY POSTED facebook@Vinzap-Finds 0b005403",
   "22:31:45 STORY POSTED facebook@Vijayendra-Singh 0b005403",
   "12:00:43 READY a5a9fa39 Electric Toothbrush (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds a5a9fa39: 1428352113685678_122128370703501659",
@@ -4640,13 +4627,16 @@
   "19:31:16 STORY POSTED facebook@Vinzap-Finds af649603",
   "19:31:22 STORY POSTED facebook@Vijayendra-Singh af649603",
   "20:00:43 READY 082a5fde Plastic 8 Grid Ice Cube Tray With Lid Skull (auto-approved)",
-  "20:00:47 POSTED facebook@Vinzap-Finds 082a5fde: 1428352113685678_122128860393501659"
+  "20:00:47 POSTED facebook@Vinzap-Finds 082a5fde: 1428352113685678_122128860393501659",
+  "20:31:06 READY f0b88d0d Flower Cutter Garden Pruning Shears Grip | Home Decor (auto-approved)",
+  "20:31:11 POSTED facebook@Vinzap-Finds f0b88d0d: 1196388289438824",
+  "20:31:19 STORY POSTED facebook@Vinzap-Finds f0b88d0d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798468243.1282675,
+  "facebook@Vinzap-Finds": 1798470066.714625,
   "facebook@Vijayendra-Singh": 1798466459.5648246,
   "youtube": 1798462883.01398
  },
- "n": 1470
+ "n": 1471
 }
