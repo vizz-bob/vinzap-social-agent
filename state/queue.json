@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "b238b7a1",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Flipkart Courier Bags 6.5 X 8 Inch Tamper",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 696,
-    "was": 2088,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Flipkart Courier Bags 6.5 X 8 Inch Tamper | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Flipkart Courier Bags 6.5 X 8 Inch Tamper"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nFlipkart Courier Bags 6.5 X 8 Inch Tamper\n✔ Cash on Delivery available\n\nOnly ₹696 (was ₹2088). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Flipkart Courier Bags 6.5 X 8 Inch Tamper | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798210868.102414,
-     "id": "2683224862141131",
-     "dry": false
-    }
-   },
-   "created": 1798210846.2655418,
-   "after": 0,
-   "handle": "f7a23aa4-89db-41d1-a9e1-b975785bac45",
-   "product_url": "https://www.vinzapstore.in/product/f7a23aa4-89db-41d1-a9e1-b975785bac45",
-   "file": "b238b7a1.mp4",
-   "thumb": "b238b7a1_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1542047534573136"
-    }
-   }
-  },
-  {
    "id": "515d270c",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/38b0f684-83bb-48c5-8d36-d1098aed004b",
    "file": "570423bc.jpg",
    "thumb": "570423bc.jpg"
+  },
+  {
+   "id": "fef99447",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Apple Cutter Effortless Fruit Slicing Coring",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 74,
+    "was": 222,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Apple Cutter Effortless Fruit Slicing Coring | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Apple Cutter Effortless Fruit Slicing Coring"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nApple Cutter Effortless Fruit Slicing Coring\n✔ Cash on Delivery available\n\nOnly ₹74 (was ₹222). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Apple Cutter Effortless Fruit Slicing Coring | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798542097.6267297,
+     "id": "1907870950248523",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798542097.6267297,
+     "id": "1137668022560948",
+     "dry": false
+    }
+   },
+   "created": 1798542077.8947434,
+   "after": 0,
+   "handle": "4cf45696-7926-4064-bc67-396d928a6c28",
+   "product_url": "https://www.vinzapstore.in/product/4cf45696-7926-4064-bc67-396d928a6c28",
+   "file": "fef99447.mp4",
+   "thumb": "fef99447_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4646188678952879"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1092235840552959"
+    }
+   }
   }
  ],
- "last_post": 1798540249.6298864,
+ "last_post": 1798542097.6267297,
  "log": [
-  "18:31:28 READY 0f6f0ba3 Juicer Easy To Use | Cooking (auto-approved)",
-  "18:31:34 POSTED facebook@Vinzap-Finds 0f6f0ba3: 1684743213120460",
-  "18:31:39 POSTED youtube 0f6f0ba3: HFhNJJlkAOk",
-  "18:31:48 STORY POSTED facebook@Vinzap-Finds 0f6f0ba3",
-  "19:00:46 READY 3f3791a1 Pearl Beaded Headband And Lightweight (auto-approved)",
   "19:00:50 POSTED facebook@Vinzap-Finds 3f3791a1: 1428352113685678_122128430301501659",
   "19:31:23 READY 71a2fbdc Plastic Organizer Box Neat Storage | Trending Shorts (auto-approved)",
   "19:31:27 POSTED facebook@Vinzap-Finds 71a2fbdc: 1599906465275689",
@@ -4642,13 +4647,18 @@
   "15:31:31 POSTED youtube 297d48da: 0dHwf5hwcx4",
   "15:31:42 STORY POSTED facebook@Vinzap-Finds 297d48da",
   "16:00:49 READY 570423bc Metal Mandala Tin Box Decorative Round (auto-approved)",
-  "16:00:53 POSTED facebook@Vinzap-Finds 570423bc: 1428352113685678_122129033415501659"
+  "16:00:53 POSTED facebook@Vinzap-Finds 570423bc: 1428352113685678_122129033415501659",
+  "16:31:37 READY fef99447 Apple Cutter Effortless Fruit Slicing Coring | Home Decor Ideas (auto-approved)",
+  "16:31:43 POSTED facebook@Vinzap-Finds fef99447: 1907870950248523",
+  "16:31:48 POSTED facebook@Vijayendra-Singh fef99447: 1137668022560948",
+  "16:31:59 STORY POSTED facebook@Vinzap-Finds fef99447",
+  "16:32:07 STORY POSTED facebook@Vijayendra-Singh fef99447"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798540249.6298864,
-  "facebook@Vijayendra-Singh": 1798536566.9228187,
+  "facebook@Vinzap-Finds": 1798542097.6267297,
+  "facebook@Vijayendra-Singh": 1798542097.6267297,
   "youtube": 1798538483.763481
  },
- "n": 1484
+ "n": 1485
 }
