@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "e0fc3fd7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "2 In 1 Egg Cutter Slicer And Wedger",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 122,
-    "was": 366,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "2 In 1 Egg Cutter Slicer And Wedger | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "2 In 1 Egg Cutter Slicer And Wedger"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Egg Cutter Slicer And Wedger\n✔ Cash on Delivery available\n\nOnly ₹122 (was ₹366). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "2 In 1 Egg Cutter Slicer And Wedger | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798275699.9819806,
-     "id": "29500250556309768",
-     "dry": false
-    }
-   },
-   "created": 1798275680.141824,
-   "after": 0,
-   "handle": "79776ed6-b2ad-4d43-bb39-dc26d69e64d1",
-   "product_url": "https://www.vinzapstore.in/product/79776ed6-b2ad-4d43-bb39-dc26d69e64d1",
-   "file": "e0fc3fd7.mp4",
-   "thumb": "e0fc3fd7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1179686627804740"
-    }
-   }
-  },
-  {
    "id": "1b14ec6f",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/98a53d32-a944-45c2-88a3-0ed7326e419f",
    "file": "06cc125f.jpg",
    "thumb": "06cc125f.jpg"
+  },
+  {
+   "id": "21acd358",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Air Bed Mattress For Car Back Seat",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 2508,
+    "was": 7524,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Air Bed Mattress For Car Back Seat"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Air Bed Mattress For Car Back Seat\n✔ Cash on Delivery available\n\nOnly ₹2508 (was ₹7524). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798560094.4232056,
+     "id": "1896731421674683",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798560094.4232056,
+     "id": "xpM4l34Nea4",
+     "dry": false
+    }
+   },
+   "created": 1798560072.5581808,
+   "after": 0,
+   "handle": "c7d1f309-c993-43a1-b328-9aef99b61ae5",
+   "product_url": "https://www.vinzapstore.in/product/c7d1f309-c993-43a1-b328-9aef99b61ae5",
+   "file": "21acd358.mp4",
+   "thumb": "21acd358_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2380585149443381"
+    }
+   }
   }
  ],
- "last_post": 1798558242.1250365,
+ "last_post": 1798560094.4232056,
  "log": [
-  "12:00:55 POSTED facebook@Vijayendra-Singh d7ca10ac: 1317760538089559_122145210681480728",
-  "12:31:08 READY 2b729628 School Craft Scissors Pen Shape Safety | Kitchen Organization (auto-approved)",
-  "12:31:15 POSTED facebook@Vinzap-Finds 2b729628: 1565948925584981",
-  "12:31:18 POSTED youtube 2b729628: 5aLNhjYAQO0",
   "12:31:28 STORY POSTED facebook@Vinzap-Finds 2b729628",
   "13:00:47 READY df44d2b8 Kids Cartoon Backpack Lightweight Spacious (auto-approved)",
   "13:00:51 POSTED facebook@Vinzap-Finds df44d2b8: 1428352113685678_122128591749501659",
@@ -4636,13 +4638,17 @@
   "20:31:34 STORY POSTED facebook@Vinzap-Finds 6343bec3",
   "21:00:42 READY 06cc125f Bicycle Headlight With Handlebar Mount (auto-approved)",
   "21:00:45 POSTED facebook@Vinzap-Finds 06cc125f: 1428352113685678_122129072547501659",
-  "21:00:48 POSTED facebook@Vijayendra-Singh 06cc125f: 1317760538089559_122146202193480728"
+  "21:00:48 POSTED facebook@Vijayendra-Singh 06cc125f: 1317760538089559_122146202193480728",
+  "21:31:34 READY 21acd358 Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets (auto-approved)",
+  "21:31:39 POSTED facebook@Vinzap-Finds 21acd358: 1896731421674683",
+  "21:31:46 POSTED youtube 21acd358: xpM4l34Nea4",
+  "21:31:54 STORY POSTED facebook@Vinzap-Finds 21acd358"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798558242.1250365,
+  "facebook@Vinzap-Finds": 1798560094.4232056,
   "facebook@Vijayendra-Singh": 1798558242.1250365,
-  "youtube": 1798548867.1777763
+  "youtube": 1798560094.4232056
  },
- "n": 1494
+ "n": 1495
 }
