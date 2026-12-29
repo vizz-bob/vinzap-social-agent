@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "d1ae60fe",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Round Multi Clip Drying Hanger For Socks",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 420,
-    "was": 1260,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Round Multi Clip Drying Hanger For Socks | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Round Multi Clip Drying Hanger For Socks"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nRound Multi Clip Drying Hanger For Socks\n✔ Cash on Delivery available\n\nOnly ₹420 (was ₹1260). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Round Multi Clip Drying Hanger For Socks",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798273857.7291617,
-     "id": "1428352113685678_122128384899501659",
-     "dry": false
-    }
-   },
-   "created": 1798273855.0691025,
-   "after": 0,
-   "handle": "b42b772f-3026-4874-80ea-5ba22df9d17a",
-   "product_url": "https://www.vinzapstore.in/product/b42b772f-3026-4874-80ea-5ba22df9d17a",
-   "file": "d1ae60fe.jpg",
-   "thumb": "d1ae60fe.jpg"
-  },
-  {
    "id": "e0fc3fd7",
    "status": "scheduled",
    "kind": "reel",
@@ -4427,13 +4379,64 @@
      "id": "2431181314088070"
     }
    }
+  },
+  {
+   "id": "06cc125f",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Bicycle Headlight With Handlebar Mount",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 198,
+    "was": 594,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "cooking",
+     "home decor"
+    ],
+    "yt_title": "Bicycle Headlight With Handlebar Mount | Cooking"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Bicycle Headlight With Handlebar Mount"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBicycle Headlight With Handlebar Mount\n✔ Cash on Delivery available\n\nOnly ₹198 (was ₹594). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
+   "title": "Bicycle Headlight With Handlebar Mount",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798558242.1250365,
+     "id": "1428352113685678_122129072547501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798558242.1250365,
+     "id": "1317760538089559_122146202193480728",
+     "dry": false
+    }
+   },
+   "created": 1798558239.5269768,
+   "after": 0,
+   "handle": "98a53d32-a944-45c2-88a3-0ed7326e419f",
+   "product_url": "https://www.vinzapstore.in/product/98a53d32-a944-45c2-88a3-0ed7326e419f",
+   "file": "06cc125f.jpg",
+   "thumb": "06cc125f.jpg"
   }
  ],
- "last_post": 1798556479.2153122,
+ "last_post": 1798558242.1250365,
  "log": [
-  "22:31:26 STORY POSTED facebook@Vijayendra-Singh 246de0c4",
-  "12:00:47 READY d7ca10ac Mobile Pouch Universal Fit With Seal (auto-approved)",
-  "12:00:51 POSTED facebook@Vinzap-Finds d7ca10ac: 1428352113685678_122128586541501659",
   "12:00:55 POSTED facebook@Vijayendra-Singh d7ca10ac: 1317760538089559_122145210681480728",
   "12:31:08 READY 2b729628 School Craft Scissors Pen Shape Safety | Kitchen Organization (auto-approved)",
   "12:31:15 POSTED facebook@Vinzap-Finds 2b729628: 1565948925584981",
@@ -4630,13 +4633,16 @@
   "20:00:44 POSTED facebook@Vinzap-Finds 3be682d0: 1428352113685678_122129064573501659",
   "20:31:19 READY 6343bec3 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
   "20:31:23 POSTED facebook@Vinzap-Finds 6343bec3: 1347570007511003",
-  "20:31:34 STORY POSTED facebook@Vinzap-Finds 6343bec3"
+  "20:31:34 STORY POSTED facebook@Vinzap-Finds 6343bec3",
+  "21:00:42 READY 06cc125f Bicycle Headlight With Handlebar Mount (auto-approved)",
+  "21:00:45 POSTED facebook@Vinzap-Finds 06cc125f: 1428352113685678_122129072547501659",
+  "21:00:48 POSTED facebook@Vijayendra-Singh 06cc125f: 1317760538089559_122146202193480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798556479.2153122,
-  "facebook@Vijayendra-Singh": 1798552891.7065258,
-  "youtube": 1798549287.1777763
+  "facebook@Vinzap-Finds": 1798558242.1250365,
+  "facebook@Vijayendra-Singh": 1798558242.1250365,
+  "youtube": 1798548867.1777763
  },
- "n": 1493
+ "n": 1494
 }
