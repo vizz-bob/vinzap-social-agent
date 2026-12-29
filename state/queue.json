@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "1b14ec6f",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Tubeless Tire Repair Nails Quick Fix",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 36,
-    "was": 108,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Tubeless Tire Repair Nails Quick Fix | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Tubeless Tire Repair Nails Quick Fix"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nTubeless Tire Repair Nails Quick Fix\n✔ Cash on Delivery available\n\nOnly ₹36 (was ₹108). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
-   "title": "Tubeless Tire Repair Nails Quick Fix",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798277438.940199,
-     "id": "1428352113685678_122128392231501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798277438.940199,
-     "id": "1317760538089559_122144833605480728",
-     "dry": false
-    }
-   },
-   "created": 1798277436.6353211,
-   "after": 0,
-   "handle": "4fe20a6d-bf89-414d-8571-103517b70244",
-   "product_url": "https://www.vinzapstore.in/product/4fe20a6d-bf89-414d-8571-103517b70244",
-   "file": "1b14ec6f.jpg",
-   "thumb": "1b14ec6f.jpg"
-  },
-  {
    "id": "b617f415",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4385,58 @@
      "id": "2380585149443381"
     }
    }
+  },
+  {
+   "id": "fccd93c9",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Oven 600W Otg Oven Toaster Griller",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 3990,
+    "was": 11970,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Oven 600W Otg Oven Toaster Griller | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Oven 600W Otg Oven Toaster Griller"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nOven 600W Otg Oven Toaster Griller\n✔ Cash on Delivery available\n\nOnly ₹3990 (was ₹11970). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Oven 600W Otg Oven Toaster Griller",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798561845.624379,
+     "id": "1428352113685678_122129079717501659",
+     "dry": false
+    }
+   },
+   "created": 1798561843.7276728,
+   "after": 0,
+   "handle": "0a59490a-bd6f-4796-94f7-5b59a46d8f58",
+   "product_url": "https://www.vinzapstore.in/product/0a59490a-bd6f-4796-94f7-5b59a46d8f58",
+   "file": "fccd93c9.jpg",
+   "thumb": "fccd93c9.jpg"
   }
  ],
- "last_post": 1798560094.4232056,
+ "last_post": 1798561845.624379,
  "log": [
-  "12:31:28 STORY POSTED facebook@Vinzap-Finds 2b729628",
-  "13:00:47 READY df44d2b8 Kids Cartoon Backpack Lightweight Spacious (auto-approved)",
   "13:00:51 POSTED facebook@Vinzap-Finds df44d2b8: 1428352113685678_122128591749501659",
   "13:31:20 READY aa47a826 Glass Water Jug With Lid And 4 Glasses Set | Kitchen Hacks (auto-approved)",
   "13:31:25 POSTED facebook@Vinzap-Finds aa47a826: 1234731735884188",
@@ -4642,13 +4634,15 @@
   "21:31:34 READY 21acd358 Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets (auto-approved)",
   "21:31:39 POSTED facebook@Vinzap-Finds 21acd358: 1896731421674683",
   "21:31:46 POSTED youtube 21acd358: xpM4l34Nea4",
-  "21:31:54 STORY POSTED facebook@Vinzap-Finds 21acd358"
+  "21:31:54 STORY POSTED facebook@Vinzap-Finds 21acd358",
+  "22:00:45 READY fccd93c9 Oven 600W Otg Oven Toaster Griller (auto-approved)",
+  "22:00:49 POSTED facebook@Vinzap-Finds fccd93c9: 1428352113685678_122129079717501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798560094.4232056,
+  "facebook@Vinzap-Finds": 1798561845.624379,
   "facebook@Vijayendra-Singh": 1798558242.1250365,
   "youtube": 1798560094.4232056
  },
- "n": 1495
+ "n": 1496
 }
