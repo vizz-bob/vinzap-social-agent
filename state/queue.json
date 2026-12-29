@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "b617f415",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Baby Headband Elastic Floral Design",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 32,
-    "was": 96,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Baby Headband Elastic Floral Design | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Baby Headband Elastic Floral Design"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBaby Headband Elastic Floral Design\n✔ Cash on Delivery available\n\nOnly ₹32 (was ₹96). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "Baby Headband Elastic Floral Design | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798279282.5660002,
-     "id": "1436520668294850",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798279282.5660002,
-     "id": "UVTUhlvoMxA",
-     "dry": false
-    }
-   },
-   "created": 1798279262.7779307,
-   "after": 0,
-   "handle": "97583273-35db-470a-beee-5e60d56f5444",
-   "product_url": "https://www.vinzapstore.in/product/97583273-35db-470a-beee-5e60d56f5444",
-   "file": "b617f415.mp4",
-   "thumb": "b617f415_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1047553087716973"
-    }
-   }
-  },
-  {
    "id": "12b20ee5",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/0a59490a-bd6f-4796-94f7-5b59a46d8f58",
    "file": "fccd93c9.jpg",
    "thumb": "fccd93c9.jpg"
+  },
+  {
+   "id": "f6a473e4",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Train Set Lights Sounds For Kids' Fun",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 236,
+    "was": 708,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Train Set Lights Sounds For Kids' Fun | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Train Set Lights Sounds For Kids' Fun"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTrain Set Lights Sounds For Kids' Fun\n✔ Cash on Delivery available\n\nOnly ₹236 (was ₹708). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Train Set Lights Sounds For Kids' Fun | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798563674.3045871,
+     "id": "1211187625179899",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798563674.3045871,
+     "id": "3100325233635738",
+     "dry": false
+    }
+   },
+   "created": 1798563650.1417036,
+   "after": 0,
+   "handle": "7bc2509a-3d8c-4b22-9f8f-73b230dd24ee",
+   "product_url": "https://www.vinzapstore.in/product/7bc2509a-3d8c-4b22-9f8f-73b230dd24ee",
+   "file": "f6a473e4.mp4",
+   "thumb": "f6a473e4_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2709361802912415"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1192096210426760"
+    }
+   }
   }
  ],
- "last_post": 1798561845.624379,
+ "last_post": 1798563674.3045871,
  "log": [
-  "13:00:51 POSTED facebook@Vinzap-Finds df44d2b8: 1428352113685678_122128591749501659",
-  "13:31:20 READY aa47a826 Glass Water Jug With Lid And 4 Glasses Set | Kitchen Hacks (auto-approved)",
-  "13:31:25 POSTED facebook@Vinzap-Finds aa47a826: 1234731735884188",
-  "13:31:28 POSTED facebook@Vijayendra-Singh aa47a826: 2225848198057253",
-  "13:31:37 STORY POSTED facebook@Vinzap-Finds aa47a826",
   "13:31:45 STORY POSTED facebook@Vijayendra-Singh aa47a826",
   "14:00:48 READY 3423647b Shock Mosquito Killer Lamp Uv Light Indoor (auto-approved)",
   "14:00:53 POSTED facebook@Vinzap-Finds 3423647b: 1428352113685678_122128598571501659",
@@ -4636,13 +4635,18 @@
   "21:31:46 POSTED youtube 21acd358: xpM4l34Nea4",
   "21:31:54 STORY POSTED facebook@Vinzap-Finds 21acd358",
   "22:00:45 READY fccd93c9 Oven 600W Otg Oven Toaster Griller (auto-approved)",
-  "22:00:49 POSTED facebook@Vinzap-Finds fccd93c9: 1428352113685678_122129079717501659"
+  "22:00:49 POSTED facebook@Vinzap-Finds fccd93c9: 1428352113685678_122129079717501659",
+  "22:31:14 READY f6a473e4 Train Set Lights Sounds For Kids' Fun | Home Essentials (auto-approved)",
+  "22:31:20 POSTED facebook@Vinzap-Finds f6a473e4: 1211187625179899",
+  "22:31:25 POSTED facebook@Vijayendra-Singh f6a473e4: 3100325233635738",
+  "22:31:31 STORY POSTED facebook@Vinzap-Finds f6a473e4",
+  "22:31:39 STORY POSTED facebook@Vijayendra-Singh f6a473e4"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798561845.624379,
-  "facebook@Vijayendra-Singh": 1798558242.1250365,
+  "facebook@Vinzap-Finds": 1798563674.3045871,
+  "facebook@Vijayendra-Singh": 1798563674.3045871,
   "youtube": 1798560094.4232056
  },
- "n": 1496
+ "n": 1497
 }
