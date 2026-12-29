@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "130b834d",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Vacuum Insulated Water Bottle Cold Flask",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 698,
-    "was": 2094,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Vacuum Insulated Water Bottle Cold Flask | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Vacuum Insulated Water Bottle Cold Flask"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nVacuum Insulated Water Bottle Cold Flask\n✔ Cash on Delivery available\n\nOnly ₹698 (was ₹2094). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #trendingshorts #kitchenhacks",
-   "title": "Vacuum Insulated Water Bottle Cold Flask | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798196468.996614,
-     "id": "2540032063073708",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798196468.996614,
-     "id": "1513470560777323",
-     "dry": false
-    }
-   },
-   "created": 1798196444.5140603,
-   "after": 0,
-   "handle": "0b0f8e37-4c45-433d-a415-b3c65532d926",
-   "product_url": "https://www.vinzapstore.in/product/0b0f8e37-4c45-433d-a415-b3c65532d926",
-   "file": "130b834d.mp4",
-   "thumb": "130b834d_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2186022912287599"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1681915926677104"
-    }
-   }
-  },
-  {
    "id": "4b3a849c",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/1d94af64-7bdf-4020-8678-5b5471241936",
    "file": "d8c208bf.jpg",
    "thumb": "d8c208bf.jpg"
+  },
+  {
+   "id": "1884da5b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "2 In 1 Pet Hair And Lint Remover Brush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 54,
+    "was": 162,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "2 In 1 Pet Hair And Lint Remover Brush | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "2 In 1 Pet Hair And Lint Remover Brush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Pet Hair And Lint Remover Brush\n✔ Cash on Delivery available\n\nOnly ₹54 (was ₹162). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #petlovers #petessentials #kitchenhacks #homeessentials",
+   "title": "2 In 1 Pet Hair And Lint Remover Brush | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798527659.7100322,
+     "id": "1829302808137290",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798527659.7100322,
+     "id": "FdYarQOQOvg",
+     "dry": false
+    }
+   },
+   "created": 1798527643.9043627,
+   "after": 0,
+   "handle": "3d14d60d-5eff-452b-83fb-fabd33fcf32f",
+   "product_url": "https://www.vinzapstore.in/product/3d14d60d-5eff-452b-83fb-fabd33fcf32f",
+   "file": "1884da5b.mp4",
+   "thumb": "1884da5b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1686428439919023"
+    }
+   }
   }
  ],
- "last_post": 1798525845.1061583,
+ "last_post": 1798527659.7100322,
  "log": [
-  "14:31:39 READY e0fc3fd7 2 In 1 Egg Cutter Slicer And Wedger | Home Decor (auto-approved)",
-  "14:31:44 POSTED facebook@Vinzap-Finds e0fc3fd7: 29500250556309768",
-  "14:31:52 STORY POSTED facebook@Vinzap-Finds e0fc3fd7",
-  "15:00:38 READY 1b14ec6f Tubeless Tire Repair Nails Quick Fix (auto-approved)",
   "15:00:42 POSTED facebook@Vinzap-Finds 1b14ec6f: 1428352113685678_122128392231501659",
   "15:00:46 POSTED facebook@Vijayendra-Singh 1b14ec6f: 1317760538089559_122144833605480728",
   "15:31:22 READY b617f415 Baby Headband Elastic Floral Design | Kitchen Hacks (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:46:27 STORY POSTED facebook@Vijayendra-Singh a4eaeb31",
   "12:00:45 READY d8c208bf Bean Sprout Floor Drain Cover For Bathroom (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds d8c208bf: 1428352113685678_122129000085501659",
-  "12:00:51 POSTED facebook@Vijayendra-Singh d8c208bf: 1317760538089559_122146015569480728"
+  "12:00:51 POSTED facebook@Vijayendra-Singh d8c208bf: 1317760538089559_122146015569480728",
+  "12:30:59 READY 1884da5b 2 In 1 Pet Hair And Lint Remover Brush | Kitchen Hacks (auto-approved)",
+  "12:31:04 POSTED facebook@Vinzap-Finds 1884da5b: 1829302808137290",
+  "12:31:09 POSTED youtube 1884da5b: FdYarQOQOvg",
+  "12:31:17 STORY POSTED facebook@Vinzap-Finds 1884da5b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798525845.1061583,
+  "facebook@Vinzap-Finds": 1798527659.7100322,
   "facebook@Vijayendra-Singh": 1798525845.1061583,
-  "youtube": 1798473264.6607895
+  "youtube": 1798527659.7100322
  },
- "n": 1476
+ "n": 1477
 }
