@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "48118d5a",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Garment Steamer Ironing Glove Steaming Mitt",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 330,
-    "was": 990,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Garment Steamer Ironing Glove Steaming Mitt | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Garment Steamer Ironing Glove Steaming Mitt"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGarment Steamer Ironing Glove Steaming Mitt\n✔ Cash on Delivery available\n\nOnly ₹330 (was ₹990). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Garment Steamer Ironing Glove Steaming Mitt",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798209043.6053524,
-     "id": "1428352113685678_122128260741501659",
-     "dry": false
-    }
-   },
-   "created": 1798209041.4962451,
-   "after": 0,
-   "handle": "35167ffc-aa37-4853-b8f3-1bccfc4cad1b",
-   "product_url": "https://www.vinzapstore.in/product/35167ffc-aa37-4853-b8f3-1bccfc4cad1b",
-   "file": "48118d5a.jpg",
-   "thumb": "48118d5a.jpg"
-  },
-  {
    "id": "b238b7a1",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "2225999191459474"
     }
    }
+  },
+  {
+   "id": "570423bc",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Metal Mandala Tin Box Decorative Round",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 92,
+    "was": 276,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Metal Mandala Tin Box Decorative Round | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Metal Mandala Tin Box Decorative Round"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMetal Mandala Tin Box Decorative Round\n✔ Cash on Delivery available\n\nOnly ₹92 (was ₹276). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Metal Mandala Tin Box Decorative Round",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798540249.6298864,
+     "id": "1428352113685678_122129033415501659",
+     "dry": false
+    }
+   },
+   "created": 1798540247.026066,
+   "after": 0,
+   "handle": "38b0f684-83bb-48c5-8d36-d1098aed004b",
+   "product_url": "https://www.vinzapstore.in/product/38b0f684-83bb-48c5-8d36-d1098aed004b",
+   "file": "570423bc.jpg",
+   "thumb": "570423bc.jpg"
   }
  ],
- "last_post": 1798538483.763481,
+ "last_post": 1798540249.6298864,
  "log": [
-  "17:57:51 POSTED facebook@Vinzap-Finds b4abcfd8: 1428352113685678_122128419891501659",
-  "17:57:54 POSTED facebook@Vijayendra-Singh b4abcfd8: 1317760538089559_122144926005480728",
   "18:31:28 READY 0f6f0ba3 Juicer Easy To Use | Cooking (auto-approved)",
   "18:31:34 POSTED facebook@Vinzap-Finds 0f6f0ba3: 1684743213120460",
   "18:31:39 POSTED youtube 0f6f0ba3: HFhNJJlkAOk",
@@ -4642,13 +4640,15 @@
   "15:31:23 READY 297d48da Kids Plastic Clothes Hangers Cute Bow | Home Decor (auto-approved)",
   "15:31:26 POSTED facebook@Vinzap-Finds 297d48da: 1516385627117522",
   "15:31:31 POSTED youtube 297d48da: 0dHwf5hwcx4",
-  "15:31:42 STORY POSTED facebook@Vinzap-Finds 297d48da"
+  "15:31:42 STORY POSTED facebook@Vinzap-Finds 297d48da",
+  "16:00:49 READY 570423bc Metal Mandala Tin Box Decorative Round (auto-approved)",
+  "16:00:53 POSTED facebook@Vinzap-Finds 570423bc: 1428352113685678_122129033415501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798538483.763481,
+  "facebook@Vinzap-Finds": 1798540249.6298864,
   "facebook@Vijayendra-Singh": 1798536566.9228187,
   "youtube": 1798538483.763481
  },
- "n": 1483
+ "n": 1484
 }
