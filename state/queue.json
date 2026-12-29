@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "f6978be2",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Home Repairing Tool Kit With Hammer Pliers",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1930,
-    "was": 5790,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Home Repairing Tool Kit With Hammer Pliers | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Home Repairing Tool Kit With Hammer Pliers"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nHome Repairing Tool Kit With Hammer Pliers\n✔ Cash on Delivery available\n\nOnly ₹1930 (was ₹5790). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Home Repairing Tool Kit With Hammer Pliers | Kitchen Organization",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798268458.9853096,
-     "id": "928686906974640",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798268458.9853096,
-     "id": "7lK-0Pypx3E",
-     "dry": false
-    }
-   },
-   "created": 1798268443.9833233,
-   "after": 0,
-   "handle": "d7c07f77-4957-4720-a8bc-b3d7a283424e",
-   "product_url": "https://www.vinzapstore.in/product/d7c07f77-4957-4720-a8bc-b3d7a283424e",
-   "file": "f6978be2.mp4",
-   "thumb": "f6978be2_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "3037295086610388"
-    }
-   }
-  },
-  {
    "id": "ff5cf8aa",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/a05d3e5b-4b31-48b4-92df-562391529a8b",
    "file": "506185d9.jpg",
    "thumb": "506185d9.jpg"
+  },
+  {
+   "id": "c26424e6",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 444,
+    "was": 899,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Toothbrush | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Toothbrush | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798552891.7065258,
+     "id": "1044842258684484",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798552891.7065258,
+     "id": "1637848101430279",
+     "dry": false
+    }
+   },
+   "created": 1798552873.140501,
+   "after": 0,
+   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "file": "c26424e6.mp4",
+   "thumb": "c26424e6_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2452790945549007"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "2208302316482638"
+    }
+   }
   }
  ],
- "last_post": 1798551081.9568594,
+ "last_post": 1798552891.7065258,
  "log": [
-  "21:31:11 READY 96d6dec2 Padded Boxing Gloves Comfortable Secure Fit | Home Decor (auto-approved)",
-  "21:31:14 POSTED facebook@Vinzap-Finds 96d6dec2: 1726935835507615",
-  "21:31:19 POSTED youtube 96d6dec2: U6YF0hnQpVE",
-  "21:31:26 STORY POSTED facebook@Vinzap-Finds 96d6dec2",
-  "22:01:00 READY e825c526 Rebound Abdominal Exercise Roller Wheel (auto-approved)",
   "22:01:03 POSTED facebook@Vinzap-Finds e825c526: 1428352113685678_122128456851501659",
   "22:31:05 READY 246de0c4 Baby Walking Support First Steps Harness | Trending Shorts (auto-approved)",
   "22:31:08 POSTED facebook@Vinzap-Finds 246de0c4: 1547558333893430",
@@ -4636,13 +4635,18 @@
   "18:31:40 POSTED youtube 0c0c8d0d: 3G2U_brIrGg",
   "18:31:49 STORY POSTED facebook@Vinzap-Finds 0c0c8d0d",
   "19:01:21 READY 506185d9 Magnetic Motion Sensor Light For Cabinet (auto-approved)",
-  "19:01:26 POSTED facebook@Vinzap-Finds 506185d9: 1428352113685678_122129055603501659"
+  "19:01:26 POSTED facebook@Vinzap-Finds 506185d9: 1428352113685678_122129055603501659",
+  "19:31:31 READY c26424e6 Electric Toothbrush | Home Decor Ideas (auto-approved)",
+  "19:31:36 POSTED facebook@Vinzap-Finds c26424e6: 1044842258684484",
+  "19:31:41 POSTED facebook@Vijayendra-Singh c26424e6: 1637848101430279",
+  "19:31:50 STORY POSTED facebook@Vinzap-Finds c26424e6",
+  "19:32:02 STORY POSTED facebook@Vijayendra-Singh c26424e6"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798551081.9568594,
-  "facebook@Vijayendra-Singh": 1798547450.5635252,
+  "facebook@Vinzap-Finds": 1798552891.7065258,
+  "facebook@Vijayendra-Singh": 1798552891.7065258,
   "youtube": 1798549287.1777763
  },
- "n": 1490
+ "n": 1491
 }
