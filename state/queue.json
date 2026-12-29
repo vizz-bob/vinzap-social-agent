@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "0b005403",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Fashion Sunglasses Metal Frame",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 130,
-    "was": 390,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Fashion Sunglasses Metal Frame | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Fashion Sunglasses Metal Frame"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nFashion Sunglasses Metal Frame\n✔ Cash on Delivery available\n\nOnly ₹130 (was ₹390). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
-   "title": "Fashion Sunglasses Metal Frame | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798218078.6547139,
-     "id": "1465606109076976",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798218078.6547139,
-     "id": "1185144287492617",
-     "dry": false
-    }
-   },
-   "created": 1798218053.7743351,
-   "after": 0,
-   "handle": "603d48ac-10d7-4086-b642-f0b781d5cfc5",
-   "product_url": "https://www.vinzapstore.in/product/603d48ac-10d7-4086-b642-f0b781d5cfc5",
-   "file": "0b005403.mp4",
-   "thumb": "0b005403_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2211741339703583"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1010499288448070"
-    }
-   }
-  },
-  {
    "id": "a5a9fa39",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/e4e4f825-e81c-487a-8f1f-8770b9239a3a",
    "file": "c6029b5a.jpg",
    "thumb": "c6029b5a.jpg"
+  },
+  {
+   "id": "0c0c8d0d",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Bicycle Phone Holder With Handlebar",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 270,
+    "was": 810,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Plastic Bicycle Phone Holder With Handlebar | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Bicycle Phone Holder With Handlebar"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPlastic Bicycle Phone Holder With Handlebar\n✔ Cash on Delivery available\n\nOnly ₹270 (was ₹810). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Plastic Bicycle Phone Holder With Handlebar | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798549287.1777763,
+     "id": "1529298982466354",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798549287.1777763,
+     "id": "3G2U_brIrGg",
+     "dry": false
+    }
+   },
+   "created": 1798549267.3825338,
+   "after": 0,
+   "handle": "a4b2539e-210d-4c00-9f20-e354b43db04c",
+   "product_url": "https://www.vinzapstore.in/product/a4b2539e-210d-4c00-9f20-e354b43db04c",
+   "file": "0c0c8d0d.mp4",
+   "thumb": "0c0c8d0d_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1242823504941318"
+    }
+   }
   }
  ],
- "last_post": 1798547450.5635252,
+ "last_post": 1798549287.1777763,
  "log": [
-  "20:31:08 READY 07ab2662 Luggage Wheel Cover Noise Reducing | Home Essentials (auto-approved)",
-  "20:31:11 POSTED facebook@Vinzap-Finds 07ab2662: 2402304667196205",
-  "20:31:22 STORY POSTED facebook@Vinzap-Finds 07ab2662",
-  "21:00:51 READY bd5cf527 Plastic 6 Pocket Document File Folder (auto-approved)",
   "21:00:58 POSTED facebook@Vinzap-Finds bd5cf527: 1428352113685678_122128448493501659",
   "21:01:02 POSTED facebook@Vijayendra-Singh bd5cf527: 1317760538089559_122145038919480728",
   "21:31:11 READY 96d6dec2 Padded Boxing Gloves Comfortable Secure Fit | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:31:38 STORY POSTED facebook@Vinzap-Finds b29cf1ca",
   "18:00:50 READY c6029b5a Sports Training Boxing Gloves With Padded (auto-approved)",
   "18:00:54 POSTED facebook@Vinzap-Finds c6029b5a: 1428352113685678_122129046483501659",
-  "18:00:57 POSTED facebook@Vijayendra-Singh c6029b5a: 1317760538089559_122146142385480728"
+  "18:00:57 POSTED facebook@Vijayendra-Singh c6029b5a: 1317760538089559_122146142385480728",
+  "18:31:27 READY 0c0c8d0d Plastic Bicycle Phone Holder With Handlebar | Home Decor (auto-approved)",
+  "18:31:32 POSTED facebook@Vinzap-Finds 0c0c8d0d: 1529298982466354",
+  "18:31:40 POSTED youtube 0c0c8d0d: 3G2U_brIrGg",
+  "18:31:49 STORY POSTED facebook@Vinzap-Finds 0c0c8d0d"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798547450.5635252,
+  "facebook@Vinzap-Finds": 1798549287.1777763,
   "facebook@Vijayendra-Singh": 1798547450.5635252,
-  "youtube": 1798538063.763481
+  "youtube": 1798549287.1777763
  },
- "n": 1488
+ "n": 1489
 }
