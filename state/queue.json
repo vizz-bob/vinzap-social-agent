@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "e15990b2",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Cleaning Cloth Highly Absorbent",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 70,
-    "was": 210,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Cleaning Cloth Highly Absorbent"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Cleaning Cloth Highly Absorbent\n✔ Cash on Delivery available\n\nOnly ₹70 (was ₹210). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #kitchengadgets #kitchenorganization",
-   "title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798200071.9585273,
-     "id": "1173765618710706",
-     "dry": false
-    }
-   },
-   "created": 1798200052.4182887,
-   "after": 0,
-   "handle": "89f09f27-c368-49be-aed2-4efd735f67d5",
-   "product_url": "https://www.vinzapstore.in/product/89f09f27-c368-49be-aed2-4efd735f67d5",
-   "file": "e15990b2.mp4",
-   "thumb": "e15990b2_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1145188881889073"
-    }
-   }
-  },
-  {
    "id": "0c972697",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/49ff7821-9b96-4e08-9cdf-6c5380740055",
    "file": "b3f4c1c6.jpg",
    "thumb": "b3f4c1c6.jpg"
+  },
+  {
+   "id": "bfe0aa2c",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Garden Flower Stake Light For Pathway Lawn",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 458,
+    "was": 1374,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Garden Flower Stake Light For Pathway Lawn | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Garden Flower Stake Light For Pathway Lawn"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGarden Flower Stake Light For Pathway Lawn\n✔ Cash on Delivery available\n\nOnly ₹458 (was ₹1374). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
+   "title": "Garden Flower Stake Light For Pathway Lawn | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798531298.415456,
+     "id": "1663299661770999",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798531298.415456,
+     "id": "1806522840443256",
+     "dry": false
+    }
+   },
+   "created": 1798531279.4028404,
+   "after": 0,
+   "handle": "a8ccc0ab-4b5a-4084-a092-f1327c30b4c6",
+   "product_url": "https://www.vinzapstore.in/product/a8ccc0ab-4b5a-4084-a092-f1327c30b4c6",
+   "file": "bfe0aa2c.mp4",
+   "thumb": "bfe0aa2c_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2649735385507066"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "4379755665501600"
+    }
+   }
   }
  ],
- "last_post": 1798529444.1315446,
+ "last_post": 1798531298.415456,
  "log": [
-  "15:31:22 READY b617f415 Baby Headband Elastic Floral Design | Kitchen Hacks (auto-approved)",
-  "15:31:26 POSTED facebook@Vinzap-Finds b617f415: 1436520668294850",
-  "15:31:33 POSTED youtube b617f415: UVTUhlvoMxA",
-  "15:31:42 STORY POSTED facebook@Vinzap-Finds b617f415",
-  "16:00:43 READY 12b20ee5 Fancy Shape Chalkboard Sticker Labels (auto-approved)",
   "16:00:46 POSTED facebook@Vinzap-Finds 12b20ee5: 1428352113685678_122128402521501659",
   "16:31:38 READY 357909e7 3 Digit Combination Helmet Cable Lock | Kitchen Gadgets (auto-approved)",
   "16:31:43 POSTED facebook@Vinzap-Finds 357909e7: 1630038442490185",
@@ -4642,13 +4647,18 @@
   "12:31:09 POSTED youtube 1884da5b: FdYarQOQOvg",
   "12:31:17 STORY POSTED facebook@Vinzap-Finds 1884da5b",
   "13:00:44 READY b3f4c1c6 Golden Cartoon Spoon Set Tableware (auto-approved)",
-  "13:00:50 POSTED facebook@Vinzap-Finds b3f4c1c6: 1428352113685678_122129005791501659"
+  "13:00:50 POSTED facebook@Vinzap-Finds b3f4c1c6: 1428352113685678_122129005791501659",
+  "13:31:38 READY bfe0aa2c Garden Flower Stake Light For Pathway Lawn | Home Decor Ideas (auto-approved)",
+  "13:31:42 POSTED facebook@Vinzap-Finds bfe0aa2c: 1663299661770999",
+  "13:31:47 POSTED facebook@Vijayendra-Singh bfe0aa2c: 1806522840443256",
+  "13:31:55 STORY POSTED facebook@Vinzap-Finds bfe0aa2c",
+  "13:32:02 STORY POSTED facebook@Vijayendra-Singh bfe0aa2c"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798529444.1315446,
-  "facebook@Vijayendra-Singh": 1798525845.1061583,
+  "facebook@Vinzap-Finds": 1798531298.415456,
+  "facebook@Vijayendra-Singh": 1798531298.415456,
   "youtube": 1798527659.7100322
  },
- "n": 1478
+ "n": 1479
 }
