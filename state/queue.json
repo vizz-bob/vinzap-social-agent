@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "afec57fa",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Travel Organizer Bag Lightweight Storage",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 234,
-    "was": 702,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Travel Organizer Bag Lightweight Storage | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Travel Organizer Bag Lightweight Storage"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nTravel Organizer Bag Lightweight Storage\n✔ Cash on Delivery available\n\nOnly ₹234 (was ₹702). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #kitchenhacks #homeessentials",
-   "title": "Travel Organizer Bag Lightweight Storage | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798272084.877883,
-     "id": "976553275542121",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798272084.877883,
-     "id": "1977615993405529",
-     "dry": false
-    }
-   },
-   "created": 1798272066.305026,
-   "after": 0,
-   "handle": "eec110b3-bff6-411d-87b1-e253af7ef720",
-   "product_url": "https://www.vinzapstore.in/product/eec110b3-bff6-411d-87b1-e253af7ef720",
-   "file": "afec57fa.mp4",
-   "thumb": "afec57fa_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1917918406070036"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1196605809372198"
-    }
-   }
-  },
-  {
    "id": "d1ae60fe",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/b4a6a17c-92d8-421e-989c-e131e58aee84",
    "file": "3be682d0.jpg",
    "thumb": "3be682d0.jpg"
+  },
+  {
+   "id": "6343bec3",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Ball Design Car Push Start Button Cover",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 333,
+    "was": 999,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Ball Design Car Push Start Button Cover"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798556479.2153122,
+     "id": "1347570007511003",
+     "dry": false
+    }
+   },
+   "created": 1798556457.4511492,
+   "after": 0,
+   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
+   "file": "6343bec3.mp4",
+   "thumb": "6343bec3_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2431181314088070"
+    }
+   }
   }
  ],
- "last_post": 1798554641.025316,
+ "last_post": 1798556479.2153122,
  "log": [
-  "22:31:08 POSTED facebook@Vinzap-Finds 246de0c4: 1547558333893430",
-  "22:31:11 POSTED facebook@Vijayendra-Singh 246de0c4: 3326922294159116",
-  "22:31:18 STORY POSTED facebook@Vinzap-Finds 246de0c4",
   "22:31:26 STORY POSTED facebook@Vijayendra-Singh 246de0c4",
   "12:00:47 READY d7ca10ac Mobile Pouch Universal Fit With Seal (auto-approved)",
   "12:00:51 POSTED facebook@Vinzap-Finds d7ca10ac: 1428352113685678_122128586541501659",
@@ -4640,13 +4627,16 @@
   "19:31:50 STORY POSTED facebook@Vinzap-Finds c26424e6",
   "19:32:02 STORY POSTED facebook@Vijayendra-Singh c26424e6",
   "20:00:41 READY 3be682d0 Pill Organizer Box 6 Compartment Daily (auto-approved)",
-  "20:00:44 POSTED facebook@Vinzap-Finds 3be682d0: 1428352113685678_122129064573501659"
+  "20:00:44 POSTED facebook@Vinzap-Finds 3be682d0: 1428352113685678_122129064573501659",
+  "20:31:19 READY 6343bec3 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
+  "20:31:23 POSTED facebook@Vinzap-Finds 6343bec3: 1347570007511003",
+  "20:31:34 STORY POSTED facebook@Vinzap-Finds 6343bec3"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798554641.025316,
+  "facebook@Vinzap-Finds": 1798556479.2153122,
   "facebook@Vijayendra-Singh": 1798552891.7065258,
   "youtube": 1798549287.1777763
  },
- "n": 1492
+ "n": 1493
 }
