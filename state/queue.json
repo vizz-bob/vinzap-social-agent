@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "cc133515",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Washing Board With Soap Holder",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 364,
-    "was": 1092,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Plastic Washing Board With Soap Holder | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Washing Board With Soap Holder"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPlastic Washing Board With Soap Holder\n✔ Cash on Delivery available\n\nOnly ₹364 (was ₹1092). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Plastic Washing Board With Soap Holder | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798214467.200611,
-     "id": "1005202902443355",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798214467.200611,
-     "id": "DHw10zT-l6k",
-     "dry": false
-    }
-   },
-   "created": 1798214445.9664779,
-   "after": 0,
-   "handle": "e0ffb05d-da4a-48b3-afe1-8bd3c58d49d2",
-   "product_url": "https://www.vinzapstore.in/product/e0ffb05d-da4a-48b3-afe1-8bd3c58d49d2",
-   "file": "cc133515.mp4",
-   "thumb": "cc133515_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2069667930391132"
-    }
-   }
-  },
-  {
    "id": "30384b90",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/777033b2-c4bd-4e65-9e66-f765cae7a626",
    "file": "7039eed6.jpg",
    "thumb": "7039eed6.jpg"
+  },
+  {
+   "id": "b29cf1ca",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Handheld Knife Sharpener With Grip Handle",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 150,
+    "was": 450,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Handheld Knife Sharpener With Grip Handle | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Handheld Knife Sharpener With Grip Handle"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nHandheld Knife Sharpener With Grip Handle\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
+   "title": "Handheld Knife Sharpener With Grip Handle | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798545685.1695232,
+     "id": "1192750576452939",
+     "dry": false
+    }
+   },
+   "created": 1798545667.5835156,
+   "after": 0,
+   "handle": "87c47eb8-5243-4327-bc77-b9f9e874b248",
+   "product_url": "https://www.vinzapstore.in/product/87c47eb8-5243-4327-bc77-b9f9e874b248",
+   "file": "b29cf1ca.mp4",
+   "thumb": "b29cf1ca_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1852109336112795"
+    }
+   }
   }
  ],
- "last_post": 1798543847.053579,
+ "last_post": 1798545685.1695232,
  "log": [
-  "19:31:27 POSTED facebook@Vinzap-Finds 71a2fbdc: 1599906465275689",
-  "19:31:32 POSTED facebook@Vijayendra-Singh 71a2fbdc: 1534172451932516",
-  "19:31:39 STORY POSTED facebook@Vinzap-Finds 71a2fbdc",
   "19:31:46 STORY POSTED facebook@Vijayendra-Singh 71a2fbdc",
   "20:01:05 READY 346ce965 Pistachio Cream Cigar Rolls Luxurious Dubai (auto-approved)",
   "20:01:10 POSTED facebook@Vinzap-Finds 346ce965: 1428352113685678_122128437945501659",
@@ -4646,13 +4637,16 @@
   "16:31:59 STORY POSTED facebook@Vinzap-Finds fef99447",
   "16:32:07 STORY POSTED facebook@Vijayendra-Singh fef99447",
   "17:00:47 READY 7039eed6 Self Adhesive Plastic 5 Hook Wall Hanger (auto-approved)",
-  "17:00:50 POSTED facebook@Vinzap-Finds 7039eed6: 1428352113685678_122129040051501659"
+  "17:00:50 POSTED facebook@Vinzap-Finds 7039eed6: 1428352113685678_122129040051501659",
+  "17:31:25 READY b29cf1ca Handheld Knife Sharpener With Grip Handle | Kitchen Hacks (auto-approved)",
+  "17:31:29 POSTED facebook@Vinzap-Finds b29cf1ca: 1192750576452939",
+  "17:31:38 STORY POSTED facebook@Vinzap-Finds b29cf1ca"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798543847.053579,
+  "facebook@Vinzap-Finds": 1798545685.1695232,
   "facebook@Vijayendra-Singh": 1798542097.6267297,
   "youtube": 1798538483.763481
  },
- "n": 1486
+ "n": 1487
 }
