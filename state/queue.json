@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "346ce965",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Pistachio Cream Cigar Rolls Luxurious Dubai",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 120,
-    "was": 360,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Pistachio Cream Cigar Rolls Luxurious Dubai | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Pistachio Cream Cigar Rolls Luxurious Dubai"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPistachio Cream Cigar Rolls Luxurious Dubai\n✔ Cash on Delivery available\n\nOnly ₹120 (was ₹360). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #petlovers #petessentials #kitchenhacks #homeessentials",
-   "title": "Pistachio Cream Cigar Rolls Luxurious Dubai",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798295465.9758859,
-     "id": "1428352113685678_122128437945501659",
-     "dry": false
-    }
-   },
-   "created": 1798295463.6401134,
-   "after": 0,
-   "handle": "b8a60c1b-945f-4d37-aaad-048b5eb6e396",
-   "product_url": "https://www.vinzapstore.in/product/b8a60c1b-945f-4d37-aaad-048b5eb6e396",
-   "file": "346ce965.jpg",
-   "thumb": "346ce965.jpg"
-  },
-  {
    "id": "07ab2662",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "1852423492695596"
     }
    }
+  },
+  {
+   "id": "360fa388",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Fruit Print Hanging Hand Towel Set",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1200,
+    "was": 3600,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Fruit Print Hanging Hand Towel Set | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Fruit Print Hanging Hand Towel Set"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFruit Print Hanging Hand Towel Set\n✔ Cash on Delivery available\n\nOnly ₹1200 (was ₹3600). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bathroomaccessories #kitchenhacks #homeessentials",
+   "title": "Fruit Print Hanging Hand Towel Set",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798626641.6837037,
+     "id": "1428352113685678_122129247759501659",
+     "dry": false
+    }
+   },
+   "created": 1798626639.047559,
+   "after": 0,
+   "handle": "68802ebd-227b-44b7-8337-80242ea8db4e",
+   "product_url": "https://www.vinzapstore.in/product/68802ebd-227b-44b7-8337-80242ea8db4e",
+   "file": "360fa388.jpg",
+   "thumb": "360fa388.jpg"
   }
  ],
- "last_post": 1798624861.2078955,
+ "last_post": 1798626641.6837037,
  "log": [
-  "18:00:47 POSTED facebook@Vinzap-Finds 79878230: 1428352113685678_122128645215501659",
-  "18:00:51 POSTED facebook@Vijayendra-Singh 79878230: 1317760538089559_122145299187480728",
   "18:31:12 READY 2eefb8d0 Kids Money Bank Metal Piggy Bank With Lock | Trending Shorts (auto-approved)",
   "18:31:15 POSTED facebook@Vinzap-Finds 2eefb8d0: 2091441178203968",
   "18:31:21 POSTED youtube 2eefb8d0: YRltCJrNT_E",
@@ -4642,13 +4640,15 @@
   "15:31:01 READY cf61c212 Acrylic 3 Tier Snack And Dessert Serving | Home Decor (auto-approved)",
   "15:31:04 POSTED facebook@Vinzap-Finds cf61c212: 30494658806886783",
   "15:31:09 POSTED youtube cf61c212: cl8fMpZiVpw",
-  "15:31:16 STORY POSTED facebook@Vinzap-Finds cf61c212"
+  "15:31:16 STORY POSTED facebook@Vinzap-Finds cf61c212",
+  "16:00:41 READY 360fa388 Fruit Print Hanging Hand Towel Set (auto-approved)",
+  "16:00:46 POSTED facebook@Vinzap-Finds 360fa388: 1428352113685678_122129247759501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798624861.2078955,
+  "facebook@Vinzap-Finds": 1798626641.6837037,
   "facebook@Vijayendra-Singh": 1798623041.000516,
   "youtube": 1798624861.2078955
  },
- "n": 1505
+ "n": 1506
 }
