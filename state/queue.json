@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "aa47a826",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Glass Water Jug With Lid And 4 Glasses Set",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 902,
-    "was": 2706,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Glass Water Jug With Lid And 4 Glasses Set | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Glass Water Jug With Lid And 4 Glasses Set"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGlass Water Jug With Lid And 4 Glasses Set\n✔ Cash on Delivery available\n\nOnly ₹902 (was ₹2706). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Glass Water Jug With Lid And 4 Glasses Set | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798358480.1025891,
-     "id": "1234731735884188",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798358480.1025891,
-     "id": "2225848198057253",
-     "dry": false
-    }
-   },
-   "created": 1798358461.3279538,
-   "after": 0,
-   "handle": "089736b6-80da-4997-9d5a-4019b563db05",
-   "product_url": "https://www.vinzapstore.in/product/089736b6-80da-4997-9d5a-4019b563db05",
-   "file": "aa47a826.mp4",
-   "thumb": "aa47a826_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2623054798216432"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1237206405635642"
-    }
-   }
-  },
-  {
    "id": "3423647b",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/54e44870-36db-4d88-8af6-b3fa4dadeef2",
    "file": "63da449f.jpg",
    "thumb": "63da449f.jpg"
+  },
+  {
+   "id": "c19f0b5a",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Furniture Leveler Pads Instantly Stabilize",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 700,
+    "was": 2100,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Furniture Leveler Pads Instantly Stabilize | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Furniture Leveler Pads Instantly Stabilize"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFurniture Leveler Pads Instantly Stabilize\n✔ Cash on Delivery available\n\nOnly ₹700 (was ₹2100). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
+   "title": "Furniture Leveler Pads Instantly Stabilize | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798643776.9222322,
+     "id": "1199872019285322",
+     "dry": false
+    }
+   },
+   "created": 1798643757.49065,
+   "after": 0,
+   "handle": "7ab30ef4-7f89-4d95-9452-68efb439072d",
+   "product_url": "https://www.vinzapstore.in/product/7ab30ef4-7f89-4d95-9452-68efb439072d",
+   "file": "c19f0b5a.mp4",
+   "thumb": "c19f0b5a_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1190346173362464"
+    }
+   }
   }
  ],
- "last_post": 1798641942.2251792,
+ "last_post": 1798643776.9222322,
  "log": [
-  "22:31:35 POSTED facebook@Vinzap-Finds d6fc9f61: 2349243562529566",
-  "22:31:39 POSTED facebook@Vijayendra-Singh d6fc9f61: 2269742793956565",
-  "22:31:47 STORY POSTED facebook@Vinzap-Finds d6fc9f61",
   "22:31:56 STORY POSTED facebook@Vijayendra-Singh d6fc9f61",
   "12:00:44 READY 063c4eb8 Plastic Garden Hose Holder Wall Mounted (auto-approved)",
   "12:00:48 POSTED facebook@Vinzap-Finds 063c4eb8: 1428352113685678_122128795119501659",
@@ -4640,13 +4627,16 @@
   "19:47:03 STORY POSTED facebook@Vinzap-Finds 3f7297de",
   "19:47:11 STORY POSTED facebook@Vijayendra-Singh 3f7297de",
   "20:15:42 READY 63da449f Satin Sleeping Eye Mask For Night Rest (auto-approved)",
-  "20:15:45 POSTED facebook@Vinzap-Finds 63da449f: 1428352113685678_122129295651501659"
+  "20:15:45 POSTED facebook@Vinzap-Finds 63da449f: 1428352113685678_122129295651501659",
+  "20:46:16 READY c19f0b5a Furniture Leveler Pads Instantly Stabilize | Home Decor (auto-approved)",
+  "20:46:21 POSTED facebook@Vinzap-Finds c19f0b5a: 1199872019285322",
+  "20:46:30 STORY POSTED facebook@Vinzap-Finds c19f0b5a"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798641942.2251792,
+  "facebook@Vinzap-Finds": 1798643776.9222322,
   "facebook@Vijayendra-Singh": 1798640208.2583826,
   "youtube": 1798635673.9486165
  },
- "n": 1514
+ "n": 1515
 }
