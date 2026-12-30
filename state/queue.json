@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "71a2fbdc",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Organizer Box Neat Storage",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 408,
-    "was": 1224,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Plastic Organizer Box Neat Storage | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Organizer Box Neat Storage"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPlastic Organizer Box Neat Storage\n✔ Cash on Delivery available\n\nOnly ₹408 (was ₹1224). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #trendingshorts #kitchenhacks",
-   "title": "Plastic Organizer Box Neat Storage | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798293683.2366116,
-     "id": "1599906465275689",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798293683.2366116,
-     "id": "1534172451932516",
-     "dry": false
-    }
-   },
-   "created": 1798293665.13446,
-   "after": 0,
-   "handle": "59baf924-aa9d-4c5e-aa90-c5ab4377761c",
-   "product_url": "https://www.vinzapstore.in/product/59baf924-aa9d-4c5e-aa90-c5ab4377761c",
-   "file": "71a2fbdc.mp4",
-   "thumb": "71a2fbdc_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1874997070242541"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1177097554698456"
-    }
-   }
-  },
-  {
    "id": "346ce965",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/f8dc655a-8785-4076-b24e-a97272025128",
    "file": "e45a73b4.jpg",
    "thumb": "e45a73b4.jpg"
+  },
+  {
+   "id": "cf61c212",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Acrylic 3 Tier Snack And Dessert Serving",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 690,
+    "was": 2070,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Acrylic 3 Tier Snack And Dessert Serving | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Acrylic 3 Tier Snack And Dessert Serving"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nAcrylic 3 Tier Snack And Dessert Serving\n✔ Cash on Delivery available\n\nOnly ₹690 (was ₹2070). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Acrylic 3 Tier Snack And Dessert Serving | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798624861.2078955,
+     "id": "30494658806886783",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798624861.2078955,
+     "id": "cl8fMpZiVpw",
+     "dry": false
+    }
+   },
+   "created": 1798624843.891703,
+   "after": 0,
+   "handle": "50f7e3bc-b9be-49d1-9780-c84cbb3c3065",
+   "product_url": "https://www.vinzapstore.in/product/50f7e3bc-b9be-49d1-9780-c84cbb3c3065",
+   "file": "cf61c212.mp4",
+   "thumb": "cf61c212_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1852423492695596"
+    }
+   }
   }
  ],
- "last_post": 1798623041.000516,
+ "last_post": 1798624861.2078955,
  "log": [
-  "17:31:15 READY 3a92d895 Plastic Wall Mounted Pegboard Kitchen | Kitchen Gadgets (auto-approved)",
-  "17:31:19 POSTED facebook@Vinzap-Finds 3a92d895: 1126685797070982",
-  "17:31:28 STORY POSTED facebook@Vinzap-Finds 3a92d895",
-  "18:00:43 READY 79878230 360 Degree Rotating Multi Arm Hanger Hook (auto-approved)",
   "18:00:47 POSTED facebook@Vinzap-Finds 79878230: 1428352113685678_122128645215501659",
   "18:00:51 POSTED facebook@Vijayendra-Singh 79878230: 1317760538089559_122145299187480728",
   "18:31:12 READY 2eefb8d0 Kids Money Bank Metal Piggy Bank With Lock | Trending Shorts (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:15 STORY POSTED facebook@Vinzap-Finds 98ab508c",
   "15:00:40 READY e45a73b4 Self Adhesive Hooks For Cable Management (auto-approved)",
   "15:00:44 POSTED facebook@Vinzap-Finds e45a73b4: 1428352113685678_122129239293501659",
-  "15:00:47 POSTED facebook@Vijayendra-Singh e45a73b4: 1317760538089559_122146379385480728"
+  "15:00:47 POSTED facebook@Vijayendra-Singh e45a73b4: 1317760538089559_122146379385480728",
+  "15:31:01 READY cf61c212 Acrylic 3 Tier Snack And Dessert Serving | Home Decor (auto-approved)",
+  "15:31:04 POSTED facebook@Vinzap-Finds cf61c212: 30494658806886783",
+  "15:31:09 POSTED youtube cf61c212: cl8fMpZiVpw",
+  "15:31:16 STORY POSTED facebook@Vinzap-Finds cf61c212"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798623041.000516,
+  "facebook@Vinzap-Finds": 1798624861.2078955,
   "facebook@Vijayendra-Singh": 1798623041.000516,
-  "youtube": 1798613650.1016304
+  "youtube": 1798624861.2078955
  },
- "n": 1504
+ "n": 1505
 }
