@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "3423647b",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Shock Mosquito Killer Lamp Uv Light Indoor",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 296,
-    "was": 888,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Shock Mosquito Killer Lamp Uv Light Indoor | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Shock Mosquito Killer Lamp Uv Light Indoor"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nShock Mosquito Killer Lamp Uv Light Indoor\n✔ Cash on Delivery available\n\nOnly ₹296 (was ₹888). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Shock Mosquito Killer Lamp Uv Light Indoor",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798360248.6516879,
-     "id": "1428352113685678_122128598571501659",
-     "dry": false
-    }
-   },
-   "created": 1798360245.635147,
-   "after": 0,
-   "handle": "320129a1-027f-4d85-bb49-b0fba46ac1ce",
-   "product_url": "https://www.vinzapstore.in/product/320129a1-027f-4d85-bb49-b0fba46ac1ce",
-   "file": "3423647b.jpg",
-   "thumb": "3423647b.jpg"
-  },
-  {
    "id": "59558670",
    "status": "scheduled",
    "kind": "reel",
@@ -4427,13 +4379,64 @@
      "id": "1190346173362464"
     }
    }
+  },
+  {
+   "id": "de5eaab4",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Rotating Storage Tray 360 Degree Turntable",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 184,
+    "was": 552,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Rotating Storage Tray 360 Degree Turntable | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Rotating Storage Tray 360 Degree Turntable"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRotating Storage Tray 360 Degree Turntable\n✔ Cash on Delivery available\n\nOnly ₹184 (was ₹552). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homedecor #homedecorideas",
+   "title": "Rotating Storage Tray 360 Degree Turntable",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798645542.8046968,
+     "id": "1428352113685678_122129305971501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798645542.8046968,
+     "id": "1317760538089559_122146683687480728",
+     "dry": false
+    }
+   },
+   "created": 1798645540.0846243,
+   "after": 0,
+   "handle": "bc92c622-7853-4049-8295-23fec192980a",
+   "product_url": "https://www.vinzapstore.in/product/bc92c622-7853-4049-8295-23fec192980a",
+   "file": "de5eaab4.jpg",
+   "thumb": "de5eaab4.jpg"
   }
  ],
- "last_post": 1798643776.9222322,
+ "last_post": 1798645542.8046968,
  "log": [
-  "22:31:56 STORY POSTED facebook@Vijayendra-Singh d6fc9f61",
-  "12:00:44 READY 063c4eb8 Plastic Garden Hose Holder Wall Mounted (auto-approved)",
-  "12:00:48 POSTED facebook@Vinzap-Finds 063c4eb8: 1428352113685678_122128795119501659",
   "12:00:50 POSTED facebook@Vijayendra-Singh 063c4eb8: 1317760538089559_122145526911480728",
   "12:31:10 READY 0be364fc Double Sided Magnetic Window Cleaner | Kitchen Hacks (auto-approved)",
   "12:31:14 POSTED facebook@Vinzap-Finds 0be364fc: 30085203197750522",
@@ -4630,13 +4633,16 @@
   "20:15:45 POSTED facebook@Vinzap-Finds 63da449f: 1428352113685678_122129295651501659",
   "20:46:16 READY c19f0b5a Furniture Leveler Pads Instantly Stabilize | Home Decor (auto-approved)",
   "20:46:21 POSTED facebook@Vinzap-Finds c19f0b5a: 1199872019285322",
-  "20:46:30 STORY POSTED facebook@Vinzap-Finds c19f0b5a"
+  "20:46:30 STORY POSTED facebook@Vinzap-Finds c19f0b5a",
+  "21:15:42 READY de5eaab4 Rotating Storage Tray 360 Degree Turntable (auto-approved)",
+  "21:15:47 POSTED facebook@Vinzap-Finds de5eaab4: 1428352113685678_122129305971501659",
+  "21:15:51 POSTED facebook@Vijayendra-Singh de5eaab4: 1317760538089559_122146683687480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798643776.9222322,
-  "facebook@Vijayendra-Singh": 1798640208.2583826,
-  "youtube": 1798635673.9486165
+  "facebook@Vinzap-Finds": 1798645542.8046968,
+  "facebook@Vijayendra-Singh": 1798645542.8046968,
+  "youtube": 1798635253.9486165
  },
- "n": 1515
+ "n": 1516
 }
