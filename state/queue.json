@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "22b141dd",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Cake Pastry Brush And Spatula Set Baking",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 30,
-    "was": 90,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Cake Pastry Brush And Spatula Set Baking | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Cake Pastry Brush And Spatula Set Baking"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCake Pastry Brush And Spatula Set Baking\n✔ Cash on Delivery available\n\nOnly ₹30 (was ₹90). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Cake Pastry Brush And Spatula Set Baking | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798286477.0869007,
-     "id": "3606598779513641",
-     "dry": false
-    }
-   },
-   "created": 1798286453.578365,
-   "after": 0,
-   "handle": "6458841b-834b-4124-a043-b6cbcd171a52",
-   "product_url": "https://www.vinzapstore.in/product/6458841b-834b-4124-a043-b6cbcd171a52",
-   "file": "22b141dd.mp4",
-   "thumb": "22b141dd_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1208713254826363"
-    }
-   }
-  },
-  {
    "id": "b4abcfd8",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/3c69c41b-1b4c-4404-9257-af3674283ff3",
    "file": "a7d6bb83.jpg",
    "thumb": "a7d6bb83.jpg"
+  },
+  {
+   "id": "812797af",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Microfiber Cleaning Cloth Highly Absorbent",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 70,
+    "was": 210,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Microfiber Cleaning Cloth Highly Absorbent"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Cleaning Cloth Highly Absorbent\n✔ Cash on Delivery available\n\nOnly ₹70 (was ₹210). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #kitchengadgets #kitchenorganization",
+   "title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798617659.1700847,
+     "id": "1689780212642600",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798617659.1700847,
+     "id": "2396863051151955",
+     "dry": false
+    }
+   },
+   "created": 1798617640.2809546,
+   "after": 0,
+   "handle": "89f09f27-c368-49be-aed2-4efd735f67d5",
+   "product_url": "https://www.vinzapstore.in/product/89f09f27-c368-49be-aed2-4efd735f67d5",
+   "file": "812797af.mp4",
+   "thumb": "812797af_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1042873985567831"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1105243885866257"
+    }
+   }
   }
  ],
- "last_post": 1798615847.4158053,
+ "last_post": 1798617659.1700847,
  "log": [
-  "15:31:13 READY fdf911b3 Manual Wall Fastening Nail Gun Tool | Kitchen Hacks (auto-approved)",
-  "15:31:17 POSTED facebook@Vinzap-Finds fdf911b3: 3081343485544490",
-  "15:31:22 POSTED youtube fdf911b3: JB6WARDW1W4",
-  "15:31:30 STORY POSTED facebook@Vinzap-Finds fdf911b3",
-  "16:00:41 READY a0b2e574 3D Moving Sand Art Round Frame With Stand (auto-approved)",
   "16:00:44 POSTED facebook@Vinzap-Finds a0b2e574: 1428352113685678_122128621683501659",
   "16:31:06 READY 76fd2609 Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks (auto-approved)",
   "16:31:15 POSTED facebook@Vinzap-Finds 76fd2609: 3881097475364732",
@@ -4642,13 +4647,18 @@
   "12:31:20 POSTED youtube dd7c1ede: NpMMoK7y9lQ",
   "12:31:28 STORY POSTED facebook@Vinzap-Finds dd7c1ede",
   "13:00:47 READY a7d6bb83 Self Adhesive Wall Hook No Drill (auto-approved)",
-  "13:00:51 POSTED facebook@Vinzap-Finds a7d6bb83: 1428352113685678_122129225157501659"
+  "13:00:51 POSTED facebook@Vinzap-Finds a7d6bb83: 1428352113685678_122129225157501659",
+  "13:30:59 READY 812797af Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets (auto-approved)",
+  "13:31:02 POSTED facebook@Vinzap-Finds 812797af: 1689780212642600",
+  "13:31:06 POSTED facebook@Vijayendra-Singh 812797af: 2396863051151955",
+  "13:31:14 STORY POSTED facebook@Vinzap-Finds 812797af",
+  "13:31:22 STORY POSTED facebook@Vijayendra-Singh 812797af"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798615847.4158053,
-  "facebook@Vijayendra-Singh": 1798612248.7756946,
+  "facebook@Vinzap-Finds": 1798617659.1700847,
+  "facebook@Vijayendra-Singh": 1798617659.1700847,
   "youtube": 1798614070.1016304
  },
- "n": 1500
+ "n": 1501
 }
