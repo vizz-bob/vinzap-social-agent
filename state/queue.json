@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "12b20ee5",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Fancy Shape Chalkboard Sticker Labels",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 96,
-    "was": 288,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Fancy Shape Chalkboard Sticker Labels | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Fancy Shape Chalkboard Sticker Labels"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nFancy Shape Chalkboard Sticker Labels\n✔ Cash on Delivery available\n\nOnly ₹96 (was ₹288). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Fancy Shape Chalkboard Sticker Labels",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798281043.7453022,
-     "id": "1428352113685678_122128402521501659",
-     "dry": false
-    }
-   },
-   "created": 1798281041.2847514,
-   "after": 0,
-   "handle": "8e3dbbe6-8384-4c8e-889f-386e3016fd98",
-   "product_url": "https://www.vinzapstore.in/product/8e3dbbe6-8384-4c8e-889f-386e3016fd98",
-   "file": "12b20ee5.jpg",
-   "thumb": "12b20ee5.jpg"
-  },
-  {
    "id": "357909e7",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1192096210426760"
     }
    }
+  },
+  {
+   "id": "4fb35277",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Clear Adhesive Wall Hook Hassle Free No",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 8,
+    "was": 24,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Clear Adhesive Wall Hook Hassle Free No | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Clear Adhesive Wall Hook Hassle Free No"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nClear Adhesive Wall Hook Hassle Free No\n✔ Cash on Delivery available\n\nOnly ₹8 (was ₹24). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Clear Adhesive Wall Hook Hassle Free No",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798612248.7756946,
+     "id": "1428352113685678_122129218599501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798612248.7756946,
+     "id": "1317760538089559_122146353027480728",
+     "dry": false
+    }
+   },
+   "created": 1798612246.542624,
+   "after": 0,
+   "handle": "494bf44c-b9b3-4455-9a06-cfabd0449523",
+   "product_url": "https://www.vinzapstore.in/product/494bf44c-b9b3-4455-9a06-cfabd0449523",
+   "file": "4fb35277.jpg",
+   "thumb": "4fb35277.jpg"
   }
  ],
- "last_post": 1798563674.3045871,
+ "last_post": 1798612248.7756946,
  "log": [
-  "13:31:45 STORY POSTED facebook@Vijayendra-Singh aa47a826",
-  "14:00:48 READY 3423647b Shock Mosquito Killer Lamp Uv Light Indoor (auto-approved)",
-  "14:00:53 POSTED facebook@Vinzap-Finds 3423647b: 1428352113685678_122128598571501659",
   "14:31:16 READY 59558670 Magnetic Washing Machine Door Stopper | Kitchen Organization (auto-approved)",
   "14:31:20 POSTED facebook@Vinzap-Finds 59558670: 4391791117621797",
   "14:31:30 STORY POSTED facebook@Vinzap-Finds 59558670",
@@ -4640,13 +4643,16 @@
   "22:31:20 POSTED facebook@Vinzap-Finds f6a473e4: 1211187625179899",
   "22:31:25 POSTED facebook@Vijayendra-Singh f6a473e4: 3100325233635738",
   "22:31:31 STORY POSTED facebook@Vinzap-Finds f6a473e4",
-  "22:31:39 STORY POSTED facebook@Vijayendra-Singh f6a473e4"
+  "22:31:39 STORY POSTED facebook@Vijayendra-Singh f6a473e4",
+  "12:00:48 READY 4fb35277 Clear Adhesive Wall Hook Hassle Free No (auto-approved)",
+  "12:00:51 POSTED facebook@Vinzap-Finds 4fb35277: 1428352113685678_122129218599501659",
+  "12:00:55 POSTED facebook@Vijayendra-Singh 4fb35277: 1317760538089559_122146353027480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798563674.3045871,
-  "facebook@Vijayendra-Singh": 1798563674.3045871,
-  "youtube": 1798560094.4232056
+  "facebook@Vinzap-Finds": 1798612248.7756946,
+  "facebook@Vijayendra-Singh": 1798612248.7756946,
+  "youtube": 1798559674.4232056
  },
- "n": 1497
+ "n": 1498
 }
