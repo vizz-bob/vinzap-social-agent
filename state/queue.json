@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "357909e7",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "3 Digit Combination Helmet Cable Lock",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 150,
-    "was": 450,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "3 Digit Combination Helmet Cable Lock | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "3 Digit Combination Helmet Cable Lock"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n3 Digit Combination Helmet Cable Lock\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "3 Digit Combination Helmet Cable Lock | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798282898.8005111,
-     "id": "1630038442490185",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798282898.8005111,
-     "id": "1162524759918102",
-     "dry": false
-    }
-   },
-   "created": 1798282879.7485988,
-   "after": 0,
-   "handle": "0dcc4ab0-958b-4771-8a0d-5a3b92916eeb",
-   "product_url": "https://www.vinzapstore.in/product/0dcc4ab0-958b-4771-8a0d-5a3b92916eeb",
-   "file": "357909e7.mp4",
-   "thumb": "357909e7_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2238156533499835"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2368386643944790"
-    }
-   }
-  },
-  {
    "id": "96d2c424",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/494bf44c-b9b3-4455-9a06-cfabd0449523",
    "file": "4fb35277.jpg",
    "thumb": "4fb35277.jpg"
+  },
+  {
+   "id": "dd7c1ede",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Square Multi Clip Drying Hanger For Socks",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 368,
+    "was": 1104,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Square Multi Clip Drying Hanger For Socks | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Square Multi Clip Drying Hanger For Socks"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSquare Multi Clip Drying Hanger For Socks\n✔ Cash on Delivery available\n\nOnly ₹368 (was ₹1104). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Square Multi Clip Drying Hanger For Socks | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798614070.1016304,
+     "id": "1496894609286410",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798614070.1016304,
+     "id": "NpMMoK7y9lQ",
+     "dry": false
+    }
+   },
+   "created": 1798614045.179875,
+   "after": 0,
+   "handle": "d7affc0a-137d-42d5-8f5c-e37ecaa39bb1",
+   "product_url": "https://www.vinzapstore.in/product/d7affc0a-137d-42d5-8f5c-e37ecaa39bb1",
+   "file": "dd7c1ede.mp4",
+   "thumb": "dd7c1ede_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1543174007733472"
+    }
+   }
   }
  ],
- "last_post": 1798612248.7756946,
+ "last_post": 1798614070.1016304,
  "log": [
-  "14:31:16 READY 59558670 Magnetic Washing Machine Door Stopper | Kitchen Organization (auto-approved)",
-  "14:31:20 POSTED facebook@Vinzap-Finds 59558670: 4391791117621797",
-  "14:31:30 STORY POSTED facebook@Vinzap-Finds 59558670",
-  "15:00:43 READY c5d731e8 Mix Golden Cartoon Spoon Set Tableware (auto-approved)",
   "15:00:47 POSTED facebook@Vinzap-Finds c5d731e8: 1428352113685678_122128607469501659",
   "15:00:50 POSTED facebook@Vijayendra-Singh c5d731e8: 1317760538089559_122145248409480728",
   "15:31:13 READY fdf911b3 Manual Wall Fastening Nail Gun Tool | Kitchen Hacks (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:39 STORY POSTED facebook@Vijayendra-Singh f6a473e4",
   "12:00:48 READY 4fb35277 Clear Adhesive Wall Hook Hassle Free No (auto-approved)",
   "12:00:51 POSTED facebook@Vinzap-Finds 4fb35277: 1428352113685678_122129218599501659",
-  "12:00:55 POSTED facebook@Vijayendra-Singh 4fb35277: 1317760538089559_122146353027480728"
+  "12:00:55 POSTED facebook@Vijayendra-Singh 4fb35277: 1317760538089559_122146353027480728",
+  "12:31:10 READY dd7c1ede Square Multi Clip Drying Hanger For Socks | Kitchen Gadgets (auto-approved)",
+  "12:31:14 POSTED facebook@Vinzap-Finds dd7c1ede: 1496894609286410",
+  "12:31:20 POSTED youtube dd7c1ede: NpMMoK7y9lQ",
+  "12:31:28 STORY POSTED facebook@Vinzap-Finds dd7c1ede"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798612248.7756946,
+  "facebook@Vinzap-Finds": 1798614070.1016304,
   "facebook@Vijayendra-Singh": 1798612248.7756946,
-  "youtube": 1798559674.4232056
+  "youtube": 1798614070.1016304
  },
- "n": 1498
+ "n": 1499
 }
