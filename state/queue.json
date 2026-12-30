@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "3f3791a1",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Pearl Beaded Headband And Lightweight",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 50,
-    "was": 150,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Pearl Beaded Headband And Lightweight | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Pearl Beaded Headband And Lightweight"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPearl Beaded Headband And Lightweight\n✔ Cash on Delivery available\n\nOnly ₹50 (was ₹150). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
-   "title": "Pearl Beaded Headband And Lightweight",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798291846.7515364,
-     "id": "1428352113685678_122128430301501659",
-     "dry": false
-    }
-   },
-   "created": 1798291844.7435813,
-   "after": 0,
-   "handle": "2ada0f4a-4e12-41d8-b158-770ad1389a99",
-   "product_url": "https://www.vinzapstore.in/product/2ada0f4a-4e12-41d8-b158-770ad1389a99",
-   "file": "3f3791a1.jpg",
-   "thumb": "3f3791a1.jpg"
-  },
-  {
    "id": "71a2fbdc",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1171098789024865"
     }
    }
+  },
+  {
+   "id": "e45a73b4",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Self Adhesive Hooks For Cable Management",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 154,
+    "was": 462,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Self Adhesive Hooks For Cable Management | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Self Adhesive Hooks For Cable Management"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSelf Adhesive Hooks For Cable Management\n✔ Cash on Delivery available\n\nOnly ₹154 (was ₹462). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "Self Adhesive Hooks For Cable Management",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798623041.000516,
+     "id": "1428352113685678_122129239293501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798623041.000516,
+     "id": "1317760538089559_122146379385480728",
+     "dry": false
+    }
+   },
+   "created": 1798623038.972931,
+   "after": 0,
+   "handle": "f8dc655a-8785-4076-b24e-a97272025128",
+   "product_url": "https://www.vinzapstore.in/product/f8dc655a-8785-4076-b24e-a97272025128",
+   "file": "e45a73b4.jpg",
+   "thumb": "e45a73b4.jpg"
   }
  ],
- "last_post": 1798621262.7920406,
+ "last_post": 1798623041.000516,
  "log": [
-  "16:31:38 STORY POSTED facebook@Vijayendra-Singh 76fd2609",
-  "17:00:46 READY 243e7bcd Car Mirror Film Clear Rearview Side Mirror (auto-approved)",
-  "17:00:50 POSTED facebook@Vinzap-Finds 243e7bcd: 1428352113685678_122128637007501659",
   "17:31:15 READY 3a92d895 Plastic Wall Mounted Pegboard Kitchen | Kitchen Gadgets (auto-approved)",
   "17:31:19 POSTED facebook@Vinzap-Finds 3a92d895: 1126685797070982",
   "17:31:28 STORY POSTED facebook@Vinzap-Finds 3a92d895",
@@ -4640,13 +4643,16 @@
   "14:00:43 POSTED facebook@Vinzap-Finds d625cccc: 1428352113685678_122129231787501659",
   "14:31:02 READY 98ab508c Clothes Storage Organizer Space Saving | Kitchen Gadgets (auto-approved)",
   "14:31:06 POSTED facebook@Vinzap-Finds 98ab508c: 1147670448268010",
-  "14:31:15 STORY POSTED facebook@Vinzap-Finds 98ab508c"
+  "14:31:15 STORY POSTED facebook@Vinzap-Finds 98ab508c",
+  "15:00:40 READY e45a73b4 Self Adhesive Hooks For Cable Management (auto-approved)",
+  "15:00:44 POSTED facebook@Vinzap-Finds e45a73b4: 1428352113685678_122129239293501659",
+  "15:00:47 POSTED facebook@Vijayendra-Singh e45a73b4: 1317760538089559_122146379385480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798621262.7920406,
-  "facebook@Vijayendra-Singh": 1798617659.1700847,
-  "youtube": 1798614070.1016304
+  "facebook@Vinzap-Finds": 1798623041.000516,
+  "facebook@Vijayendra-Singh": 1798623041.000516,
+  "youtube": 1798613650.1016304
  },
- "n": 1503
+ "n": 1504
 }
