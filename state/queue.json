@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "0f6f0ba3",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Juicer Easy To Use",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 618,
-    "was": 1854,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Juicer Easy To Use | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Juicer Easy To Use"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nJuicer Easy To Use\n✔ Cash on Delivery available\n\nOnly ₹618 (was ₹1854). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Juicer Easy To Use | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798290088.9752746,
-     "id": "1684743213120460",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798290088.9752746,
-     "id": "HFhNJJlkAOk",
-     "dry": false
-    }
-   },
-   "created": 1798290070.9526503,
-   "after": 0,
-   "handle": "5d1ab168-3fda-4174-8536-4cf7b8dba9b6",
-   "product_url": "https://www.vinzapstore.in/product/5d1ab168-3fda-4174-8536-4cf7b8dba9b6",
-   "file": "0f6f0ba3.mp4",
-   "thumb": "0f6f0ba3_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1871146144020616"
-    }
-   }
-  },
-  {
    "id": "3f3791a1",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/f0957804-5e3c-447a-b402-db17f2fe3dbe",
    "file": "d625cccc.jpg",
    "thumb": "d625cccc.jpg"
+  },
+  {
+   "id": "98ab508c",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Clothes Storage Organizer Space Saving",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 252,
+    "was": 756,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Clothes Storage Organizer Space Saving | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Clothes Storage Organizer Space Saving"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nClothes Storage Organizer Space Saving\n✔ Cash on Delivery available\n\nOnly ₹252 (was ₹756). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #kitchenorganization",
+   "title": "Clothes Storage Organizer Space Saving | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798621262.7920406,
+     "id": "1147670448268010",
+     "dry": false
+    }
+   },
+   "created": 1798621247.9163985,
+   "after": 0,
+   "handle": "4d2d9183-3ed2-4824-85e8-d556a37a8bf5",
+   "product_url": "https://www.vinzapstore.in/product/4d2d9183-3ed2-4824-85e8-d556a37a8bf5",
+   "file": "98ab508c.mp4",
+   "thumb": "98ab508c_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1171098789024865"
+    }
+   }
   }
  ],
- "last_post": 1798619439.997315,
+ "last_post": 1798621262.7920406,
  "log": [
-  "16:31:15 POSTED facebook@Vinzap-Finds 76fd2609: 3881097475364732",
-  "16:31:21 POSTED facebook@Vijayendra-Singh 76fd2609: 1864041014644600",
-  "16:31:30 STORY POSTED facebook@Vinzap-Finds 76fd2609",
   "16:31:38 STORY POSTED facebook@Vijayendra-Singh 76fd2609",
   "17:00:46 READY 243e7bcd Car Mirror Film Clear Rearview Side Mirror (auto-approved)",
   "17:00:50 POSTED facebook@Vinzap-Finds 243e7bcd: 1428352113685678_122128637007501659",
@@ -4646,13 +4637,16 @@
   "13:31:14 STORY POSTED facebook@Vinzap-Finds 812797af",
   "13:31:22 STORY POSTED facebook@Vijayendra-Singh 812797af",
   "14:00:39 READY d625cccc Toilet Shaped Ashtray Quirky And Fun (auto-approved)",
-  "14:00:43 POSTED facebook@Vinzap-Finds d625cccc: 1428352113685678_122129231787501659"
+  "14:00:43 POSTED facebook@Vinzap-Finds d625cccc: 1428352113685678_122129231787501659",
+  "14:31:02 READY 98ab508c Clothes Storage Organizer Space Saving | Kitchen Gadgets (auto-approved)",
+  "14:31:06 POSTED facebook@Vinzap-Finds 98ab508c: 1147670448268010",
+  "14:31:15 STORY POSTED facebook@Vinzap-Finds 98ab508c"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798619439.997315,
+  "facebook@Vinzap-Finds": 1798621262.7920406,
   "facebook@Vijayendra-Singh": 1798617659.1700847,
   "youtube": 1798614070.1016304
  },
- "n": 1502
+ "n": 1503
 }
