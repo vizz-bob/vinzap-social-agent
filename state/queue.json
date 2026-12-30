@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "246de0c4",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Baby Walking Support First Steps Harness",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 240,
-    "was": 720,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "trending shorts",
-     "kitchen hacks"
-    ],
-    "yt_title": "Baby Walking Support First Steps Harness | Trending Shorts"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Baby Walking Support First Steps Harness"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBaby Walking Support First Steps Harness\n✔ Cash on Delivery available\n\nOnly ₹240 (was ₹720). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
-   "title": "Baby Walking Support First Steps Harness | Trending Shorts",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798304465.05916,
-     "id": "1547558333893430",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798304465.05916,
-     "id": "3326922294159116",
-     "dry": false
-    }
-   },
-   "created": 1798304444.5254095,
-   "after": 0,
-   "handle": "0da9c1bc-5766-47b2-a764-5865585f776d",
-   "product_url": "https://www.vinzapstore.in/product/0da9c1bc-5766-47b2-a764-5865585f776d",
-   "file": "246de0c4.mp4",
-   "thumb": "246de0c4_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1197514903164280"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2840153833053777"
-    }
-   }
-  },
-  {
    "id": "d7ca10ac",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/1c32406c-b9a2-4887-8082-a38b1cfddf38",
    "file": "36f6e2ab.jpg",
    "thumb": "36f6e2ab.jpg"
+  },
+  {
+   "id": "2e68bd5b",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Chopsticks With Chinese Print Design",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 28,
+    "was": 84,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Chopsticks With Chinese Print Design | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Chopsticks With Chinese Print Design"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nChopsticks With Chinese Print Design\n✔ Cash on Delivery available\n\nOnly ₹28 (was ₹84). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
+   "title": "Chopsticks With Chinese Print Design | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798635673.9486165,
+     "id": "1765923545049239",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798635673.9486165,
+     "id": "iCogA_NCnyI",
+     "dry": false
+    }
+   },
+   "created": 1798635652.6788557,
+   "after": 0,
+   "handle": "4d0d14aa-6589-4d59-b6e8-6085f70ed31a",
+   "product_url": "https://www.vinzapstore.in/product/4d0d14aa-6589-4d59-b6e8-6085f70ed31a",
+   "file": "2e68bd5b.mp4",
+   "thumb": "2e68bd5b_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1177002675182513"
+    }
+   }
   }
  ],
- "last_post": 1798633842.16397,
+ "last_post": 1798635673.9486165,
  "log": [
-  "20:30:51 READY 7c3013c0 Utility Basket Space Saving Organizer | Home Essentials (auto-approved)",
-  "20:30:57 POSTED facebook@Vinzap-Finds 7c3013c0: 1198764642675080",
-  "20:31:05 STORY POSTED facebook@Vinzap-Finds 7c3013c0",
-  "21:01:06 READY 141f9943 Cutlery Set With Spoon Fork Chopsticks Pouch (auto-approved)",
   "21:01:10 POSTED facebook@Vinzap-Finds 141f9943: 1428352113685678_122128674759501659",
   "21:01:13 POSTED facebook@Vijayendra-Singh 141f9943: 1317760538089559_122145355707480728",
   "21:31:00 READY b9841e73 Ornate Rectangular Pooja Thali Tray | Home Essentials (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:31:27 STORY POSTED facebook@Vinzap-Finds 56d07ea6",
   "18:00:42 READY 36f6e2ab Handle Claw Hammer Precise Tool (auto-approved)",
   "18:00:47 POSTED facebook@Vinzap-Finds 36f6e2ab: 1428352113685678_122129268171501659",
-  "18:00:50 POSTED facebook@Vijayendra-Singh 36f6e2ab: 1317760538089559_122146500651480728"
+  "18:00:50 POSTED facebook@Vijayendra-Singh 36f6e2ab: 1317760538089559_122146500651480728",
+  "18:31:13 READY 2e68bd5b Chopsticks With Chinese Print Design | Home Decor Ideas (auto-approved)",
+  "18:31:17 POSTED facebook@Vinzap-Finds 2e68bd5b: 1765923545049239",
+  "18:31:24 POSTED youtube 2e68bd5b: iCogA_NCnyI",
+  "18:31:31 STORY POSTED facebook@Vinzap-Finds 2e68bd5b"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798633842.16397,
+  "facebook@Vinzap-Finds": 1798635673.9486165,
   "facebook@Vijayendra-Singh": 1798633842.16397,
-  "youtube": 1798624441.2078955
+  "youtube": 1798635673.9486165
  },
- "n": 1510
+ "n": 1511
 }
