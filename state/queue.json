@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "07ab2662",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Luggage Wheel Cover Noise Reducing",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 160,
-    "was": 480,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Luggage Wheel Cover Noise Reducing | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Luggage Wheel Cover Noise Reducing"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nLuggage Wheel Cover Noise Reducing\n✔ Cash on Delivery available\n\nOnly ₹160 (was ₹480). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Luggage Wheel Cover Noise Reducing | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798297268.1618755,
-     "id": "2402304667196205",
-     "dry": false
-    }
-   },
-   "created": 1798297245.025678,
-   "after": 0,
-   "handle": "2ec8a8af-92b9-453a-a450-7a4c49eafed5",
-   "product_url": "https://www.vinzapstore.in/product/2ec8a8af-92b9-453a-a450-7a4c49eafed5",
-   "file": "07ab2662.mp4",
-   "thumb": "07ab2662_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1838729780766146"
-    }
-   }
-  },
-  {
    "id": "bd5cf527",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/68802ebd-227b-44b7-8337-80242ea8db4e",
    "file": "360fa388.jpg",
    "thumb": "360fa388.jpg"
+  },
+  {
+   "id": "23b6fc2f",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Kids Learning Sound Book Interactive",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 458,
+    "was": 1374,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Kids Learning Sound Book Interactive | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Kids Learning Sound Book Interactive"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nKids Learning Sound Book Interactive\n✔ Cash on Delivery available\n\nOnly ₹458 (was ₹1374). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "Kids Learning Sound Book Interactive | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798628492.7225254,
+     "id": "1904852774027353",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798628492.7225254,
+     "id": "29549533808051246",
+     "dry": false
+    }
+   },
+   "created": 1798628473.6542475,
+   "after": 0,
+   "handle": "41d84f0d-9a25-4891-8244-5df66561c605",
+   "product_url": "https://www.vinzapstore.in/product/41d84f0d-9a25-4891-8244-5df66561c605",
+   "file": "23b6fc2f.mp4",
+   "thumb": "23b6fc2f_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1534796885233066"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1190286667373708"
+    }
+   }
   }
  ],
- "last_post": 1798626641.6837037,
+ "last_post": 1798628492.7225254,
  "log": [
-  "18:31:12 READY 2eefb8d0 Kids Money Bank Metal Piggy Bank With Lock | Trending Shorts (auto-approved)",
-  "18:31:15 POSTED facebook@Vinzap-Finds 2eefb8d0: 2091441178203968",
-  "18:31:21 POSTED youtube 2eefb8d0: YRltCJrNT_E",
-  "18:31:31 STORY POSTED facebook@Vinzap-Finds 2eefb8d0",
-  "19:01:09 READY ade9fe68 Small 2 In 1 Screwdriver Reversible (auto-approved)",
   "19:01:13 POSTED facebook@Vinzap-Finds ade9fe68: 1428352113685678_122128653009501659",
   "19:31:29 READY 47a904f6 Decorative Kankavati Kumkum Holder Golden | Kitchen Hacks (auto-approved)",
   "19:31:35 POSTED facebook@Vinzap-Finds 47a904f6: 1014450781361650",
@@ -4642,13 +4647,18 @@
   "15:31:09 POSTED youtube cf61c212: cl8fMpZiVpw",
   "15:31:16 STORY POSTED facebook@Vinzap-Finds cf61c212",
   "16:00:41 READY 360fa388 Fruit Print Hanging Hand Towel Set (auto-approved)",
-  "16:00:46 POSTED facebook@Vinzap-Finds 360fa388: 1428352113685678_122129247759501659"
+  "16:00:46 POSTED facebook@Vinzap-Finds 360fa388: 1428352113685678_122129247759501659",
+  "16:31:32 READY 23b6fc2f Kids Learning Sound Book Interactive | Home Essentials (auto-approved)",
+  "16:31:40 POSTED facebook@Vinzap-Finds 23b6fc2f: 1904852774027353",
+  "16:31:45 POSTED facebook@Vijayendra-Singh 23b6fc2f: 29549533808051246",
+  "16:31:54 STORY POSTED facebook@Vinzap-Finds 23b6fc2f",
+  "16:32:02 STORY POSTED facebook@Vijayendra-Singh 23b6fc2f"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798626641.6837037,
-  "facebook@Vijayendra-Singh": 1798623041.000516,
+  "facebook@Vinzap-Finds": 1798628492.7225254,
+  "facebook@Vijayendra-Singh": 1798628492.7225254,
   "youtube": 1798624861.2078955
  },
- "n": 1506
+ "n": 1507
 }
