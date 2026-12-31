@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "76fd2609",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Peacock Kumkum Dani Kankavati Pooja Ritual",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 60,
-    "was": 180,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Peacock Kumkum Dani Kankavati Pooja Ritual"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPeacock Kumkum Dani Kankavati Pooja Ritual\n✔ Cash on Delivery available\n\nOnly ₹60 (was ₹180). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "Peacock Kumkum Dani Kankavati Pooja Ritual | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798369266.938934,
-     "id": "3881097475364732",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798369266.938934,
-     "id": "1864041014644600",
-     "dry": false
-    }
-   },
-   "created": 1798369251.123531,
-   "after": 0,
-   "handle": "b58d3266-33a6-4b94-b16e-ca044b81a076",
-   "product_url": "https://www.vinzapstore.in/product/b58d3266-33a6-4b94-b16e-ca044b81a076",
-   "file": "76fd2609.mp4",
-   "thumb": "76fd2609_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1932152017953691"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "4846328685596149"
-    }
-   }
-  },
-  {
    "id": "243e7bcd",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/68353809-21dc-4cfa-aced-b7507d746900",
    "file": "5498ee14.jpg",
    "thumb": "5498ee14.jpg"
+  },
+  {
+   "id": "19113bef",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Mobile Pouch Secure Clear Touchscreen Cover",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 68,
+    "was": 204,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Mobile Pouch Secure Clear Touchscreen Cover | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Mobile Pouch Secure Clear Touchscreen Cover"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMobile Pouch Secure Clear Touchscreen Cover\n✔ Cash on Delivery available\n\nOnly ₹68 (was ₹204). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
+   "title": "Mobile Pouch Secure Clear Touchscreen Cover | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798700468.9166398,
+     "id": "2384022448999065",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798700468.9166398,
+     "id": "Baye8BD4gPM",
+     "dry": false
+    }
+   },
+   "created": 1798700445.60324,
+   "after": 0,
+   "handle": "8634a53b-8f01-4958-82d6-0428b081deca",
+   "product_url": "https://www.vinzapstore.in/product/8634a53b-8f01-4958-82d6-0428b081deca",
+   "file": "19113bef.mp4",
+   "thumb": "19113bef_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1890227208573417"
+    }
+   }
   }
  ],
- "last_post": 1798698640.894096,
+ "last_post": 1798700468.9166398,
  "log": [
-  "14:31:11 READY 7d157cee Suitcase Storage Box Cute Travel Organizer | Home Essentials (auto-approved)",
-  "14:31:16 POSTED facebook@Vinzap-Finds 7d157cee: 2382272099237536",
-  "14:31:25 STORY POSTED facebook@Vinzap-Finds 7d157cee",
-  "15:01:28 READY 52a00b5f Adhesive Wall Hook No Drilling Space Saver (auto-approved)",
   "15:01:31 POSTED facebook@Vinzap-Finds 52a00b5f: 1428352113685678_122128819107501659",
   "15:01:35 POSTED facebook@Vijayendra-Singh 52a00b5f: 1317760538089559_122145597813480728",
   "15:31:03 READY 2622ae2a Travel Storage Case Hard Shell Organizer | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:46:23 STORY POSTED facebook@Vijayendra-Singh 4e3fe6bb",
   "12:00:40 READY 5498ee14 Self Adhesive Broom Mop Holder No Drill (auto-approved)",
   "12:00:44 POSTED facebook@Vinzap-Finds 5498ee14: 1428352113685678_122129414865501659",
-  "12:00:46 POSTED facebook@Vijayendra-Singh 5498ee14: 1317760538089559_122146896771480728"
+  "12:00:46 POSTED facebook@Vijayendra-Singh 5498ee14: 1317760538089559_122146896771480728",
+  "12:31:08 READY 19113bef Mobile Pouch Secure Clear Touchscreen Cover | Home Essentials (auto-approved)",
+  "12:31:14 POSTED facebook@Vinzap-Finds 19113bef: 2384022448999065",
+  "12:31:23 POSTED youtube 19113bef: Baye8BD4gPM",
+  "12:31:29 STORY POSTED facebook@Vinzap-Finds 19113bef"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798698640.894096,
+  "facebook@Vinzap-Finds": 1798700468.9166398,
   "facebook@Vijayendra-Singh": 1798698640.894096,
-  "youtube": 1798647205.5945482
+  "youtube": 1798700468.9166398
  },
- "n": 1520
+ "n": 1521
 }
