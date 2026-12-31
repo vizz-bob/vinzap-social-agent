@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "7d157cee",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Suitcase Storage Box Cute Travel Organizer",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 392,
-    "was": 1176,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Suitcase Storage Box Cute Travel Organizer | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Suitcase Storage Box Cute Travel Organizer"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSuitcase Storage Box Cute Travel Organizer\n✔ Cash on Delivery available\n\nOnly ₹392 (was ₹1176). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homeessentials",
-   "title": "Suitcase Storage Box Cute Travel Organizer | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798448471.9634616,
-     "id": "2382272099237536",
-     "dry": false
-    }
-   },
-   "created": 1798448448.0950775,
-   "after": 0,
-   "handle": "72edd582-0614-491c-935f-b86da956e80f",
-   "product_url": "https://www.vinzapstore.in/product/72edd582-0614-491c-935f-b86da956e80f",
-   "file": "7d157cee.mp4",
-   "thumb": "7d157cee_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1869576640594249"
-    }
-   }
-  },
-  {
    "id": "52a00b5f",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/daaae903-3509-4e93-8a6b-eeef01eed0fd",
    "file": "0b3e4b8b.jpg",
    "thumb": "0b3e4b8b.jpg"
+  },
+  {
+   "id": "bcd025b6",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3 In 1 Camping Fan With Light Timer",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1370,
+    "was": 4110,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "3 In 1 Camping Fan With Light Timer | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3 In 1 Camping Fan With Light Timer"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n3 In 1 Camping Fan With Light Timer\n✔ Cash on Delivery available\n\nOnly ₹1370 (was ₹4110). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "3 In 1 Camping Fan With Light Timer | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798733174.7121146,
+     "id": "1249111737680489",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798733174.7121146,
+     "id": "MUZKlasz1gA",
+     "dry": false
+    }
+   },
+   "created": 1798733157.5859861,
+   "after": 0,
+   "handle": "77c92558-3715-4197-8048-2142bf750e56",
+   "product_url": "https://www.vinzapstore.in/product/77c92558-3715-4197-8048-2142bf750e56",
+   "file": "bcd025b6.mp4",
+   "thumb": "bcd025b6_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2798374263891446"
+    }
+   }
   }
  ],
- "last_post": 1798731047.6755638,
+ "last_post": 1798733174.7121146,
  "log": [
-  "12:00:51 POSTED facebook@Vijayendra-Singh d8c208bf: 1317760538089559_122146015569480728",
-  "12:30:59 READY 1884da5b 2 In 1 Pet Hair And Lint Remover Brush | Kitchen Hacks (auto-approved)",
-  "12:31:04 POSTED facebook@Vinzap-Finds 1884da5b: 1829302808137290",
-  "12:31:09 POSTED youtube 1884da5b: FdYarQOQOvg",
   "12:31:17 STORY POSTED facebook@Vinzap-Finds 1884da5b",
   "13:00:44 READY b3f4c1c6 Golden Cartoon Spoon Set Tableware (auto-approved)",
   "13:00:50 POSTED facebook@Vinzap-Finds b3f4c1c6: 1428352113685678_122129005791501659",
@@ -4636,13 +4638,17 @@
   "20:31:27 STORY POSTED facebook@Vinzap-Finds b2f6ca93",
   "21:00:47 READY 0b3e4b8b Grill Stone Cleaning Block For Bbq Grates (auto-approved)",
   "21:00:51 POSTED facebook@Vinzap-Finds 0b3e4b8b: 1428352113685678_122129511843501659",
-  "21:00:54 POSTED facebook@Vijayendra-Singh 0b3e4b8b: 1317760538089559_122147054379480728"
+  "21:00:54 POSTED facebook@Vijayendra-Singh 0b3e4b8b: 1317760538089559_122147054379480728",
+  "21:36:14 READY bcd025b6 3 In 1 Camping Fan With Light Timer | Kitchen Organization (auto-approved)",
+  "21:36:25 POSTED facebook@Vinzap-Finds bcd025b6: 1249111737680489",
+  "21:36:29 POSTED youtube bcd025b6: MUZKlasz1gA",
+  "21:36:43 STORY POSTED facebook@Vinzap-Finds bcd025b6"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798731047.6755638,
+  "facebook@Vinzap-Finds": 1798733174.7121146,
   "facebook@Vijayendra-Singh": 1798731047.6755638,
-  "youtube": 1798721650.4597805
+  "youtube": 1798733174.7121146
  },
- "n": 1538
+ "n": 1539
 }
