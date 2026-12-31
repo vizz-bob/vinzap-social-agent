@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "243e7bcd",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Car Mirror Film Clear Rearview Side Mirror",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 48,
-    "was": 144,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Car Mirror Film Clear Rearview Side Mirror | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Car Mirror Film Clear Rearview Side Mirror"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nCar Mirror Film Clear Rearview Side Mirror\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Car Mirror Film Clear Rearview Side Mirror",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798371046.8543572,
-     "id": "1428352113685678_122128637007501659",
-     "dry": false
-    }
-   },
-   "created": 1798371045.037056,
-   "after": 0,
-   "handle": "102bc670-012e-444f-8a23-f0fdfdc39cf2",
-   "product_url": "https://www.vinzapstore.in/product/102bc670-012e-444f-8a23-f0fdfdc39cf2",
-   "file": "243e7bcd.jpg",
-   "thumb": "243e7bcd.jpg"
-  },
-  {
    "id": "3a92d895",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "1890227208573417"
     }
    }
+  },
+  {
+   "id": "17d3d6aa",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Mix Design Hard Shell Charging Cable",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 56,
+    "was": 168,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Mix Design Hard Shell Charging Cable | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Mix Design Hard Shell Charging Cable"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMix Design Hard Shell Charging Cable\n✔ Cash on Delivery available\n\nOnly ₹56 (was ₹168). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #homeessentials #kitchengadgets",
+   "title": "Mix Design Hard Shell Charging Cable",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798702242.902432,
+     "id": "1428352113685678_122129421513501659",
+     "dry": false
+    }
+   },
+   "created": 1798702241.0877533,
+   "after": 0,
+   "handle": "d85c5be9-4bf6-47d0-bbdd-b25d422a11c3",
+   "product_url": "https://www.vinzapstore.in/product/d85c5be9-4bf6-47d0-bbdd-b25d422a11c3",
+   "file": "17d3d6aa.jpg",
+   "thumb": "17d3d6aa.jpg"
   }
  ],
- "last_post": 1798700468.9166398,
+ "last_post": 1798702242.902432,
  "log": [
-  "15:01:31 POSTED facebook@Vinzap-Finds 52a00b5f: 1428352113685678_122128819107501659",
-  "15:01:35 POSTED facebook@Vijayendra-Singh 52a00b5f: 1317760538089559_122145597813480728",
   "15:31:03 READY 2622ae2a Travel Storage Case Hard Shell Organizer | Home Decor (auto-approved)",
   "15:31:07 POSTED facebook@Vinzap-Finds 2622ae2a: 1404337101653891",
   "15:31:13 POSTED youtube 2622ae2a: QMlsnmxEkjs",
@@ -4642,13 +4640,15 @@
   "12:31:08 READY 19113bef Mobile Pouch Secure Clear Touchscreen Cover | Home Essentials (auto-approved)",
   "12:31:14 POSTED facebook@Vinzap-Finds 19113bef: 2384022448999065",
   "12:31:23 POSTED youtube 19113bef: Baye8BD4gPM",
-  "12:31:29 STORY POSTED facebook@Vinzap-Finds 19113bef"
+  "12:31:29 STORY POSTED facebook@Vinzap-Finds 19113bef",
+  "13:00:42 READY 17d3d6aa Mix Design Hard Shell Charging Cable (auto-approved)",
+  "13:00:46 POSTED facebook@Vinzap-Finds 17d3d6aa: 1428352113685678_122129421513501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798700468.9166398,
+  "facebook@Vinzap-Finds": 1798702242.902432,
   "facebook@Vijayendra-Singh": 1798698640.894096,
   "youtube": 1798700468.9166398
  },
- "n": 1521
+ "n": 1522
 }
