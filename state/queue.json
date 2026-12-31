@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "7c98cbe1",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Garden Hand Trowel Steel Blade For Easy",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 402,
-    "was": 1206,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Garden Hand Trowel Steel Blade For Easy | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Garden Hand Trowel Steel Blade For Easy"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGarden Hand Trowel Steel Blade For Easy\n✔ Cash on Delivery available\n\nOnly ₹402 (was ₹1206). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Garden Hand Trowel Steel Blade For Easy | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798444855.5647526,
-     "id": "1734895061519225",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798444855.5647526,
-     "id": "1071751799275438",
-     "dry": false
-    }
-   },
-   "created": 1798444840.3605182,
-   "after": 0,
-   "handle": "1a194b27-4d0d-402c-b66d-964aa9b433b7",
-   "product_url": "https://www.vinzapstore.in/product/1a194b27-4d0d-402c-b66d-964aa9b433b7",
-   "file": "7c98cbe1.mp4",
-   "thumb": "7c98cbe1_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1735576684743225"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2292660905468111"
-    }
-   }
-  },
-  {
    "id": "17c57158",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/56f49fc4-189e-4214-ad6b-bf7f7f33994d",
    "file": "4cd360bb.jpg",
    "thumb": "4cd360bb.jpg"
+  },
+  {
+   "id": "b2f6ca93",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Glass Oil Bottle Easy Pour Design",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 172,
+    "was": 516,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "Glass Oil Bottle Easy Pour Design | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Glass Oil Bottle Easy Pour Design"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGlass Oil Bottle Easy Pour Design\n✔ Cash on Delivery available\n\nOnly ₹172 (was ₹516). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials",
+   "title": "Glass Oil Bottle Easy Pour Design | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798729276.9245903,
+     "id": "2072919470048464",
+     "dry": false
+    }
+   },
+   "created": 1798729260.1751776,
+   "after": 0,
+   "handle": "07e4c942-3801-4156-bbe7-bf280145b3fb",
+   "product_url": "https://www.vinzapstore.in/product/07e4c942-3801-4156-bbe7-bf280145b3fb",
+   "file": "b2f6ca93.mp4",
+   "thumb": "b2f6ca93_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1571881418115160"
+    }
+   }
   }
  ],
- "last_post": 1798727442.9800642,
+ "last_post": 1798729276.9245903,
  "log": [
-  "22:46:04 POSTED facebook@Vinzap-Finds a4eaeb31: 1120143671083411",
-  "22:46:08 POSTED facebook@Vijayendra-Singh a4eaeb31: 1481400683601944",
-  "22:46:17 STORY POSTED facebook@Vinzap-Finds a4eaeb31",
   "22:46:27 STORY POSTED facebook@Vijayendra-Singh a4eaeb31",
   "12:00:45 READY d8c208bf Bean Sprout Floor Drain Cover For Bathroom (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds d8c208bf: 1428352113685678_122129000085501659",
@@ -4640,13 +4627,16 @@
   "19:25:50 STORY POSTED facebook@Vinzap-Finds 9c31b1bf",
   "19:25:58 STORY POSTED facebook@Vijayendra-Singh 9c31b1bf",
   "20:00:42 READY 4cd360bb Sauce Dispenser Bottle Squeeze Bottle (auto-approved)",
-  "20:00:46 POSTED facebook@Vinzap-Finds 4cd360bb: 1428352113685678_122129500233501659"
+  "20:00:46 POSTED facebook@Vinzap-Finds 4cd360bb: 1428352113685678_122129500233501659",
+  "20:31:16 READY b2f6ca93 Glass Oil Bottle Easy Pour Design | Home Essentials (auto-approved)",
+  "20:31:20 POSTED facebook@Vinzap-Finds b2f6ca93: 2072919470048464",
+  "20:31:27 STORY POSTED facebook@Vinzap-Finds b2f6ca93"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798727442.9800642,
+  "facebook@Vinzap-Finds": 1798729276.9245903,
   "facebook@Vijayendra-Singh": 1798725331.4400678,
   "youtube": 1798722070.4597805
  },
- "n": 1536
+ "n": 1537
 }
