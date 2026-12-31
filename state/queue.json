@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "0be364fc",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Double Sided Magnetic Window Cleaner",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 458,
-    "was": 1374,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Double Sided Magnetic Window Cleaner | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Double Sided Magnetic Window Cleaner"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nDouble Sided Magnetic Window Cleaner\n✔ Cash on Delivery available\n\nOnly ₹458 (was ₹1374). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #kitchenhacks #homeessentials",
-   "title": "Double Sided Magnetic Window Cleaner | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798441270.5976176,
-     "id": "30085203197750522",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798441270.5976176,
-     "id": "VrKtwvQThiE",
-     "dry": false
-    }
-   },
-   "created": 1798441245.5785103,
-   "after": 0,
-   "handle": "895a78cc-2866-4138-9f8d-d1bdcdc2c1ac",
-   "product_url": "https://www.vinzapstore.in/product/895a78cc-2866-4138-9f8d-d1bdcdc2c1ac",
-   "file": "0be364fc.mp4",
-   "thumb": "0be364fc_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "29390496717318813"
-    }
-   }
-  },
-  {
    "id": "b2778381",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/fe6d2886-09d0-42be-85de-ae7245d7f436",
    "file": "76fa29d9.jpg",
    "thumb": "76fa29d9.jpg"
+  },
+  {
+   "id": "9c31b1bf",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Comfort Memory Foam Seat Cushion For Office",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1160,
+    "was": 3480,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Comfort Memory Foam Seat Cushion For Office | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Comfort Memory Foam Seat Cushion For Office"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nComfort Memory Foam Seat Cushion For Office\n✔ Cash on Delivery available\n\nOnly ₹1160 (was ₹3480). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Comfort Memory Foam Seat Cushion For Office | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798725331.4400678,
+     "id": "2696216060826160",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798725331.4400678,
+     "id": "1183716914586099",
+     "dry": false
+    }
+   },
+   "created": 1798725310.2937193,
+   "after": 0,
+   "handle": "87ef34ba-73c0-4d52-a6a3-12fa59387e11",
+   "product_url": "https://www.vinzapstore.in/product/87ef34ba-73c0-4d52-a6a3-12fa59387e11",
+   "file": "9c31b1bf.mp4",
+   "thumb": "9c31b1bf_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1243479314668368"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1732555155090740"
+    }
+   }
   }
  ],
- "last_post": 1798723836.75392,
+ "last_post": 1798725331.4400678,
  "log": [
-  "21:31:24 READY fe5f41e1 Mobile Pouch Cover Keeps Phones Safe Dry | Home Decor (auto-approved)",
-  "21:31:29 POSTED facebook@Vinzap-Finds fe5f41e1: 1741176404401543",
-  "21:31:33 POSTED youtube fe5f41e1: XXoAX335biM",
-  "21:31:42 STORY POSTED facebook@Vinzap-Finds fe5f41e1",
-  "22:00:54 READY 3b742f92 Utility Basket Spacious Lightweight (auto-approved)",
   "22:01:02 POSTED facebook@Vinzap-Finds 3b742f92: 1428352113685678_122128883751501659",
   "22:46:00 READY a4eaeb31 Garlic Chopper With Dual Blade And Clear | Home Decor (auto-approved)",
   "22:46:04 POSTED facebook@Vinzap-Finds a4eaeb31: 1120143671083411",
@@ -4636,13 +4635,18 @@
   "18:31:18 POSTED youtube a0998814: lZBp9TSFrmk",
   "18:31:27 STORY POSTED facebook@Vinzap-Finds a0998814",
   "19:00:36 READY 76fa29d9 2 In 1 Whiteboard Marker Pen With Eraser (auto-approved)",
-  "19:00:40 POSTED facebook@Vinzap-Finds 76fa29d9: 1428352113685678_122129485503501659"
+  "19:00:40 POSTED facebook@Vinzap-Finds 76fa29d9: 1428352113685678_122129485503501659",
+  "19:25:31 READY 9c31b1bf Comfort Memory Foam Seat Cushion For Office | Trending Shorts (auto-approved)",
+  "19:25:36 POSTED facebook@Vinzap-Finds 9c31b1bf: 2696216060826160",
+  "19:25:41 POSTED facebook@Vijayendra-Singh 9c31b1bf: 1183716914586099",
+  "19:25:50 STORY POSTED facebook@Vinzap-Finds 9c31b1bf",
+  "19:25:58 STORY POSTED facebook@Vijayendra-Singh 9c31b1bf"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798723836.75392,
-  "facebook@Vijayendra-Singh": 1798720249.8581402,
+  "facebook@Vinzap-Finds": 1798725331.4400678,
+  "facebook@Vijayendra-Singh": 1798725331.4400678,
   "youtube": 1798722070.4597805
  },
- "n": 1534
+ "n": 1535
 }
