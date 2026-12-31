@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "b9841e73",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ornate Rectangular Pooja Thali Tray",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 42,
-    "was": 126,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ornate Rectangular Pooja Thali Tray | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ornate Rectangular Pooja Thali Tray"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nOrnate Rectangular Pooja Thali Tray\n✔ Cash on Delivery available\n\nOnly ₹42 (was ₹126). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ornate Rectangular Pooja Thali Tray | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798387260.5448122,
-     "id": "2283313435951334",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798387260.5448122,
-     "id": "_8fLcKpxPdA",
-     "dry": false
-    }
-   },
-   "created": 1798387239.3351865,
-   "after": 0,
-   "handle": "f7389a09-a48e-4837-8646-0d2fd9fa6a86",
-   "product_url": "https://www.vinzapstore.in/product/f7389a09-a48e-4837-8646-0d2fd9fa6a86",
-   "file": "b9841e73.mp4",
-   "thumb": "b9841e73_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1841153657171417"
-    }
-   }
-  },
-  {
    "id": "cc507f98",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/d3258115-bdd5-4fa5-a205-890e855dce6f",
    "file": "8baa105b.jpg",
    "thumb": "8baa105b.jpg"
+  },
+  {
+   "id": "4e24c6c4",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3 Layer Clothes Drying Stand With Wheels",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 2308,
+    "was": 6924,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "3 Layer Clothes Drying Stand With Wheels | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3 Layer Clothes Drying Stand With Wheels"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n3 Layer Clothes Drying Stand With Wheels\n✔ Cash on Delivery available\n\nOnly ₹2308 (was ₹6924). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "3 Layer Clothes Drying Stand With Wheels | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798718477.7352755,
+     "id": "1573973724565824",
+     "dry": false
+    }
+   },
+   "created": 1798718455.8307173,
+   "after": 0,
+   "handle": "57f067c1-cd43-459b-a694-5b637efb17b0",
+   "product_url": "https://www.vinzapstore.in/product/57f067c1-cd43-459b-a694-5b637efb17b0",
+   "file": "4e24c6c4.mp4",
+   "thumb": "4e24c6c4_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1944208019884574"
+    }
+   }
   }
  ],
- "last_post": 1798716638.3654666,
+ "last_post": 1798718477.7352755,
  "log": [
-  "19:31:04 POSTED facebook@Vinzap-Finds af649603: 1181618081284652",
-  "19:31:09 POSTED facebook@Vijayendra-Singh af649603: 1577759510853141",
-  "19:31:16 STORY POSTED facebook@Vinzap-Finds af649603",
   "19:31:22 STORY POSTED facebook@Vijayendra-Singh af649603",
   "20:00:43 READY 082a5fde Plastic 8 Grid Ice Cube Tray With Lid Skull (auto-approved)",
   "20:00:47 POSTED facebook@Vinzap-Finds 082a5fde: 1428352113685678_122128860393501659",
@@ -4646,13 +4637,16 @@
   "16:31:31 STORY POSTED facebook@Vinzap-Finds 11f6b772",
   "16:31:40 STORY POSTED facebook@Vijayendra-Singh 11f6b772",
   "17:00:38 READY 8baa105b Plastic Caterpillar Shape Self Adhesive (auto-approved)",
-  "17:00:41 POSTED facebook@Vinzap-Finds 8baa105b: 1428352113685678_122129467611501659"
+  "17:00:41 POSTED facebook@Vinzap-Finds 8baa105b: 1428352113685678_122129467611501659",
+  "17:31:17 READY 4e24c6c4 3 Layer Clothes Drying Stand With Wheels | Kitchen Gadgets (auto-approved)",
+  "17:31:22 POSTED facebook@Vinzap-Finds 4e24c6c4: 1573973724565824",
+  "17:31:32 STORY POSTED facebook@Vinzap-Finds 4e24c6c4"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798716638.3654666,
+  "facebook@Vinzap-Finds": 1798718477.7352755,
   "facebook@Vijayendra-Singh": 1798714868.7400455,
   "youtube": 1798711262.4746678
  },
- "n": 1530
+ "n": 1531
 }
