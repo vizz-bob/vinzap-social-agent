@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "7c3013c0",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Utility Basket Space Saving Organizer",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 154,
-    "was": 462,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Utility Basket Space Saving Organizer | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Utility Basket Space Saving Organizer"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nUtility Basket Space Saving Organizer\n✔ Cash on Delivery available\n\nOnly ₹154 (was ₹462). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #petlovers #petessentials #homeessentials #kitchengadgets",
-   "title": "Utility Basket Space Saving Organizer | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798383651.849404,
-     "id": "1198764642675080",
-     "dry": false
-    }
-   },
-   "created": 1798383637.6518366,
-   "after": 0,
-   "handle": "4be8de2b-f12c-4904-81a3-c16cffb4e9c6",
-   "product_url": "https://www.vinzapstore.in/product/4be8de2b-f12c-4904-81a3-c16cffb4e9c6",
-   "file": "7c3013c0.mp4",
-   "thumb": "7c3013c0_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2236344460607229"
-    }
-   }
-  },
-  {
    "id": "141f9943",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/d279f235-69d9-49e8-bb71-fcafd7c6edf4",
    "file": "21edfd31.jpg",
    "thumb": "21edfd31.jpg"
+  },
+  {
+   "id": "11f6b772",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3D Moving Sand Art Round Frame With Stand",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 330,
+    "was": 990,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "3D Moving Sand Art Round Frame With Stand | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3D Moving Sand Art Round Frame With Stand"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n3D Moving Sand Art Round Frame With Stand\n✔ Cash on Delivery available\n\nOnly ₹330 (was ₹990). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "3D Moving Sand Art Round Frame With Stand | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798714868.7400455,
+     "id": "2410941786326849",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798714868.7400455,
+     "id": "1046277291863371",
+     "dry": false
+    }
+   },
+   "created": 1798714845.4279447,
+   "after": 0,
+   "handle": "27d17a6d-6a1e-48a6-93bc-af20e1c1125f",
+   "product_url": "https://www.vinzapstore.in/product/27d17a6d-6a1e-48a6-93bc-af20e1c1125f",
+   "file": "11f6b772.mp4",
+   "thumb": "11f6b772_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1477050074408401"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1016927834479286"
+    }
+   }
   }
  ],
- "last_post": 1798713055.6088057,
+ "last_post": 1798714868.7400455,
  "log": [
-  "18:31:23 READY 2cda9f58 31 In 1 Precision Screwdriver Set Multi Bit | Cooking (auto-approved)",
-  "18:31:27 POSTED facebook@Vinzap-Finds 2cda9f58: 4538931893028706",
-  "18:31:35 POSTED youtube 2cda9f58: SDtZyGIFGxo",
-  "18:31:44 STORY POSTED facebook@Vinzap-Finds 2cda9f58",
-  "19:00:41 READY 0c37fd8a Rubber Gloves For Household Tasks (auto-approved)",
   "19:00:45 POSTED facebook@Vinzap-Finds 0c37fd8a: 1428352113685678_122128851807501659",
   "19:30:59 READY af649603 Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas (auto-approved)",
   "19:31:04 POSTED facebook@Vinzap-Finds af649603: 1181618081284652",
@@ -4642,13 +4647,18 @@
   "15:31:09 POSTED youtube 421e9ff7: yDaiGMQBS7A",
   "15:31:22 STORY POSTED facebook@Vinzap-Finds 421e9ff7",
   "16:00:55 READY 21edfd31 Decorative Ruffled Flower Pot Planter Vase (auto-approved)",
-  "16:00:59 POSTED facebook@Vinzap-Finds 21edfd31: 1428352113685678_122129457135501659"
+  "16:00:59 POSTED facebook@Vinzap-Finds 21edfd31: 1428352113685678_122129457135501659",
+  "16:31:08 READY 11f6b772 3D Moving Sand Art Round Frame With Stand | Kitchen Hacks (auto-approved)",
+  "16:31:16 POSTED facebook@Vinzap-Finds 11f6b772: 2410941786326849",
+  "16:31:22 POSTED facebook@Vijayendra-Singh 11f6b772: 1046277291863371",
+  "16:31:31 STORY POSTED facebook@Vinzap-Finds 11f6b772",
+  "16:31:40 STORY POSTED facebook@Vijayendra-Singh 11f6b772"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798713055.6088057,
-  "facebook@Vijayendra-Singh": 1798709475.7858553,
+  "facebook@Vinzap-Finds": 1798714868.7400455,
+  "facebook@Vijayendra-Singh": 1798714868.7400455,
   "youtube": 1798711262.4746678
  },
- "n": 1528
+ "n": 1529
 }
