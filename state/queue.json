@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "0c37fd8a",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Rubber Gloves For Household Tasks",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 90,
-    "was": 270,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Rubber Gloves For Household Tasks | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Rubber Gloves For Household Tasks"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nRubber Gloves For Household Tasks\n✔ Cash on Delivery available\n\nOnly ₹90 (was ₹270). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "Rubber Gloves For Household Tasks",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798464641.9936233,
-     "id": "1428352113685678_122128851807501659",
-     "dry": false
-    }
-   },
-   "created": 1798464639.9780211,
-   "after": 0,
-   "handle": "dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
-   "product_url": "https://www.vinzapstore.in/product/dae9bae9-b8ea-4e45-9c7c-ed6bb98622de",
-   "file": "0c37fd8a.jpg",
-   "thumb": "0c37fd8a.jpg"
-  },
-  {
    "id": "af649603",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1146819434837627"
     }
    }
+  },
+  {
+   "id": "10b0d3f5",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Air Fryer Skewer Stand Bbq Kebab Rack Holder",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 250,
+    "was": 750,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Air Fryer Skewer Stand Bbq Kebab Rack Holder | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Air Fryer Skewer Stand Bbq Kebab Rack Holder"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nAir Fryer Skewer Stand Bbq Kebab Rack Holder\n✔ Cash on Delivery available\n\nOnly ₹250 (was ₹750). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Air Fryer Skewer Stand Bbq Kebab Rack Holder",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798796733.7740943,
+     "id": "1428352113685678_122129662803501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798796733.7740943,
+     "id": "1317760538089559_122147259765480728",
+     "dry": false
+    }
+   },
+   "created": 1798796731.7550855,
+   "after": 0,
+   "handle": "f1354cf0-e14a-49ed-8608-f40c969512d6",
+   "product_url": "https://www.vinzapstore.in/product/f1354cf0-e14a-49ed-8608-f40c969512d6",
+   "file": "10b0d3f5.jpg",
+   "thumb": "10b0d3f5.jpg"
   }
  ],
- "last_post": 1798794947.4752364,
+ "last_post": 1798796733.7740943,
  "log": [
-  "16:32:07 STORY POSTED facebook@Vijayendra-Singh fef99447",
-  "17:00:47 READY 7039eed6 Self Adhesive Plastic 5 Hook Wall Hanger (auto-approved)",
-  "17:00:50 POSTED facebook@Vinzap-Finds 7039eed6: 1428352113685678_122129040051501659",
   "17:31:25 READY b29cf1ca Handheld Knife Sharpener With Grip Handle | Kitchen Hacks (auto-approved)",
   "17:31:29 POSTED facebook@Vinzap-Finds b29cf1ca: 1192750576452939",
   "17:31:38 STORY POSTED facebook@Vinzap-Finds b29cf1ca",
@@ -4640,13 +4643,16 @@
   "14:15:38 POSTED facebook@Vinzap-Finds de1f6897: 1428352113685678_122129653821501659",
   "14:45:47 READY 91b799f3 Baby Headband Elastic Floral Design | Kitchen Hacks (auto-approved)",
   "14:45:52 POSTED facebook@Vinzap-Finds 91b799f3: 1655645522430546",
-  "14:46:02 STORY POSTED facebook@Vinzap-Finds 91b799f3"
+  "14:46:02 STORY POSTED facebook@Vinzap-Finds 91b799f3",
+  "15:15:33 READY 10b0d3f5 Air Fryer Skewer Stand Bbq Kebab Rack Holder (auto-approved)",
+  "15:15:37 POSTED facebook@Vinzap-Finds 10b0d3f5: 1428352113685678_122129662803501659",
+  "15:15:41 POSTED facebook@Vijayendra-Singh 10b0d3f5: 1317760538089559_122147259765480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798794947.4752364,
-  "facebook@Vijayendra-Singh": 1798791349.0887454,
-  "youtube": 1798786855.9659786
+  "facebook@Vinzap-Finds": 1798796733.7740943,
+  "facebook@Vijayendra-Singh": 1798796733.7740943,
+  "youtube": 1798786435.9659786
  },
- "n": 1547
+ "n": 1548
 }
