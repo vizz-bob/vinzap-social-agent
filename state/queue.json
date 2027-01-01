@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "1884da5b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "2 In 1 Pet Hair And Lint Remover Brush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 54,
-    "was": 162,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "2 In 1 Pet Hair And Lint Remover Brush | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "2 In 1 Pet Hair And Lint Remover Brush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Pet Hair And Lint Remover Brush\n✔ Cash on Delivery available\n\nOnly ₹54 (was ₹162). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #petlovers #petessentials #kitchenhacks #homeessentials",
-   "title": "2 In 1 Pet Hair And Lint Remover Brush | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798527659.7100322,
-     "id": "1829302808137290",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798527659.7100322,
-     "id": "FdYarQOQOvg",
-     "dry": false
-    }
-   },
-   "created": 1798527643.9043627,
-   "after": 0,
-   "handle": "3d14d60d-5eff-452b-83fb-fabd33fcf32f",
-   "product_url": "https://www.vinzapstore.in/product/3d14d60d-5eff-452b-83fb-fabd33fcf32f",
-   "file": "1884da5b.mp4",
-   "thumb": "1884da5b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1686428439919023"
-    }
-   }
-  },
-  {
    "id": "b3f4c1c6",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/8867be1d-6f79-4d58-8269-0a3d2aa42dff",
    "file": "066b8efc.jpg",
    "thumb": "066b8efc.jpg"
+  },
+  {
+   "id": "ad982067",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Motion Sensor Light Night Light With Pir",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 180,
+    "was": 540,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Motion Sensor Light Night Light With Pir | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Motion Sensor Light Night Light With Pir"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nMotion Sensor Light Night Light With Pir\n✔ Cash on Delivery available\n\nOnly ₹180 (was ₹540). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Motion Sensor Light Night Light With Pir | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798812959.4381945,
+     "id": "4718886175025547",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798812959.4381945,
+     "id": "3537060276498989",
+     "dry": false
+    }
+   },
+   "created": 1798812943.6538336,
+   "after": 0,
+   "handle": "71e7239f-b764-44a0-a4b8-eaa204e25254",
+   "product_url": "https://www.vinzapstore.in/product/71e7239f-b764-44a0-a4b8-eaa204e25254",
+   "file": "ad982067.mp4",
+   "thumb": "ad982067_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1474011371567421"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "2414897255989326"
+    }
+   }
   }
  ],
- "last_post": 1798811131.5812588,
+ "last_post": 1798812959.4381945,
  "log": [
-  "21:31:34 READY 21acd358 Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets (auto-approved)",
-  "21:31:39 POSTED facebook@Vinzap-Finds 21acd358: 1896731421674683",
-  "21:31:46 POSTED youtube 21acd358: xpM4l34Nea4",
-  "21:31:54 STORY POSTED facebook@Vinzap-Finds 21acd358",
-  "22:00:45 READY fccd93c9 Oven 600W Otg Oven Toaster Griller (auto-approved)",
   "22:00:49 POSTED facebook@Vinzap-Finds fccd93c9: 1428352113685678_122129079717501659",
   "22:31:14 READY f6a473e4 Train Set Lights Sounds For Kids' Fun | Home Essentials (auto-approved)",
   "22:31:20 POSTED facebook@Vinzap-Finds f6a473e4: 1211187625179899",
@@ -4636,13 +4635,18 @@
   "18:46:34 POSTED youtube 6106b14e: CvAU9qko6Js",
   "18:46:45 STORY POSTED facebook@Vinzap-Finds 6106b14e",
   "19:15:31 READY 066b8efc Wall Mounted Knife Holder With Hooks (auto-approved)",
-  "19:15:35 POSTED facebook@Vinzap-Finds 066b8efc: 1428352113685678_122129697981501659"
+  "19:15:35 POSTED facebook@Vinzap-Finds 066b8efc: 1428352113685678_122129697981501659",
+  "19:45:59 READY ad982067 Motion Sensor Light Night Light With Pir | Kitchen Gadgets (auto-approved)",
+  "19:46:03 POSTED facebook@Vinzap-Finds ad982067: 4718886175025547",
+  "19:46:07 POSTED facebook@Vijayendra-Singh ad982067: 3537060276498989",
+  "19:46:14 STORY POSTED facebook@Vinzap-Finds ad982067",
+  "19:46:21 STORY POSTED facebook@Vijayendra-Singh ad982067"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798811131.5812588,
-  "facebook@Vijayendra-Singh": 1798807534.2900262,
+  "facebook@Vinzap-Finds": 1798812959.4381945,
+  "facebook@Vijayendra-Singh": 1798812959.4381945,
   "youtube": 1798809383.4710767
  },
- "n": 1556
+ "n": 1557
 }
