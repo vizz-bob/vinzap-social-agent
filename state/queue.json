@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "a4eaeb31",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Garlic Chopper With Dual Blade And Clear",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 350,
-    "was": 1050,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Garlic Chopper With Dual Blade And Clear | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Garlic Chopper With Dual Blade And Clear"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGarlic Chopper With Dual Blade And Clear\n✔ Cash on Delivery available\n\nOnly ₹350 (was ₹1050). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Garlic Chopper With Dual Blade And Clear | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798478160.471765,
-     "id": "1120143671083411",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798478160.471765,
-     "id": "1481400683601944",
-     "dry": false
-    }
-   },
-   "created": 1798478144.272351,
-   "after": 0,
-   "handle": "7b7e22d6-f175-4bae-aac6-72d82ff6fbdd",
-   "product_url": "https://www.vinzapstore.in/product/7b7e22d6-f175-4bae-aac6-72d82ff6fbdd",
-   "file": "a4eaeb31.mp4",
-   "thumb": "a4eaeb31_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2072591396738908"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1485492460463828"
-    }
-   }
-  },
-  {
    "id": "d8c208bf",
    "status": "posted",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/41e68741-ab76-44ac-a8d2-b51133171a63",
    "file": "0ce2805f.jpg",
    "thumb": "0ce2805f.jpg"
+  },
+  {
+   "id": "6106b14e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Car Air Mattress Comfortable Suv Travel Bed",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1806,
+    "was": 5418,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Car Air Mattress Comfortable Suv Travel Bed | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Car Air Mattress Comfortable Suv Travel Bed"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nCar Air Mattress Comfortable Suv Travel Bed\n✔ Cash on Delivery available\n\nOnly ₹1806 (was ₹5418). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
+   "title": "Car Air Mattress Comfortable Suv Travel Bed | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798809383.4710767,
+     "id": "1788571476190600",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798809383.4710767,
+     "id": "CvAU9qko6Js",
+     "dry": false
+    }
+   },
+   "created": 1798809363.9926364,
+   "after": 0,
+   "handle": "6ae3e98b-a311-49c3-a896-f746242f5b12",
+   "product_url": "https://www.vinzapstore.in/product/6ae3e98b-a311-49c3-a896-f746242f5b12",
+   "file": "6106b14e.mp4",
+   "thumb": "6106b14e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1211854178024866"
+    }
+   }
   }
  ],
- "last_post": 1798807534.2900262,
+ "last_post": 1798809383.4710767,
  "log": [
-  "20:31:19 READY 6343bec3 Ball Design Car Push Start Button Cover | Home Essentials (auto-approved)",
-  "20:31:23 POSTED facebook@Vinzap-Finds 6343bec3: 1347570007511003",
-  "20:31:34 STORY POSTED facebook@Vinzap-Finds 6343bec3",
-  "21:00:42 READY 06cc125f Bicycle Headlight With Handlebar Mount (auto-approved)",
   "21:00:45 POSTED facebook@Vinzap-Finds 06cc125f: 1428352113685678_122129072547501659",
   "21:00:48 POSTED facebook@Vijayendra-Singh 06cc125f: 1317760538089559_122146202193480728",
   "21:31:34 READY 21acd358 Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets (auto-approved)",
@@ -4646,13 +4638,17 @@
   "17:46:34 STORY POSTED facebook@Vinzap-Finds 5afe8415",
   "18:15:34 READY 0ce2805f Push Bubble Pop It Fidget Diary Pastel (auto-approved)",
   "18:15:37 POSTED facebook@Vinzap-Finds 0ce2805f: 1428352113685678_122129688765501659",
-  "18:15:40 POSTED facebook@Vijayendra-Singh 0ce2805f: 1317760538089559_122147299665480728"
+  "18:15:40 POSTED facebook@Vijayendra-Singh 0ce2805f: 1317760538089559_122147299665480728",
+  "18:46:23 READY 6106b14e Car Air Mattress Comfortable Suv Travel Bed | Home Decor Ideas (auto-approved)",
+  "18:46:27 POSTED facebook@Vinzap-Finds 6106b14e: 1788571476190600",
+  "18:46:34 POSTED youtube 6106b14e: CvAU9qko6Js",
+  "18:46:45 STORY POSTED facebook@Vinzap-Finds 6106b14e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798807534.2900262,
+  "facebook@Vinzap-Finds": 1798809383.4710767,
   "facebook@Vijayendra-Singh": 1798807534.2900262,
-  "youtube": 1798798138.0241926
+  "youtube": 1798809383.4710767
  },
- "n": 1554
+ "n": 1555
 }
