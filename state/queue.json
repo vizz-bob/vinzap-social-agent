@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "f710cf0b",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Desktop Punching Bag Stress Relief Reflex",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 1288,
-    "was": 3864,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Desktop Punching Bag Stress Relief Reflex | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Desktop Punching Bag Stress Relief Reflex"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nDesktop Punching Bag Stress Relief Reflex\n✔ Cash on Delivery available\n\nOnly ₹1288 (was ₹3864). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
-   "title": "Desktop Punching Bag Stress Relief Reflex | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798534874.187113,
-     "id": "1388857839926852",
-     "dry": false
-    }
-   },
-   "created": 1798534852.7245026,
-   "after": 0,
-   "handle": "3783063a-a407-453f-b0e6-1257f6e9739d",
-   "product_url": "https://www.vinzapstore.in/product/3783063a-a407-453f-b0e6-1257f6e9739d",
-   "file": "f710cf0b.mp4",
-   "thumb": "f710cf0b_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1690816062531233"
-    }
-   }
-  },
-  {
    "id": "8f3239d8",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/1d94af64-7bdf-4020-8678-5b5471241936",
    "file": "f4ae6c5d.jpg",
    "thumb": "f4ae6c5d.jpg"
+  },
+  {
+   "id": "ddd3963e",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Handle Claw Hammer Steel Head For Carpentry",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 124,
+    "was": 372,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Handle Claw Hammer Steel Head For Carpentry | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Handle Claw Hammer Steel Head For Carpentry"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nHandle Claw Hammer Steel Head For Carpentry\n✔ Cash on Delivery available\n\nOnly ₹124 (was ₹372). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Handle Claw Hammer Steel Head For Carpentry | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798820176.5626075,
+     "id": "1507800601441651",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798820176.5626075,
+     "id": "6mbM-uBMFF0",
+     "dry": false
+    }
+   },
+   "created": 1798820157.69438,
+   "after": 0,
+   "handle": "f42cf61f-2f40-4732-858b-c467e1e67114",
+   "product_url": "https://www.vinzapstore.in/product/f42cf61f-2f40-4732-858b-c467e1e67114",
+   "file": "ddd3963e.mp4",
+   "thumb": "ddd3963e_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1066670685692621"
+    }
+   }
   }
  ],
- "last_post": 1798818334.1930869,
+ "last_post": 1798820176.5626075,
  "log": [
-  "12:00:55 POSTED facebook@Vijayendra-Singh 4fb35277: 1317760538089559_122146353027480728",
-  "12:31:10 READY dd7c1ede Square Multi Clip Drying Hanger For Socks | Kitchen Gadgets (auto-approved)",
-  "12:31:14 POSTED facebook@Vinzap-Finds dd7c1ede: 1496894609286410",
-  "12:31:20 POSTED youtube dd7c1ede: NpMMoK7y9lQ",
   "12:31:28 STORY POSTED facebook@Vinzap-Finds dd7c1ede",
   "13:00:47 READY a7d6bb83 Self Adhesive Wall Hook No Drill (auto-approved)",
   "13:00:51 POSTED facebook@Vinzap-Finds a7d6bb83: 1428352113685678_122129225157501659",
@@ -4636,13 +4638,17 @@
   "20:46:09 STORY POSTED facebook@Vinzap-Finds e14e5053",
   "21:15:34 READY f4ae6c5d Bean Sprout Floor Drain Cover For Bathroom (auto-approved)",
   "21:15:37 POSTED facebook@Vinzap-Finds f4ae6c5d: 1428352113685678_122129723781501659",
-  "21:15:40 POSTED facebook@Vijayendra-Singh f4ae6c5d: 1317760538089559_122147352501480728"
+  "21:15:40 POSTED facebook@Vijayendra-Singh f4ae6c5d: 1317760538089559_122147352501480728",
+  "21:46:16 READY ddd3963e Handle Claw Hammer Steel Head For Carpentry | Home Decor Ideas (auto-approved)",
+  "21:46:20 POSTED facebook@Vinzap-Finds ddd3963e: 1507800601441651",
+  "21:46:24 POSTED youtube ddd3963e: 6mbM-uBMFF0",
+  "21:46:32 STORY POSTED facebook@Vinzap-Finds ddd3963e"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798818334.1930869,
+  "facebook@Vinzap-Finds": 1798820176.5626075,
   "facebook@Vijayendra-Singh": 1798818334.1930869,
-  "youtube": 1798808963.4710767
+  "youtube": 1798820176.5626075
  },
- "n": 1560
+ "n": 1561
 }
