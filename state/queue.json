@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "af649603",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Kitchen Clamp 2 In 1 Measuring",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 80,
-    "was": 240,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Kitchen Clamp 2 In 1 Measuring"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPlastic Kitchen Clamp 2 In 1 Measuring\n✔ Cash on Delivery available\n\nOnly ₹80 (was ₹240). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798466459.5648246,
-     "id": "1181618081284652",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798466459.5648246,
-     "id": "1577759510853141",
-     "dry": false
-    }
-   },
-   "created": 1798466444.581675,
-   "after": 0,
-   "handle": "e5390057-1e69-4931-9114-b65843ca5b97",
-   "product_url": "https://www.vinzapstore.in/product/e5390057-1e69-4931-9114-b65843ca5b97",
-   "file": "af649603.mp4",
-   "thumb": "af649603_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1121466724277019"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1487579536838717"
-    }
-   }
-  },
-  {
    "id": "082a5fde",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/f1354cf0-e14a-49ed-8608-f40c969512d6",
    "file": "10b0d3f5.jpg",
    "thumb": "10b0d3f5.jpg"
+  },
+  {
+   "id": "d6ed25a6",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "2 In 1 Camping Fan With Lantern Light",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1398,
+    "was": 4194,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "2 In 1 Camping Fan With Lantern Light | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "2 In 1 Camping Fan With Lantern Light"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Camping Fan With Lantern Light\n✔ Cash on Delivery available\n\nOnly ₹1398 (was ₹4194). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
+   "title": "2 In 1 Camping Fan With Lantern Light | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798798558.0241926,
+     "id": "1829269438325372",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798798558.0241926,
+     "id": "b3jeP7kL6Sc",
+     "dry": false
+    }
+   },
+   "created": 1798798532.5108645,
+   "after": 0,
+   "handle": "6cf7336d-90ad-4fa8-b43a-ba3839c44784",
+   "product_url": "https://www.vinzapstore.in/product/6cf7336d-90ad-4fa8-b43a-ba3839c44784",
+   "file": "d6ed25a6.mp4",
+   "thumb": "d6ed25a6_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1841277883839373"
+    }
+   }
   }
  ],
- "last_post": 1798796733.7740943,
+ "last_post": 1798798558.0241926,
  "log": [
-  "17:31:25 READY b29cf1ca Handheld Knife Sharpener With Grip Handle | Kitchen Hacks (auto-approved)",
-  "17:31:29 POSTED facebook@Vinzap-Finds b29cf1ca: 1192750576452939",
-  "17:31:38 STORY POSTED facebook@Vinzap-Finds b29cf1ca",
-  "18:00:50 READY c6029b5a Sports Training Boxing Gloves With Padded (auto-approved)",
   "18:00:54 POSTED facebook@Vinzap-Finds c6029b5a: 1428352113685678_122129046483501659",
   "18:00:57 POSTED facebook@Vijayendra-Singh c6029b5a: 1317760538089559_122146142385480728",
   "18:31:27 READY 0c0c8d0d Plastic Bicycle Phone Holder With Handlebar | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:46:02 STORY POSTED facebook@Vinzap-Finds 91b799f3",
   "15:15:33 READY 10b0d3f5 Air Fryer Skewer Stand Bbq Kebab Rack Holder (auto-approved)",
   "15:15:37 POSTED facebook@Vinzap-Finds 10b0d3f5: 1428352113685678_122129662803501659",
-  "15:15:41 POSTED facebook@Vijayendra-Singh 10b0d3f5: 1317760538089559_122147259765480728"
+  "15:15:41 POSTED facebook@Vijayendra-Singh 10b0d3f5: 1317760538089559_122147259765480728",
+  "15:45:58 READY d6ed25a6 2 In 1 Camping Fan With Lantern Light | Home Decor Ideas (auto-approved)",
+  "15:46:02 POSTED facebook@Vinzap-Finds d6ed25a6: 1829269438325372",
+  "15:46:07 POSTED youtube d6ed25a6: b3jeP7kL6Sc",
+  "15:46:16 STORY POSTED facebook@Vinzap-Finds d6ed25a6"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798796733.7740943,
+  "facebook@Vinzap-Finds": 1798798558.0241926,
   "facebook@Vijayendra-Singh": 1798796733.7740943,
-  "youtube": 1798786435.9659786
+  "youtube": 1798798558.0241926
  },
- "n": 1548
+ "n": 1549
 }
