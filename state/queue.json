@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "031b172a",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Plastic Thank You Print Gift Carry Bag",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 36,
-    "was": 108,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Plastic Thank You Print Gift Carry Bag | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Plastic Thank You Print Gift Carry Bag"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPlastic Thank You Print Gift Carry Bag\n✔ Cash on Delivery available\n\nOnly ₹36 (was ₹108). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #giftideas #festivegifts #homeessentials #kitchengadgets",
-   "title": "Plastic Thank You Print Gift Carry Bag | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798459609.1454659,
-     "id": "1704898911308281",
-     "dry": false
-    }
-   },
-   "created": 1798459587.6640828,
-   "after": 0,
-   "handle": "3ce62969-69c8-484f-bf0b-f1a870f4fb27",
-   "product_url": "https://www.vinzapstore.in/product/3ce62969-69c8-484f-bf0b-f1a870f4fb27",
-   "file": "031b172a.mp4",
-   "thumb": "031b172a_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "4745678242375385"
-    }
-   }
-  },
-  {
    "id": "23477bc1",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/26466654-f28d-4a0c-b455-2e19b4a5d1e1",
    "file": "f9d32bb8.jpg",
    "thumb": "f9d32bb8.jpg"
+  },
+  {
+   "id": "ba724738",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Hygiene Kit 3 In 1 Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 48,
+    "was": 144,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Hygiene Kit 3 In 1 Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Hygiene Kit 3 In 1 Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹48 (was ₹144). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
+   "title": "Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798791349.0887454,
+     "id": "3300065423525129",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798791349.0887454,
+     "id": "943302958809718",
+     "dry": false
+    }
+   },
+   "created": 1798791333.8608496,
+   "after": 0,
+   "handle": "76ebb78c-154d-44e4-baed-0254888fc1e5",
+   "product_url": "https://www.vinzapstore.in/product/76ebb78c-154d-44e4-baed-0254888fc1e5",
+   "file": "ba724738.mp4",
+   "thumb": "ba724738_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2754723291637153"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1215309630926934"
+    }
+   }
   }
  ],
- "last_post": 1798789051.4507964,
+ "last_post": 1798791349.0887454,
  "log": [
-  "15:31:23 READY 297d48da Kids Plastic Clothes Hangers Cute Bow | Home Decor (auto-approved)",
-  "15:31:26 POSTED facebook@Vinzap-Finds 297d48da: 1516385627117522",
-  "15:31:31 POSTED youtube 297d48da: 0dHwf5hwcx4",
-  "15:31:42 STORY POSTED facebook@Vinzap-Finds 297d48da",
-  "16:00:49 READY 570423bc Metal Mandala Tin Box Decorative Round (auto-approved)",
   "16:00:53 POSTED facebook@Vinzap-Finds 570423bc: 1428352113685678_122129033415501659",
   "16:31:37 READY fef99447 Apple Cutter Effortless Fruit Slicing Coring | Home Decor Ideas (auto-approved)",
   "16:31:43 POSTED facebook@Vinzap-Finds fef99447: 1907870950248523",
@@ -4642,13 +4647,18 @@
   "12:31:03 POSTED youtube c486daa2: skiSDW4GIk0",
   "12:31:12 STORY POSTED facebook@Vinzap-Finds c486daa2",
   "13:07:31 READY f9d32bb8 Self Adhesive Wall Hook Damage Free Hold (auto-approved)",
-  "13:07:37 POSTED facebook@Vinzap-Finds f9d32bb8: 1428352113685678_122129646759501659"
+  "13:07:37 POSTED facebook@Vinzap-Finds f9d32bb8: 1428352113685678_122129646759501659",
+  "13:45:49 READY ba724738 Travel Hygiene Kit 3 In 1 Toothbrush | Kitchen Organization (auto-approved)",
+  "13:45:53 POSTED facebook@Vinzap-Finds ba724738: 3300065423525129",
+  "13:45:57 POSTED facebook@Vijayendra-Singh ba724738: 943302958809718",
+  "13:46:07 STORY POSTED facebook@Vinzap-Finds ba724738",
+  "13:46:15 STORY POSTED facebook@Vijayendra-Singh ba724738"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798789051.4507964,
-  "facebook@Vijayendra-Singh": 1798785042.9958742,
+  "facebook@Vinzap-Finds": 1798791349.0887454,
+  "facebook@Vijayendra-Singh": 1798791349.0887454,
   "youtube": 1798786855.9659786
  },
- "n": 1544
+ "n": 1545
 }
