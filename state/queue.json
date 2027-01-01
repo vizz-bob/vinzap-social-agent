@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "587b43a2",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Kankavati Kumkum Box Traditional Storage",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 32,
-    "was": 96,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Kankavati Kumkum Box Traditional Storage | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Kankavati Kumkum Box Traditional Storage"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nKankavati Kumkum Box Traditional Storage\n✔ Cash on Delivery available\n\nOnly ₹32 (was ₹96). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #homedecor #homedecorideas",
-   "title": "Kankavati Kumkum Box Traditional Storage | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798455675.4887693,
-     "id": "2713278699124077",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798455675.4887693,
-     "id": "1168198452246193",
-     "dry": false
-    }
-   },
-   "created": 1798455650.456133,
-   "after": 0,
-   "handle": "b1328b79-0f4a-4710-846f-4a2b9fafd35f",
-   "product_url": "https://www.vinzapstore.in/product/b1328b79-0f4a-4710-846f-4a2b9fafd35f",
-   "file": "587b43a2.mp4",
-   "thumb": "587b43a2_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1871050147500049"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1701535494793568"
-    }
-   }
-  },
-  {
    "id": "f4df2c57",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/3fadb699-4b28-4b41-b350-8e38aab7e5e3",
    "file": "2b025c62.jpg",
    "thumb": "2b025c62.jpg"
+  },
+  {
+   "id": "c486daa2",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Round Coaster Protects Surfaces Prevents",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 80,
+    "was": 240,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Round Coaster Protects Surfaces Prevents | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Round Coaster Protects Surfaces Prevents"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRound Coaster Protects Surfaces Prevents\n✔ Cash on Delivery available\n\nOnly ₹80 (was ₹240). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Round Coaster Protects Surfaces Prevents | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798786855.9659786,
+     "id": "2389734628511434",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798786855.9659786,
+     "id": "skiSDW4GIk0",
+     "dry": false
+    }
+   },
+   "created": 1798786840.060118,
+   "after": 0,
+   "handle": "ddc2e82c-0cfc-4064-8c0a-25339bc8c193",
+   "product_url": "https://www.vinzapstore.in/product/ddc2e82c-0cfc-4064-8c0a-25339bc8c193",
+   "file": "c486daa2.mp4",
+   "thumb": "c486daa2_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1537443888283107"
+    }
+   }
   }
  ],
- "last_post": 1798785042.9958742,
+ "last_post": 1798786855.9659786,
  "log": [
-  "14:31:14 READY f710cf0b Desktop Punching Bag Stress Relief Reflex | Kitchen Hacks (auto-approved)",
-  "14:31:18 POSTED facebook@Vinzap-Finds f710cf0b: 1388857839926852",
-  "14:31:29 STORY POSTED facebook@Vinzap-Finds f710cf0b",
-  "14:59:26 READY 8f3239d8 Unbreakable Plastic Juice Glass Set Safe (auto-approved)",
   "14:59:30 POSTED facebook@Vinzap-Finds 8f3239d8: 1428352113685678_122129026701501659",
   "14:59:35 POSTED facebook@Vijayendra-Singh 8f3239d8: 1317760538089559_122146054659480728",
   "15:31:23 READY 297d48da Kids Plastic Clothes Hangers Cute Bow | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:31:35 STORY POSTED facebook@Vijayendra-Singh 2ebd4835",
   "12:00:42 READY 2b025c62 Zipper Pouch Organizer Travel Bag (auto-approved)",
   "12:00:47 POSTED facebook@Vinzap-Finds 2b025c62: 1428352113685678_122129639877501659",
-  "12:00:51 POSTED facebook@Vijayendra-Singh 2b025c62: 1317760538089559_122147221527480728"
+  "12:00:51 POSTED facebook@Vijayendra-Singh 2b025c62: 1317760538089559_122147221527480728",
+  "12:30:55 READY c486daa2 Round Coaster Protects Surfaces Prevents | Home Decor Ideas (auto-approved)",
+  "12:30:59 POSTED facebook@Vinzap-Finds c486daa2: 2389734628511434",
+  "12:31:03 POSTED youtube c486daa2: skiSDW4GIk0",
+  "12:31:12 STORY POSTED facebook@Vinzap-Finds c486daa2"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798785042.9958742,
+  "facebook@Vinzap-Finds": 1798786855.9659786,
   "facebook@Vijayendra-Singh": 1798785042.9958742,
-  "youtube": 1798732754.7121146
+  "youtube": 1798786855.9659786
  },
- "n": 1542
+ "n": 1543
 }
