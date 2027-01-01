@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "2cda9f58",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "31 In 1 Precision Screwdriver Set Multi Bit",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 228,
-    "was": 684,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "31 In 1 Precision Screwdriver Set Multi Bit | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "31 In 1 Precision Screwdriver Set Multi Bit"
-   },
-   "caption": "Everyday finds for your home 🏠\n\n31 In 1 Precision Screwdriver Set Multi Bit\n✔ Cash on Delivery available\n\nOnly ₹228 (was ₹684). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #cooking #homedecor",
-   "title": "31 In 1 Precision Screwdriver Set Multi Bit | Cooking",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798462883.01398,
-     "id": "4538931893028706",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798462883.01398,
-     "id": "SDtZyGIFGxo",
-     "dry": false
-    }
-   },
-   "created": 1798462861.4470387,
-   "after": 0,
-   "handle": "6381268b-09f9-40f1-acaf-aa966f05e698",
-   "product_url": "https://www.vinzapstore.in/product/6381268b-09f9-40f1-acaf-aa966f05e698",
-   "file": "2cda9f58.mp4",
-   "thumb": "2cda9f58_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "3746383708849210"
-    }
-   }
-  },
-  {
    "id": "0c37fd8a",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/61a6eb41-8acd-4769-a434-9417c88dee88",
    "file": "de1f6897.jpg",
    "thumb": "de1f6897.jpg"
+  },
+  {
+   "id": "91b799f3",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Baby Headband Elastic Floral Design",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 32,
+    "was": 96,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Baby Headband Elastic Floral Design | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Baby Headband Elastic Floral Design"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nBaby Headband Elastic Floral Design\n✔ Cash on Delivery available\n\nOnly ₹32 (was ₹96). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Baby Headband Elastic Floral Design | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798794947.4752364,
+     "id": "1655645522430546",
+     "dry": false
+    }
+   },
+   "created": 1798794931.6220486,
+   "after": 0,
+   "handle": "97583273-35db-470a-beee-5e60d56f5444",
+   "product_url": "https://www.vinzapstore.in/product/97583273-35db-470a-beee-5e60d56f5444",
+   "file": "91b799f3.mp4",
+   "thumb": "91b799f3_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1146819434837627"
+    }
+   }
   }
  ],
- "last_post": 1798793135.5330925,
+ "last_post": 1798794947.4752364,
  "log": [
-  "16:31:43 POSTED facebook@Vinzap-Finds fef99447: 1907870950248523",
-  "16:31:48 POSTED facebook@Vijayendra-Singh fef99447: 1137668022560948",
-  "16:31:59 STORY POSTED facebook@Vinzap-Finds fef99447",
   "16:32:07 STORY POSTED facebook@Vijayendra-Singh fef99447",
   "17:00:47 READY 7039eed6 Self Adhesive Plastic 5 Hook Wall Hanger (auto-approved)",
   "17:00:50 POSTED facebook@Vinzap-Finds 7039eed6: 1428352113685678_122129040051501659",
@@ -4646,13 +4637,16 @@
   "13:46:07 STORY POSTED facebook@Vinzap-Finds ba724738",
   "13:46:15 STORY POSTED facebook@Vijayendra-Singh ba724738",
   "14:15:35 READY de1f6897 Travel Organizer Bag Lightweight For Easy (auto-approved)",
-  "14:15:38 POSTED facebook@Vinzap-Finds de1f6897: 1428352113685678_122129653821501659"
+  "14:15:38 POSTED facebook@Vinzap-Finds de1f6897: 1428352113685678_122129653821501659",
+  "14:45:47 READY 91b799f3 Baby Headband Elastic Floral Design | Kitchen Hacks (auto-approved)",
+  "14:45:52 POSTED facebook@Vinzap-Finds 91b799f3: 1655645522430546",
+  "14:46:02 STORY POSTED facebook@Vinzap-Finds 91b799f3"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798793135.5330925,
+  "facebook@Vinzap-Finds": 1798794947.4752364,
   "facebook@Vijayendra-Singh": 1798791349.0887454,
   "youtube": 1798786855.9659786
  },
- "n": 1546
+ "n": 1547
 }
