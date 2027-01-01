@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "fe5f41e1",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Mobile Pouch Cover Keeps Phones Safe Dry",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 56,
-    "was": 168,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Mobile Pouch Cover Keeps Phones Safe Dry | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Mobile Pouch Cover Keeps Phones Safe Dry"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMobile Pouch Cover Keeps Phones Safe Dry\n✔ Cash on Delivery available\n\nOnly ₹56 (was ₹168). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecor #homedecorideas",
-   "title": "Mobile Pouch Cover Keeps Phones Safe Dry | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798473684.6607895,
-     "id": "1741176404401543",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798473684.6607895,
-     "id": "XXoAX335biM",
-     "dry": false
-    }
-   },
-   "created": 1798473665.2141569,
-   "after": 0,
-   "handle": "34313463-c5b8-426e-b810-c837ffa12ea5",
-   "product_url": "https://www.vinzapstore.in/product/34313463-c5b8-426e-b810-c837ffa12ea5",
-   "file": "fe5f41e1.mp4",
-   "thumb": "fe5f41e1_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2194523171186010"
-    }
-   }
-  },
-  {
    "id": "3b742f92",
    "status": "scheduled",
    "kind": "image",
@@ -4443,13 +4382,65 @@
    "product_url": "https://www.vinzapstore.in/product/6824a508-ceff-438a-a3c0-c4ab9a1573af",
    "file": "2132f64b.jpg",
    "thumb": "2132f64b.jpg"
+  },
+  {
+   "id": "5afe8415",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Adhesive Wall Hooks Hold No Drilling Needed",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 20,
+    "was": 60,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor",
+     "home decor ideas"
+    ],
+    "yt_title": "Adhesive Wall Hooks Hold No Drilling Needed | Home Decor"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Adhesive Wall Hooks Hold No Drilling Needed"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nAdhesive Wall Hooks Hold No Drilling Needed\n✔ Cash on Delivery available\n\nOnly ₹20 (was ₹60). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
+   "title": "Adhesive Wall Hooks Hold No Drilling Needed | Home Decor",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798805780.9238448,
+     "id": "1320026030340129",
+     "dry": false
+    }
+   },
+   "created": 1798805761.3623996,
+   "after": 0,
+   "handle": "29f9fb5b-6579-4bca-a70a-d9d860335e71",
+   "product_url": "https://www.vinzapstore.in/product/29f9fb5b-6579-4bca-a70a-d9d860335e71",
+   "file": "5afe8415.mp4",
+   "thumb": "5afe8415_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1068913459559695"
+    }
+   }
   }
  ],
- "last_post": 1798803930.0370524,
+ "last_post": 1798805780.9238448,
  "log": [
-  "19:31:36 POSTED facebook@Vinzap-Finds c26424e6: 1044842258684484",
-  "19:31:41 POSTED facebook@Vijayendra-Singh c26424e6: 1637848101430279",
-  "19:31:50 STORY POSTED facebook@Vinzap-Finds c26424e6",
   "19:32:02 STORY POSTED facebook@Vijayendra-Singh c26424e6",
   "20:00:41 READY 3be682d0 Pill Organizer Box 6 Compartment Daily (auto-approved)",
   "20:00:44 POSTED facebook@Vinzap-Finds 3be682d0: 1428352113685678_122129064573501659",
@@ -4646,13 +4637,16 @@
   "16:46:04 STORY POSTED facebook@Vinzap-Finds 64a267b7",
   "16:46:12 STORY POSTED facebook@Vijayendra-Singh 64a267b7",
   "17:15:30 READY 2132f64b Plastic Round Ice Ball Tray Mould (auto-approved)",
-  "17:15:33 POSTED facebook@Vinzap-Finds 2132f64b: 1428352113685678_122129678355501659"
+  "17:15:33 POSTED facebook@Vinzap-Finds 2132f64b: 1428352113685678_122129678355501659",
+  "17:46:20 READY 5afe8415 Adhesive Wall Hooks Hold No Drilling Needed | Home Decor (auto-approved)",
+  "17:46:25 POSTED facebook@Vinzap-Finds 5afe8415: 1320026030340129",
+  "17:46:34 STORY POSTED facebook@Vinzap-Finds 5afe8415"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798803930.0370524,
+  "facebook@Vinzap-Finds": 1798805780.9238448,
   "facebook@Vijayendra-Singh": 1798802146.4746797,
   "youtube": 1798798558.0241926
  },
- "n": 1552
+ "n": 1553
 }
