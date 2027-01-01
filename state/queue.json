@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "8f3239d8",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Unbreakable Plastic Juice Glass Set Safe",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 214,
-    "was": 642,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Unbreakable Plastic Juice Glass Set Safe | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Unbreakable Plastic Juice Glass Set Safe"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nUnbreakable Plastic Juice Glass Set Safe\n✔ Cash on Delivery available\n\nOnly ₹214 (was ₹642). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Unbreakable Plastic Juice Glass Set Safe",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798536566.9228187,
-     "id": "1428352113685678_122129026701501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798536566.9228187,
-     "id": "1317760538089559_122146054659480728",
-     "dry": false
-    }
-   },
-   "created": 1798536565.0365179,
-   "after": 0,
-   "handle": "ff2e857a-300b-4eee-84c4-f4662a50e3c2",
-   "product_url": "https://www.vinzapstore.in/product/ff2e857a-300b-4eee-84c4-f4662a50e3c2",
-   "file": "8f3239d8.jpg",
-   "thumb": "8f3239d8.jpg"
-  },
-  {
    "id": "297d48da",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4385,58 @@
      "id": "1066670685692621"
     }
    }
+  },
+  {
+   "id": "fb69302f",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Self Watering Style Plastic Flower Pot Easy",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 100,
+    "was": 300,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Self Watering Style Plastic Flower Pot Easy | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Self Watering Style Plastic Flower Pot Easy"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSelf Watering Style Plastic Flower Pot Easy\n✔ Cash on Delivery available\n\nOnly ₹100 (was ₹300). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Self Watering Style Plastic Flower Pot Easy",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798821932.303573,
+     "id": "1428352113685678_122129731323501659",
+     "dry": false
+    }
+   },
+   "created": 1798821930.0835643,
+   "after": 0,
+   "handle": "2aa8fa79-5d29-4046-8e5d-a554ee5e95e3",
+   "product_url": "https://www.vinzapstore.in/product/2aa8fa79-5d29-4046-8e5d-a554ee5e95e3",
+   "file": "fb69302f.jpg",
+   "thumb": "fb69302f.jpg"
   }
  ],
- "last_post": 1798820176.5626075,
+ "last_post": 1798821932.303573,
  "log": [
-  "12:31:28 STORY POSTED facebook@Vinzap-Finds dd7c1ede",
-  "13:00:47 READY a7d6bb83 Self Adhesive Wall Hook No Drill (auto-approved)",
   "13:00:51 POSTED facebook@Vinzap-Finds a7d6bb83: 1428352113685678_122129225157501659",
   "13:30:59 READY 812797af Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets (auto-approved)",
   "13:31:02 POSTED facebook@Vinzap-Finds 812797af: 1689780212642600",
@@ -4642,13 +4634,15 @@
   "21:46:16 READY ddd3963e Handle Claw Hammer Steel Head For Carpentry | Home Decor Ideas (auto-approved)",
   "21:46:20 POSTED facebook@Vinzap-Finds ddd3963e: 1507800601441651",
   "21:46:24 POSTED youtube ddd3963e: 6mbM-uBMFF0",
-  "21:46:32 STORY POSTED facebook@Vinzap-Finds ddd3963e"
+  "21:46:32 STORY POSTED facebook@Vinzap-Finds ddd3963e",
+  "22:15:32 READY fb69302f Self Watering Style Plastic Flower Pot Easy (auto-approved)",
+  "22:15:36 POSTED facebook@Vinzap-Finds fb69302f: 1428352113685678_122129731323501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798820176.5626075,
+  "facebook@Vinzap-Finds": 1798821932.303573,
   "facebook@Vijayendra-Singh": 1798818334.1930869,
   "youtube": 1798820176.5626075
  },
- "n": 1561
+ "n": 1562
 }
