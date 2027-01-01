@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "bfe0aa2c",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Garden Flower Stake Light For Pathway Lawn",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 458,
-    "was": 1374,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Garden Flower Stake Light For Pathway Lawn | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Garden Flower Stake Light For Pathway Lawn"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nGarden Flower Stake Light For Pathway Lawn\n✔ Cash on Delivery available\n\nOnly ₹458 (was ₹1374). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homedecorideas #trendingshorts",
-   "title": "Garden Flower Stake Light For Pathway Lawn | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798531298.415456,
-     "id": "1663299661770999",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798531298.415456,
-     "id": "1806522840443256",
-     "dry": false
-    }
-   },
-   "created": 1798531279.4028404,
-   "after": 0,
-   "handle": "a8ccc0ab-4b5a-4084-a092-f1327c30b4c6",
-   "product_url": "https://www.vinzapstore.in/product/a8ccc0ab-4b5a-4084-a092-f1327c30b4c6",
-   "file": "bfe0aa2c.mp4",
-   "thumb": "bfe0aa2c_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2649735385507066"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "4379755665501600"
-    }
-   }
-  },
-  {
    "id": "8ba0f43a",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/e03febf4-0d2c-4cc4-8a72-e08a757d8910",
    "file": "db5cb405.jpg",
    "thumb": "db5cb405.jpg"
+  },
+  {
+   "id": "e14e5053",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Glass Oil Dispenser Bottle Auto Flip Cap",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 188,
+    "was": 564,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Glass Oil Dispenser Bottle Auto Flip Cap | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Glass Oil Dispenser Bottle Auto Flip Cap"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nGlass Oil Dispenser Bottle Auto Flip Cap\n✔ Cash on Delivery available\n\nOnly ₹188 (was ₹564). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #bottle #homeessentials #kitchenorganization #cooking",
+   "title": "Glass Oil Dispenser Bottle Auto Flip Cap | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798816556.6975605,
+     "id": "2583647162116317",
+     "dry": false
+    }
+   },
+   "created": 1798816540.5174177,
+   "after": 0,
+   "handle": "7a416ba7-faea-4314-af3c-a47ed41af2b5",
+   "product_url": "https://www.vinzapstore.in/product/7a416ba7-faea-4314-af3c-a47ed41af2b5",
+   "file": "e14e5053.mp4",
+   "thumb": "e14e5053_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "2258424771762673"
+    }
+   }
   }
  ],
- "last_post": 1798814749.3532948,
+ "last_post": 1798816556.6975605,
  "log": [
-  "22:31:20 POSTED facebook@Vinzap-Finds f6a473e4: 1211187625179899",
-  "22:31:25 POSTED facebook@Vijayendra-Singh f6a473e4: 3100325233635738",
-  "22:31:31 STORY POSTED facebook@Vinzap-Finds f6a473e4",
   "22:31:39 STORY POSTED facebook@Vijayendra-Singh f6a473e4",
   "12:00:48 READY 4fb35277 Clear Adhesive Wall Hook Hassle Free No (auto-approved)",
   "12:00:51 POSTED facebook@Vinzap-Finds 4fb35277: 1428352113685678_122129218599501659",
@@ -4640,13 +4627,16 @@
   "19:46:14 STORY POSTED facebook@Vinzap-Finds ad982067",
   "19:46:21 STORY POSTED facebook@Vijayendra-Singh ad982067",
   "20:15:49 READY db5cb405 Plastic Serving Bowl Set Bright Unbreakable (auto-approved)",
-  "20:15:52 POSTED facebook@Vinzap-Finds db5cb405: 1428352113685678_122129715615501659"
+  "20:15:52 POSTED facebook@Vinzap-Finds db5cb405: 1428352113685678_122129715615501659",
+  "20:45:56 READY e14e5053 Glass Oil Dispenser Bottle Auto Flip Cap | Kitchen Organization (auto-approved)",
+  "20:46:00 POSTED facebook@Vinzap-Finds e14e5053: 2583647162116317",
+  "20:46:09 STORY POSTED facebook@Vinzap-Finds e14e5053"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798814749.3532948,
+  "facebook@Vinzap-Finds": 1798816556.6975605,
   "facebook@Vijayendra-Singh": 1798812959.4381945,
   "youtube": 1798809383.4710767
  },
- "n": 1558
+ "n": 1559
 }
