@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "c26424e6",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Electric Toothbrush",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 444,
-    "was": 899,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Electric Toothbrush | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Electric Toothbrush"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Electric Toothbrush | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798552891.7065258,
-     "id": "1044842258684484",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798552891.7065258,
-     "id": "1637848101430279",
-     "dry": false
-    }
-   },
-   "created": 1798552873.140501,
-   "after": 0,
-   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
-   "file": "c26424e6.mp4",
-   "thumb": "c26424e6_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2452790945549007"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "2208302316482638"
-    }
-   }
-  },
-  {
    "id": "3be682d0",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/4079a6c1-6dee-4155-b49a-7e3c853594a7",
    "file": "7e1edd3a.jpg",
    "thumb": "7e1edd3a.jpg"
+  },
+  {
+   "id": "81db7f2f",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Rabbit Night Light Cute Bunny Bedside Lamp",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 150,
+    "was": 450,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen hacks",
+     "home essentials"
+    ],
+    "yt_title": "Rabbit Night Light Cute Bunny Bedside Lamp | Kitchen Hacks"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Rabbit Night Light Cute Bunny Bedside Lamp"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRabbit Night Light Cute Bunny Bedside Lamp\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenhacks #homeessentials",
+   "title": "Rabbit Night Light Cute Bunny Bedside Lamp | Kitchen Hacks",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798884074.6122978,
+     "id": "1258485713416339",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798884074.6122978,
+     "id": "dN0xIg7dmZI",
+     "dry": false
+    }
+   },
+   "created": 1798884055.5142558,
+   "after": 0,
+   "handle": "0ff11746-3b24-491c-a915-34a7dead265e",
+   "product_url": "https://www.vinzapstore.in/product/0ff11746-3b24-491c-a915-34a7dead265e",
+   "file": "81db7f2f.mp4",
+   "thumb": "81db7f2f_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1173687905296772"
+    }
+   }
   }
  ],
- "last_post": 1798882240.0367594,
+ "last_post": 1798884074.6122978,
  "log": [
-  "17:31:15 READY 56d07ea6 Rain Shoe Cover 22 Cm Small | Kitchen Gadgets (auto-approved)",
-  "17:31:19 POSTED facebook@Vinzap-Finds 56d07ea6: 1154444930762160",
-  "17:31:27 STORY POSTED facebook@Vinzap-Finds 56d07ea6",
-  "18:00:42 READY 36f6e2ab Handle Claw Hammer Precise Tool (auto-approved)",
   "18:00:47 POSTED facebook@Vinzap-Finds 36f6e2ab: 1428352113685678_122129268171501659",
   "18:00:50 POSTED facebook@Vijayendra-Singh 36f6e2ab: 1317760538089559_122146500651480728",
   "18:31:13 READY 2e68bd5b Chopsticks With Chinese Print Design | Home Decor Ideas (auto-approved)",
@@ -4646,13 +4638,17 @@
   "14:31:21 STORY POSTED facebook@Vinzap-Finds e8fe29b3",
   "15:00:40 READY 7e1edd3a Small Card Holder Wallet Slim Travel (auto-approved)",
   "15:00:42 POSTED facebook@Vinzap-Finds 7e1edd3a: 1428352113685678_122129864565501659",
-  "15:00:45 POSTED facebook@Vijayendra-Singh 7e1edd3a: 1317760538089559_122147521653480728"
+  "15:00:45 POSTED facebook@Vijayendra-Singh 7e1edd3a: 1317760538089559_122147521653480728",
+  "15:31:14 READY 81db7f2f Rabbit Night Light Cute Bunny Bedside Lamp | Kitchen Hacks (auto-approved)",
+  "15:31:20 POSTED facebook@Vinzap-Finds 81db7f2f: 1258485713416339",
+  "15:31:24 POSTED youtube 81db7f2f: dN0xIg7dmZI",
+  "15:31:32 STORY POSTED facebook@Vinzap-Finds 81db7f2f"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798882240.0367594,
+  "facebook@Vinzap-Finds": 1798884074.6122978,
   "facebook@Vijayendra-Singh": 1798882240.0367594,
-  "youtube": 1798872867.8973083
+  "youtube": 1798884074.6122978
  },
- "n": 1570
+ "n": 1571
 }
