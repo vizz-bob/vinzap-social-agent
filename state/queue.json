@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "e45a73b4",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Self Adhesive Hooks For Cable Management",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 154,
-    "was": 462,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen organization",
-     "cooking"
-    ],
-    "yt_title": "Self Adhesive Hooks For Cable Management | Kitchen Organization"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Self Adhesive Hooks For Cable Management"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSelf Adhesive Hooks For Cable Management\n✔ Cash on Delivery available\n\nOnly ₹154 (was ₹462). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization #cooking",
-   "title": "Self Adhesive Hooks For Cable Management",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798623041.000516,
-     "id": "1428352113685678_122129239293501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798623041.000516,
-     "id": "1317760538089559_122146379385480728",
-     "dry": false
-    }
-   },
-   "created": 1798623038.972931,
-   "after": 0,
-   "handle": "f8dc655a-8785-4076-b24e-a97272025128",
-   "product_url": "https://www.vinzapstore.in/product/f8dc655a-8785-4076-b24e-a97272025128",
-   "file": "e45a73b4.jpg",
-   "thumb": "e45a73b4.jpg"
-  },
-  {
    "id": "cf61c212",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4385,58 @@
      "id": "1804503320639759"
     }
    }
+  },
+  {
+   "id": "3f2160fb",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Travel Air Bed Mattress For Car Back Seat",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 2508,
+    "was": 7524,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Travel Air Bed Mattress For Car Back Seat | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Travel Air Bed Mattress For Car Back Seat"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTravel Air Bed Mattress For Car Back Seat\n✔ Cash on Delivery available\n\nOnly ₹2508 (was ₹7524). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Travel Air Bed Mattress For Car Back Seat",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798907468.0033073,
+     "id": "1428352113685678_122129927685501659",
+     "dry": false
+    }
+   },
+   "created": 1798907465.755147,
+   "after": 0,
+   "handle": "c7d1f309-c993-43a1-b328-9aef99b61ae5",
+   "product_url": "https://www.vinzapstore.in/product/c7d1f309-c993-43a1-b328-9aef99b61ae5",
+   "file": "3f2160fb.jpg",
+   "thumb": "3f2160fb.jpg"
   }
  ],
- "last_post": 1798905653.2423532,
+ "last_post": 1798907468.0033073,
  "log": [
-  "12:31:29 STORY POSTED facebook@Vinzap-Finds 19113bef",
-  "13:00:42 READY 17d3d6aa Mix Design Hard Shell Charging Cable (auto-approved)",
   "13:00:46 POSTED facebook@Vinzap-Finds 17d3d6aa: 1428352113685678_122129421513501659",
   "13:31:12 READY ee8010d1 Powered Outdoor Hanging Lantern For Garden | Home Decor Ideas (auto-approved)",
   "13:31:17 POSTED facebook@Vinzap-Finds ee8010d1: 1832617944680604",
@@ -4642,13 +4634,15 @@
   "21:30:53 READY 2c7baa54 2 In 1 Ceiling Fan With Light For Bedroom | Trending Shorts (auto-approved)",
   "21:30:56 POSTED facebook@Vinzap-Finds 2c7baa54: 30300568819537929",
   "21:31:01 POSTED youtube 2c7baa54: YJi8H_qaSHY",
-  "21:31:09 STORY POSTED facebook@Vinzap-Finds 2c7baa54"
+  "21:31:09 STORY POSTED facebook@Vinzap-Finds 2c7baa54",
+  "22:01:07 READY 3f2160fb Travel Air Bed Mattress For Car Back Seat (auto-approved)",
+  "22:01:12 POSTED facebook@Vinzap-Finds 3f2160fb: 1428352113685678_122129927685501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798905653.2423532,
+  "facebook@Vinzap-Finds": 1798907468.0033073,
   "facebook@Vijayendra-Singh": 1798903845.126155,
   "youtube": 1798905653.2423532
  },
- "n": 1583
+ "n": 1584
 }
