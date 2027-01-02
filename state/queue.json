@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "fccd93c9",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Oven 600W Otg Oven Toaster Griller",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 3990,
-    "was": 11970,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Oven 600W Otg Oven Toaster Griller | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Oven 600W Otg Oven Toaster Griller"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nOven 600W Otg Oven Toaster Griller\n✔ Cash on Delivery available\n\nOnly ₹3990 (was ₹11970). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homeessentials",
-   "title": "Oven 600W Otg Oven Toaster Griller",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798561845.624379,
-     "id": "1428352113685678_122129079717501659",
-     "dry": false
-    }
-   },
-   "created": 1798561843.7276728,
-   "after": 0,
-   "handle": "0a59490a-bd6f-4796-94f7-5b59a46d8f58",
-   "product_url": "https://www.vinzapstore.in/product/0a59490a-bd6f-4796-94f7-5b59a46d8f58",
-   "file": "fccd93c9.jpg",
-   "thumb": "fccd93c9.jpg"
-  },
-  {
    "id": "f6a473e4",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1489972189956520"
     }
    }
+  },
+  {
+   "id": "65189556",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Round Egg Steamer Rack Trivet Stand For Pot",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 190,
+    "was": 570,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Round Egg Steamer Rack Trivet Stand For Pot | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Round Egg Steamer Rack Trivet Stand For Pot"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nRound Egg Steamer Rack Trivet Stand For Pot\n✔ Cash on Delivery available\n\nOnly ₹190 (was ₹570). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #trendingshorts #kitchenhacks",
+   "title": "Round Egg Steamer Rack Trivet Stand For Pot",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798893075.1867638,
+     "id": "1428352113685678_122129891757501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798893075.1867638,
+     "id": "1317760538089559_122147559579480728",
+     "dry": false
+    }
+   },
+   "created": 1798893072.3892505,
+   "after": 0,
+   "handle": "5f35ca20-c02f-4d42-8b13-a8f54524c915",
+   "product_url": "https://www.vinzapstore.in/product/5f35ca20-c02f-4d42-8b13-a8f54524c915",
+   "file": "65189556.jpg",
+   "thumb": "65189556.jpg"
   }
  ],
- "last_post": 1798891266.6276135,
+ "last_post": 1798893075.1867638,
  "log": [
-  "19:47:11 STORY POSTED facebook@Vijayendra-Singh 3f7297de",
-  "20:15:42 READY 63da449f Satin Sleeping Eye Mask For Night Rest (auto-approved)",
-  "20:15:45 POSTED facebook@Vinzap-Finds 63da449f: 1428352113685678_122129295651501659",
   "20:46:16 READY c19f0b5a Furniture Leveler Pads Instantly Stabilize | Home Decor (auto-approved)",
   "20:46:21 POSTED facebook@Vinzap-Finds c19f0b5a: 1199872019285322",
   "20:46:30 STORY POSTED facebook@Vinzap-Finds c19f0b5a",
@@ -4640,13 +4643,16 @@
   "17:00:42 POSTED facebook@Vinzap-Finds 5d8861e6: 1428352113685678_122129884389501659",
   "17:31:06 READY 4964f491 Large Size Shoe Cover Rain Protector | Home Decor (auto-approved)",
   "17:31:10 POSTED facebook@Vinzap-Finds 4964f491: 957987530641722",
-  "17:31:18 STORY POSTED facebook@Vinzap-Finds 4964f491"
+  "17:31:18 STORY POSTED facebook@Vinzap-Finds 4964f491",
+  "18:01:15 READY 65189556 Round Egg Steamer Rack Trivet Stand For Pot (auto-approved)",
+  "18:01:18 POSTED facebook@Vinzap-Finds 65189556: 1428352113685678_122129891757501659",
+  "18:01:20 POSTED facebook@Vijayendra-Singh 65189556: 1317760538089559_122147559579480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798891266.6276135,
-  "facebook@Vijayendra-Singh": 1798887670.484113,
-  "youtube": 1798884074.6122978
+  "facebook@Vinzap-Finds": 1798893075.1867638,
+  "facebook@Vijayendra-Singh": 1798893075.1867638,
+  "youtube": 1798883654.6122978
  },
- "n": 1575
+ "n": 1576
 }
