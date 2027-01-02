@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "812797af",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Microfiber Cleaning Cloth Highly Absorbent",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 70,
-    "was": 210,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Microfiber Cleaning Cloth Highly Absorbent"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMicrofiber Cleaning Cloth Highly Absorbent\n✔ Cash on Delivery available\n\nOnly ₹70 (was ₹210). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cleaninghacks #homecleaning #kitchengadgets #kitchenorganization",
-   "title": "Microfiber Cleaning Cloth Highly Absorbent | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798617659.1700847,
-     "id": "1689780212642600",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798617659.1700847,
-     "id": "2396863051151955",
-     "dry": false
-    }
-   },
-   "created": 1798617640.2809546,
-   "after": 0,
-   "handle": "89f09f27-c368-49be-aed2-4efd735f67d5",
-   "product_url": "https://www.vinzapstore.in/product/89f09f27-c368-49be-aed2-4efd735f67d5",
-   "file": "812797af.mp4",
-   "thumb": "812797af_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1042873985567831"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1105243885866257"
-    }
-   }
-  },
-  {
    "id": "d625cccc",
    "status": "scheduled",
    "kind": "image",
@@ -4437,13 +4372,65 @@
    "product_url": "https://www.vinzapstore.in/product/af0e4feb-dbf1-4f9d-92ad-a87f9977b63a",
    "file": "ee334522.jpg",
    "thumb": "ee334522.jpg"
+  },
+  {
+   "id": "f0ee61b9",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "3 Prong Garden Hand Cultivator Fork Tool",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 372,
+    "was": 1116,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home essentials",
+     "kitchen gadgets"
+    ],
+    "yt_title": "3 Prong Garden Hand Cultivator Fork Tool | Home Essentials"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "3 Prong Garden Hand Cultivator Fork Tool"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n3 Prong Garden Hand Cultivator Fork Tool\n✔ Cash on Delivery available\n\nOnly ₹372 (was ₹1116). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
+   "title": "3 Prong Garden Hand Cultivator Fork Tool | Home Essentials",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798902077.1994617,
+     "id": "1502525064633395",
+     "dry": false
+    }
+   },
+   "created": 1798902057.4359028,
+   "after": 0,
+   "handle": "1ddd819c-6299-4fc3-a54c-0db4abdb228a",
+   "product_url": "https://www.vinzapstore.in/product/1ddd819c-6299-4fc3-a54c-0db4abdb228a",
+   "file": "f0ee61b9.mp4",
+   "thumb": "f0ee61b9_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "4766314380269114"
+    }
+   }
   }
  ],
- "last_post": 1798900243.7145922,
+ "last_post": 1798902077.1994617,
  "log": [
-  "22:46:05 POSTED facebook@Vinzap-Finds 4e3fe6bb: 1204746802299260",
-  "22:46:09 POSTED facebook@Vijayendra-Singh 4e3fe6bb: 1208644534953291",
-  "22:46:17 STORY POSTED facebook@Vinzap-Finds 4e3fe6bb",
   "22:46:23 STORY POSTED facebook@Vijayendra-Singh 4e3fe6bb",
   "12:00:40 READY 5498ee14 Self Adhesive Broom Mop Holder No Drill (auto-approved)",
   "12:00:44 POSTED facebook@Vinzap-Finds 5498ee14: 1428352113685678_122129414865501659",
@@ -4640,13 +4627,16 @@
   "19:31:07 STORY POSTED facebook@Vinzap-Finds 8f4e94b5",
   "19:31:14 STORY POSTED facebook@Vijayendra-Singh 8f4e94b5",
   "20:00:43 READY ee334522 Travel Refillable Empty Cosmetic Bottle Set (auto-approved)",
-  "20:00:47 POSTED facebook@Vinzap-Finds ee334522: 1428352113685678_122129910105501659"
+  "20:00:47 POSTED facebook@Vinzap-Finds ee334522: 1428352113685678_122129910105501659",
+  "20:31:17 READY f0ee61b9 3 Prong Garden Hand Cultivator Fork Tool | Home Essentials (auto-approved)",
+  "20:31:22 POSTED facebook@Vinzap-Finds f0ee61b9: 1502525064633395",
+  "20:31:34 STORY POSTED facebook@Vinzap-Finds f0ee61b9"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798900243.7145922,
+  "facebook@Vinzap-Finds": 1798902077.1994617,
   "facebook@Vijayendra-Singh": 1798898452.6346195,
   "youtube": 1798894956.4950967
  },
- "n": 1580
+ "n": 1581
 }
