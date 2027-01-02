@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "b29cf1ca",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Handheld Knife Sharpener With Grip Handle",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 150,
-    "was": 450,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Handheld Knife Sharpener With Grip Handle | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Handheld Knife Sharpener With Grip Handle"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nHandheld Knife Sharpener With Grip Handle\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenhacks #homeessentials",
-   "title": "Handheld Knife Sharpener With Grip Handle | Kitchen Hacks",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798545685.1695232,
-     "id": "1192750576452939",
-     "dry": false
-    }
-   },
-   "created": 1798545667.5835156,
-   "after": 0,
-   "handle": "87c47eb8-5243-4327-bc77-b9f9e874b248",
-   "product_url": "https://www.vinzapstore.in/product/87c47eb8-5243-4327-bc77-b9f9e874b248",
-   "file": "b29cf1ca.mp4",
-   "thumb": "b29cf1ca_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1852109336112795"
-    }
-   }
-  },
-  {
    "id": "c6029b5a",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/04f75cbe-2dd6-4b02-9b49-731e90751c65",
    "file": "ce63f764.jpg",
    "thumb": "ce63f764.jpg"
+  },
+  {
+   "id": "1a7f1c5a",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Flipkart Courier Bags 6 X 8 Inch Tamper",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 290,
+    "was": 870,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Flipkart Courier Bags 6 X 8 Inch Tamper | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Flipkart Courier Bags 6 X 8 Inch Tamper"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nFlipkart Courier Bags 6 X 8 Inch Tamper\n✔ Cash on Delivery available\n\nOnly ₹290 (was ₹870). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Flipkart Courier Bags 6 X 8 Inch Tamper | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798876863.8893096,
+     "id": "1502945021969285",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798876863.8893096,
+     "id": "1846390883234618",
+     "dry": false
+    }
+   },
+   "created": 1798876838.633063,
+   "after": 0,
+   "handle": "f7b13aaf-081e-4630-b44b-f5f9c08e9730",
+   "product_url": "https://www.vinzapstore.in/product/f7b13aaf-081e-4630-b44b-f5f9c08e9730",
+   "file": "1a7f1c5a.mp4",
+   "thumb": "1a7f1c5a_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1201446579299316"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1171690735754756"
+    }
+   }
   }
  ],
- "last_post": 1798875040.728791,
+ "last_post": 1798876863.8893096,
  "log": [
-  "15:31:01 READY cf61c212 Acrylic 3 Tier Snack And Dessert Serving | Home Decor (auto-approved)",
-  "15:31:04 POSTED facebook@Vinzap-Finds cf61c212: 30494658806886783",
-  "15:31:09 POSTED youtube cf61c212: cl8fMpZiVpw",
-  "15:31:16 STORY POSTED facebook@Vinzap-Finds cf61c212",
-  "16:00:41 READY 360fa388 Fruit Print Hanging Hand Towel Set (auto-approved)",
   "16:00:46 POSTED facebook@Vinzap-Finds 360fa388: 1428352113685678_122129247759501659",
   "16:31:32 READY 23b6fc2f Kids Learning Sound Book Interactive | Home Essentials (auto-approved)",
   "16:31:40 POSTED facebook@Vinzap-Finds 23b6fc2f: 1904852774027353",
@@ -4642,13 +4647,18 @@
   "12:31:36 POSTED youtube 1da0b5dd: oIvWUpgFucw",
   "12:31:45 STORY POSTED facebook@Vinzap-Finds 1da0b5dd",
   "13:00:40 READY ce63f764 Large Carry Hand Bag Spacious Design (auto-approved)",
-  "13:00:44 POSTED facebook@Vinzap-Finds ce63f764: 1428352113685678_122129845101501659"
+  "13:00:44 POSTED facebook@Vinzap-Finds ce63f764: 1428352113685678_122129845101501659",
+  "13:31:03 READY 1a7f1c5a Flipkart Courier Bags 6 X 8 Inch Tamper | Trending Shorts (auto-approved)",
+  "13:31:07 POSTED facebook@Vinzap-Finds 1a7f1c5a: 1502945021969285",
+  "13:31:11 POSTED facebook@Vijayendra-Singh 1a7f1c5a: 1846390883234618",
+  "13:31:19 STORY POSTED facebook@Vinzap-Finds 1a7f1c5a",
+  "13:31:29 STORY POSTED facebook@Vijayendra-Singh 1a7f1c5a"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798875040.728791,
-  "facebook@Vijayendra-Singh": 1798871446.9052997,
+  "facebook@Vinzap-Finds": 1798876863.8893096,
+  "facebook@Vijayendra-Singh": 1798876863.8893096,
   "youtube": 1798873287.8973083
  },
- "n": 1566
+ "n": 1567
 }
