@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "6343bec3",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Ball Design Car Push Start Button Cover",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 333,
-    "was": 999,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home essentials",
-     "kitchen gadgets"
-    ],
-    "yt_title": "Ball Design Car Push Start Button Cover | Home Essentials"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Ball Design Car Push Start Button Cover"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nBall Design Car Push Start Button Cover\n✔ Cash on Delivery available\n\nOnly ₹333 (was ₹999). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #homeessentials #kitchengadgets",
-   "title": "Ball Design Car Push Start Button Cover | Home Essentials",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798556479.2153122,
-     "id": "1347570007511003",
-     "dry": false
-    }
-   },
-   "created": 1798556457.4511492,
-   "after": 0,
-   "handle": "76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "product_url": "https://www.vinzapstore.in/product/76242cac-ca6f-4e45-97dd-20e54cf4d77f",
-   "file": "6343bec3.mp4",
-   "thumb": "6343bec3_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "2431181314088070"
-    }
-   }
-  },
-  {
    "id": "06cc125f",
    "status": "posted",
    "kind": "image",
@@ -4439,15 +4384,75 @@
    "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
    "file": "61f038af.jpg",
    "thumb": "61f038af.jpg"
+  },
+  {
+   "id": "2e008114",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Tadka Pan Ideal For Indian Cooking Tempering",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 160,
+    "was": 480,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen organization",
+     "cooking"
+    ],
+    "yt_title": "Tadka Pan Ideal For Indian Cooking Tempering | Kitchen Organization"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Tadka Pan Ideal For Indian Cooking Tempering"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nTadka Pan Ideal For Indian Cooking Tempering\n✔ Cash on Delivery available\n\nOnly ₹160 (was ₹480). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchenorganization #cooking",
+   "title": "Tadka Pan Ideal For Indian Cooking Tempering | Kitchen Organization",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798887670.484113,
+     "id": "2464045264338300",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798887670.484113,
+     "id": "1238444431944091",
+     "dry": false
+    }
+   },
+   "created": 1798887647.5278444,
+   "after": 0,
+   "handle": "4ebe087b-d264-4f80-995f-5a541de18b1c",
+   "product_url": "https://www.vinzapstore.in/product/4ebe087b-d264-4f80-995f-5a541de18b1c",
+   "file": "2e008114.mp4",
+   "thumb": "2e008114_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1641123721386697"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "1175685431881652"
+    }
+   }
   }
  ],
- "last_post": 1798885867.276098,
+ "last_post": 1798887670.484113,
  "log": [
-  "18:31:13 READY 2e68bd5b Chopsticks With Chinese Print Design | Home Decor Ideas (auto-approved)",
-  "18:31:17 POSTED facebook@Vinzap-Finds 2e68bd5b: 1765923545049239",
-  "18:31:24 POSTED youtube 2e68bd5b: iCogA_NCnyI",
-  "18:31:31 STORY POSTED facebook@Vinzap-Finds 2e68bd5b",
-  "19:00:45 READY c69cde7b Firefly Garden Stake Lights For Outdoor (auto-approved)",
   "19:00:49 POSTED facebook@Vinzap-Finds c69cde7b: 1428352113685678_122129280417501659",
   "19:46:48 READY 3f7297de Flameless Decorative Candle Set Realistic | Kitchen Hacks (auto-approved)",
   "19:46:51 POSTED facebook@Vinzap-Finds 3f7297de: 1881440483197817",
@@ -4642,13 +4647,18 @@
   "15:31:24 POSTED youtube 81db7f2f: dN0xIg7dmZI",
   "15:31:32 STORY POSTED facebook@Vinzap-Finds 81db7f2f",
   "16:01:07 READY 61f038af Electric Toothbrush (auto-approved)",
-  "16:01:11 POSTED facebook@Vinzap-Finds 61f038af: 1428352113685678_122129874753501659"
+  "16:01:11 POSTED facebook@Vinzap-Finds 61f038af: 1428352113685678_122129874753501659",
+  "16:31:10 READY 2e008114 Tadka Pan Ideal For Indian Cooking Tempering | Kitchen Organization (auto-approved)",
+  "16:31:15 POSTED facebook@Vinzap-Finds 2e008114: 2464045264338300",
+  "16:31:19 POSTED facebook@Vijayendra-Singh 2e008114: 1238444431944091",
+  "16:31:26 STORY POSTED facebook@Vinzap-Finds 2e008114",
+  "16:31:33 STORY POSTED facebook@Vijayendra-Singh 2e008114"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798885867.276098,
-  "facebook@Vijayendra-Singh": 1798882240.0367594,
+  "facebook@Vinzap-Finds": 1798887670.484113,
+  "facebook@Vijayendra-Singh": 1798887670.484113,
   "youtube": 1798884074.6122978
  },
- "n": 1572
+ "n": 1573
 }
