@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "id": "c6029b5a",
-   "status": "posted",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Sports Training Boxing Gloves With Padded",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 336,
-    "was": 1008,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "cooking",
-     "home decor"
-    ],
-    "yt_title": "Sports Training Boxing Gloves With Padded | Cooking"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Sports Training Boxing Gloves With Padded"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nSports Training Boxing Gloves With Padded\n✔ Cash on Delivery available\n\nOnly ₹336 (was ₹1008). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #cooking #homedecor",
-   "title": "Sports Training Boxing Gloves With Padded",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798547450.5635252,
-     "id": "1428352113685678_122129046483501659",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798547450.5635252,
-     "id": "1317760538089559_122146142385480728",
-     "dry": false
-    }
-   },
-   "created": 1798547448.3232203,
-   "after": 0,
-   "handle": "e4e4f825-e81c-487a-8f1f-8770b9239a3a",
-   "product_url": "https://www.vinzapstore.in/product/e4e4f825-e81c-487a-8f1f-8770b9239a3a",
-   "file": "c6029b5a.jpg",
-   "thumb": "c6029b5a.jpg"
-  },
-  {
    "id": "0c0c8d0d",
    "status": "scheduled",
    "kind": "reel",
@@ -4449,12 +4395,58 @@
      "id": "1171690735754756"
     }
    }
+  },
+  {
+   "id": "f05d0cf4",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Plastic Kitchen Clamp 2 In 1 Measuring",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 80,
+    "was": 240,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Plastic Kitchen Clamp 2 In 1 Measuring | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Plastic Kitchen Clamp 2 In 1 Measuring"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPlastic Kitchen Clamp 2 In 1 Measuring\n✔ Cash on Delivery available\n\nOnly ₹80 (was ₹240). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Plastic Kitchen Clamp 2 In 1 Measuring",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798878642.5557997,
+     "id": "1428352113685678_122129854041501659",
+     "dry": false
+    }
+   },
+   "created": 1798878640.1435945,
+   "after": 0,
+   "handle": "e5390057-1e69-4931-9114-b65843ca5b97",
+   "product_url": "https://www.vinzapstore.in/product/e5390057-1e69-4931-9114-b65843ca5b97",
+   "file": "f05d0cf4.jpg",
+   "thumb": "f05d0cf4.jpg"
   }
  ],
- "last_post": 1798876863.8893096,
+ "last_post": 1798878642.5557997,
  "log": [
-  "16:00:46 POSTED facebook@Vinzap-Finds 360fa388: 1428352113685678_122129247759501659",
-  "16:31:32 READY 23b6fc2f Kids Learning Sound Book Interactive | Home Essentials (auto-approved)",
   "16:31:40 POSTED facebook@Vinzap-Finds 23b6fc2f: 1904852774027353",
   "16:31:45 POSTED facebook@Vijayendra-Singh 23b6fc2f: 29549533808051246",
   "16:31:54 STORY POSTED facebook@Vinzap-Finds 23b6fc2f",
@@ -4652,13 +4644,15 @@
   "13:31:07 POSTED facebook@Vinzap-Finds 1a7f1c5a: 1502945021969285",
   "13:31:11 POSTED facebook@Vijayendra-Singh 1a7f1c5a: 1846390883234618",
   "13:31:19 STORY POSTED facebook@Vinzap-Finds 1a7f1c5a",
-  "13:31:29 STORY POSTED facebook@Vijayendra-Singh 1a7f1c5a"
+  "13:31:29 STORY POSTED facebook@Vijayendra-Singh 1a7f1c5a",
+  "14:00:42 READY f05d0cf4 Plastic Kitchen Clamp 2 In 1 Measuring (auto-approved)",
+  "14:00:46 POSTED facebook@Vinzap-Finds f05d0cf4: 1428352113685678_122129854041501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798876863.8893096,
+  "facebook@Vinzap-Finds": 1798878642.5557997,
   "facebook@Vijayendra-Singh": 1798876863.8893096,
   "youtube": 1798873287.8973083
  },
- "n": 1567
+ "n": 1568
 }
