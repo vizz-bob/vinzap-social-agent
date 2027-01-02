@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "3be682d0",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Pill Organizer Box 6 Compartment Daily",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 80,
-    "was": 240,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen hacks",
-     "home essentials"
-    ],
-    "yt_title": "Pill Organizer Box 6 Compartment Daily | Kitchen Hacks"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Pill Organizer Box 6 Compartment Daily"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nPill Organizer Box 6 Compartment Daily\n✔ Cash on Delivery available\n\nOnly ₹80 (was ₹240). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #storageideas #organizer #kitchenhacks #homeessentials",
-   "title": "Pill Organizer Box 6 Compartment Daily",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798554641.025316,
-     "id": "1428352113685678_122129064573501659",
-     "dry": false
-    }
-   },
-   "created": 1798554638.2768965,
-   "after": 0,
-   "handle": "b4a6a17c-92d8-421e-989c-e131e58aee84",
-   "product_url": "https://www.vinzapstore.in/product/b4a6a17c-92d8-421e-989c-e131e58aee84",
-   "file": "3be682d0.jpg",
-   "thumb": "3be682d0.jpg"
-  },
-  {
    "id": "6343bec3",
    "status": "scheduled",
    "kind": "reel",
@@ -4439,12 +4391,58 @@
      "id": "1173687905296772"
     }
    }
+  },
+  {
+   "id": "61f038af",
+   "status": "scheduled",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Electric Toothbrush",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 444,
+    "was": 899,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Electric Toothbrush | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Electric Toothbrush"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nElectric Toothbrush\n✔ Cash on Delivery available\n\nOnly ₹444 (was ₹899). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
+   "title": "Electric Toothbrush",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798885867.276098,
+     "id": "1428352113685678_122129874753501659",
+     "dry": false
+    }
+   },
+   "created": 1798885864.3796766,
+   "after": 0,
+   "handle": "f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "product_url": "https://www.vinzapstore.in/product/f10c4186-366e-4a11-8f11-4c6f7fea8899",
+   "file": "61f038af.jpg",
+   "thumb": "61f038af.jpg"
   }
  ],
- "last_post": 1798884074.6122978,
+ "last_post": 1798885867.276098,
  "log": [
-  "18:00:47 POSTED facebook@Vinzap-Finds 36f6e2ab: 1428352113685678_122129268171501659",
-  "18:00:50 POSTED facebook@Vijayendra-Singh 36f6e2ab: 1317760538089559_122146500651480728",
   "18:31:13 READY 2e68bd5b Chopsticks With Chinese Print Design | Home Decor Ideas (auto-approved)",
   "18:31:17 POSTED facebook@Vinzap-Finds 2e68bd5b: 1765923545049239",
   "18:31:24 POSTED youtube 2e68bd5b: iCogA_NCnyI",
@@ -4642,13 +4640,15 @@
   "15:31:14 READY 81db7f2f Rabbit Night Light Cute Bunny Bedside Lamp | Kitchen Hacks (auto-approved)",
   "15:31:20 POSTED facebook@Vinzap-Finds 81db7f2f: 1258485713416339",
   "15:31:24 POSTED youtube 81db7f2f: dN0xIg7dmZI",
-  "15:31:32 STORY POSTED facebook@Vinzap-Finds 81db7f2f"
+  "15:31:32 STORY POSTED facebook@Vinzap-Finds 81db7f2f",
+  "16:01:07 READY 61f038af Electric Toothbrush (auto-approved)",
+  "16:01:11 POSTED facebook@Vinzap-Finds 61f038af: 1428352113685678_122129874753501659"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798884074.6122978,
+  "facebook@Vinzap-Finds": 1798885867.276098,
   "facebook@Vijayendra-Singh": 1798882240.0367594,
   "youtube": 1798884074.6122978
  },
- "n": 1571
+ "n": 1572
 }
