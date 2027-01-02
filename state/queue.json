@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "fef99447",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Apple Cutter Effortless Fruit Slicing Coring",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 74,
-    "was": 222,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor ideas",
-     "trending shorts"
-    ],
-    "yt_title": "Apple Cutter Effortless Fruit Slicing Coring | Home Decor Ideas"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Apple Cutter Effortless Fruit Slicing Coring"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nApple Cutter Effortless Fruit Slicing Coring\n✔ Cash on Delivery available\n\nOnly ₹74 (was ₹222). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecorideas #trendingshorts",
-   "title": "Apple Cutter Effortless Fruit Slicing Coring | Home Decor Ideas",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798542097.6267297,
-     "id": "1907870950248523",
-     "dry": false
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "ts": 1798542097.6267297,
-     "id": "1137668022560948",
-     "dry": false
-    }
-   },
-   "created": 1798542077.8947434,
-   "after": 0,
-   "handle": "4cf45696-7926-4064-bc67-396d928a6c28",
-   "product_url": "https://www.vinzapstore.in/product/4cf45696-7926-4064-bc67-396d928a6c28",
-   "file": "fef99447.mp4",
-   "thumb": "fef99447_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "4646188678952879"
-    },
-    "facebook@Vijayendra-Singh": {
-     "ok": true,
-     "id": "1092235840552959"
-    }
-   }
-  },
-  {
    "id": "7039eed6",
    "status": "scheduled",
    "kind": "image",
@@ -4443,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/137257cc-a9fb-4f30-b247-e4bc5dac1038",
    "file": "17a1255c.jpg",
    "thumb": "17a1255c.jpg"
+  },
+  {
+   "id": "1da0b5dd",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Kitchen Funnel Mess Free Pouring For Oil",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 134,
+    "was": 402,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "kitchen gadgets",
+     "kitchen organization"
+    ],
+    "yt_title": "Kitchen Funnel Mess Free Pouring For Oil | Kitchen Gadgets"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Kitchen Funnel Mess Free Pouring For Oil"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nKitchen Funnel Mess Free Pouring For Oil\n✔ Cash on Delivery available\n\nOnly ₹134 (was ₹402). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
+   "title": "Kitchen Funnel Mess Free Pouring For Oil | Kitchen Gadgets",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798873287.8973083,
+     "id": "1694611684864903",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798873287.8973083,
+     "id": "oIvWUpgFucw",
+     "dry": false
+    }
+   },
+   "created": 1798873269.978564,
+   "after": 0,
+   "handle": "a57da134-79cb-4a66-b433-97b03c9f481a",
+   "product_url": "https://www.vinzapstore.in/product/a57da134-79cb-4a66-b433-97b03c9f481a",
+   "file": "1da0b5dd.mp4",
+   "thumb": "1da0b5dd_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1842016867023586"
+    }
+   }
   }
  ],
- "last_post": 1798871446.9052997,
+ "last_post": 1798873287.8973083,
  "log": [
-  "14:31:02 READY 98ab508c Clothes Storage Organizer Space Saving | Kitchen Gadgets (auto-approved)",
-  "14:31:06 POSTED facebook@Vinzap-Finds 98ab508c: 1147670448268010",
-  "14:31:15 STORY POSTED facebook@Vinzap-Finds 98ab508c",
-  "15:00:40 READY e45a73b4 Self Adhesive Hooks For Cable Management (auto-approved)",
   "15:00:44 POSTED facebook@Vinzap-Finds e45a73b4: 1428352113685678_122129239293501659",
   "15:00:47 POSTED facebook@Vijayendra-Singh e45a73b4: 1317760538089559_122146379385480728",
   "15:31:01 READY cf61c212 Acrylic 3 Tier Snack And Dessert Serving | Home Decor (auto-approved)",
@@ -4646,13 +4638,17 @@
   "22:46:13 STORY POSTED facebook@Vijayendra-Singh 4f552c23",
   "12:00:46 READY 17a1255c Printed Knot Hairband Comfortable For Women (auto-approved)",
   "12:00:50 POSTED facebook@Vinzap-Finds 17a1255c: 1428352113685678_122129836329501659",
-  "12:00:55 POSTED facebook@Vijayendra-Singh 17a1255c: 1317760538089559_122147496723480728"
+  "12:00:55 POSTED facebook@Vijayendra-Singh 17a1255c: 1317760538089559_122147496723480728",
+  "12:31:27 READY 1da0b5dd Kitchen Funnel Mess Free Pouring For Oil | Kitchen Gadgets (auto-approved)",
+  "12:31:32 POSTED facebook@Vinzap-Finds 1da0b5dd: 1694611684864903",
+  "12:31:36 POSTED youtube 1da0b5dd: oIvWUpgFucw",
+  "12:31:45 STORY POSTED facebook@Vinzap-Finds 1da0b5dd"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798871446.9052997,
+  "facebook@Vinzap-Finds": 1798873287.8973083,
   "facebook@Vijayendra-Singh": 1798871446.9052997,
-  "youtube": 1798819756.5626075
+  "youtube": 1798873287.8973083
  },
- "n": 1564
+ "n": 1565
 }
