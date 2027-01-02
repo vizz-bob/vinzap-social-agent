@@ -1,54 +1,6 @@
 {
  "items": [
   {
-   "id": "570423bc",
-   "status": "scheduled",
-   "kind": "image",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Metal Mandala Tin Box Decorative Round",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 92,
-    "was": 276,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Metal Mandala Tin Box Decorative Round | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Metal Mandala Tin Box Decorative Round"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nMetal Mandala Tin Box Decorative Round\n✔ Cash on Delivery available\n\nOnly ₹92 (was ₹276). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #kitchenorganization",
-   "title": "Metal Mandala Tin Box Decorative Round",
-   "platforms": [
-    "instagram",
-    "facebook"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798540249.6298864,
-     "id": "1428352113685678_122129033415501659",
-     "dry": false
-    }
-   },
-   "created": 1798540247.026066,
-   "after": 0,
-   "handle": "38b0f684-83bb-48c5-8d36-d1098aed004b",
-   "product_url": "https://www.vinzapstore.in/product/38b0f684-83bb-48c5-8d36-d1098aed004b",
-   "file": "570423bc.jpg",
-   "thumb": "570423bc.jpg"
-  },
-  {
    "id": "fef99447",
    "status": "scheduled",
    "kind": "reel",
@@ -4437,13 +4389,64 @@
      "id": "1144598805274459"
     }
    }
+  },
+  {
+   "id": "17a1255c",
+   "status": "posted",
+   "kind": "image",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Printed Knot Hairband Comfortable For Women",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 40,
+    "was": 120,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "Printed Knot Hairband Comfortable For Women | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Printed Knot Hairband Comfortable For Women"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nPrinted Knot Hairband Comfortable For Women\n✔ Cash on Delivery available\n\nOnly ₹40 (was ₹120). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "Printed Knot Hairband Comfortable For Women",
+   "platforms": [
+    "instagram",
+    "facebook"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798871446.9052997,
+     "id": "1428352113685678_122129836329501659",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798871446.9052997,
+     "id": "1317760538089559_122147496723480728",
+     "dry": false
+    }
+   },
+   "created": 1798871444.4469335,
+   "after": 0,
+   "handle": "137257cc-a9fb-4f30-b247-e4bc5dac1038",
+   "product_url": "https://www.vinzapstore.in/product/137257cc-a9fb-4f30-b247-e4bc5dac1038",
+   "file": "17a1255c.jpg",
+   "thumb": "17a1255c.jpg"
   }
  ],
- "last_post": 1798823750.6313372,
+ "last_post": 1798871446.9052997,
  "log": [
-  "13:31:22 STORY POSTED facebook@Vijayendra-Singh 812797af",
-  "14:00:39 READY d625cccc Toilet Shaped Ashtray Quirky And Fun (auto-approved)",
-  "14:00:43 POSTED facebook@Vinzap-Finds d625cccc: 1428352113685678_122129231787501659",
   "14:31:02 READY 98ab508c Clothes Storage Organizer Space Saving | Kitchen Gadgets (auto-approved)",
   "14:31:06 POSTED facebook@Vinzap-Finds 98ab508c: 1147670448268010",
   "14:31:15 STORY POSTED facebook@Vinzap-Finds 98ab508c",
@@ -4640,13 +4643,16 @@
   "22:45:53 POSTED facebook@Vinzap-Finds 4f552c23: 1490370662665078",
   "22:45:57 POSTED facebook@Vijayendra-Singh 4f552c23: 1778579380645794",
   "22:46:05 STORY POSTED facebook@Vinzap-Finds 4f552c23",
-  "22:46:13 STORY POSTED facebook@Vijayendra-Singh 4f552c23"
+  "22:46:13 STORY POSTED facebook@Vijayendra-Singh 4f552c23",
+  "12:00:46 READY 17a1255c Printed Knot Hairband Comfortable For Women (auto-approved)",
+  "12:00:50 POSTED facebook@Vinzap-Finds 17a1255c: 1428352113685678_122129836329501659",
+  "12:00:55 POSTED facebook@Vijayendra-Singh 17a1255c: 1317760538089559_122147496723480728"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798823750.6313372,
-  "facebook@Vijayendra-Singh": 1798823750.6313372,
-  "youtube": 1798820176.5626075
+  "facebook@Vinzap-Finds": 1798871446.9052997,
+  "facebook@Vijayendra-Singh": 1798871446.9052997,
+  "youtube": 1798819756.5626075
  },
- "n": 1563
+ "n": 1564
 }
