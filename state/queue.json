@@ -1,67 +1,6 @@
 {
  "items": [
   {
-   "id": "cf61c212",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Acrylic 3 Tier Snack And Dessert Serving",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 690,
-    "was": 2070,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "home decor",
-     "home decor ideas"
-    ],
-    "yt_title": "Acrylic 3 Tier Snack And Dessert Serving | Home Decor"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Acrylic 3 Tier Snack And Dessert Serving"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nAcrylic 3 Tier Snack And Dessert Serving\n✔ Cash on Delivery available\n\nOnly ₹690 (was ₹2070). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #homedecor #homedecorideas",
-   "title": "Acrylic 3 Tier Snack And Dessert Serving | Home Decor",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798624861.2078955,
-     "id": "30494658806886783",
-     "dry": false
-    },
-    "youtube": {
-     "ok": true,
-     "ts": 1798624861.2078955,
-     "id": "cl8fMpZiVpw",
-     "dry": false
-    }
-   },
-   "created": 1798624843.891703,
-   "after": 0,
-   "handle": "50f7e3bc-b9be-49d1-9780-c84cbb3c3065",
-   "product_url": "https://www.vinzapstore.in/product/50f7e3bc-b9be-49d1-9780-c84cbb3c3065",
-   "file": "cf61c212.mp4",
-   "thumb": "cf61c212_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1852423492695596"
-    }
-   }
-  },
-  {
    "id": "360fa388",
    "status": "scheduled",
    "kind": "image",
@@ -4433,15 +4372,75 @@
    "product_url": "https://www.vinzapstore.in/product/c7d1f309-c993-43a1-b328-9aef99b61ae5",
    "file": "3f2160fb.jpg",
    "thumb": "3f2160fb.jpg"
+  },
+  {
+   "id": "f210776c",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "Small Plastic Storage Rack Space Saving 2",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 150,
+    "was": 450,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "home decor ideas",
+     "trending shorts"
+    ],
+    "yt_title": "Small Plastic Storage Rack Space Saving 2 | Home Decor Ideas"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "Small Plastic Storage Rack Space Saving 2"
+   },
+   "caption": "Everyday finds for your home 🏠\n\nSmall Plastic Storage Rack Space Saving 2\n✔ Cash on Delivery available\n\nOnly ₹150 (was ₹450). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #homedecorideas #trendingshorts",
+   "title": "Small Plastic Storage Rack Space Saving 2 | Home Decor Ideas",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798909268.5820148,
+     "id": "1489172822869241",
+     "dry": false
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "ts": 1798909268.5820148,
+     "id": "1185560134184694",
+     "dry": false
+    }
+   },
+   "created": 1798909248.3870645,
+   "after": 0,
+   "handle": "dcc81b12-61fd-4b88-825c-a0e8b60c3a28",
+   "product_url": "https://www.vinzapstore.in/product/dcc81b12-61fd-4b88-825c-a0e8b60c3a28",
+   "file": "f210776c.mp4",
+   "thumb": "f210776c_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1220967753928296"
+    },
+    "facebook@Vijayendra-Singh": {
+     "ok": true,
+     "id": "4507108109604542"
+    }
+   }
   }
  ],
- "last_post": 1798907468.0033073,
+ "last_post": 1798909268.5820148,
  "log": [
-  "13:00:46 POSTED facebook@Vinzap-Finds 17d3d6aa: 1428352113685678_122129421513501659",
-  "13:31:12 READY ee8010d1 Powered Outdoor Hanging Lantern For Garden | Home Decor Ideas (auto-approved)",
-  "13:31:17 POSTED facebook@Vinzap-Finds ee8010d1: 1832617944680604",
-  "13:31:20 POSTED facebook@Vijayendra-Singh ee8010d1: 40999314183045663",
-  "13:31:27 STORY POSTED facebook@Vinzap-Finds ee8010d1",
   "13:31:34 STORY POSTED facebook@Vijayendra-Singh ee8010d1",
   "14:00:45 READY 2eebf446 Metallic Floral Gift Wrapping Paper Sheet (auto-approved)",
   "14:00:49 POSTED facebook@Vinzap-Finds 2eebf446: 1428352113685678_122129430843501659",
@@ -4636,13 +4635,18 @@
   "21:31:01 POSTED youtube 2c7baa54: YJi8H_qaSHY",
   "21:31:09 STORY POSTED facebook@Vinzap-Finds 2c7baa54",
   "22:01:07 READY 3f2160fb Travel Air Bed Mattress For Car Back Seat (auto-approved)",
-  "22:01:12 POSTED facebook@Vinzap-Finds 3f2160fb: 1428352113685678_122129927685501659"
+  "22:01:12 POSTED facebook@Vinzap-Finds 3f2160fb: 1428352113685678_122129927685501659",
+  "22:31:08 READY f210776c Small Plastic Storage Rack Space Saving 2 | Home Decor Ideas (auto-approved)",
+  "22:31:12 POSTED facebook@Vinzap-Finds f210776c: 1489172822869241",
+  "22:31:16 POSTED facebook@Vijayendra-Singh f210776c: 1185560134184694",
+  "22:31:25 STORY POSTED facebook@Vinzap-Finds f210776c",
+  "22:31:36 STORY POSTED facebook@Vijayendra-Singh f210776c"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798907468.0033073,
-  "facebook@Vijayendra-Singh": 1798903845.126155,
+  "facebook@Vinzap-Finds": 1798909268.5820148,
+  "facebook@Vijayendra-Singh": 1798909268.5820148,
   "youtube": 1798905653.2423532
  },
- "n": 1584
+ "n": 1585
 }
