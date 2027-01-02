@@ -1,61 +1,6 @@
 {
  "items": [
   {
-   "id": "98ab508c",
-   "status": "scheduled",
-   "kind": "reel",
-   "style": "sale",
-   "info": {
-    "fest": "general",
-    "headline": "Clothes Storage Organizer Space Saving",
-    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
-    "price": 252,
-    "was": 756,
-    "feats": [
-     "Cash on Delivery available"
-    ],
-    "label2": "SALE",
-    "cta": "Comment LINK to order",
-    "site": "www.vinzapstore.in",
-    "kw": [
-     "kitchen gadgets",
-     "kitchen organization"
-    ],
-    "yt_title": "Clothes Storage Organizer Space Saving | Kitchen Gadgets"
-   },
-   "spec": {
-    "theme": "product",
-    "hook": "Clothes Storage Organizer Space Saving"
-   },
-   "caption": "Everyday finds for your home 🏠\n\nClothes Storage Organizer Space Saving\n✔ Cash on Delivery available\n\nOnly ₹252 (was ₹756). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #kitchengadgets #storageideas #organizer #kitchenorganization",
-   "title": "Clothes Storage Organizer Space Saving | Kitchen Gadgets",
-   "platforms": [
-    "instagram",
-    "facebook",
-    "youtube"
-   ],
-   "posted": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "ts": 1798621262.7920406,
-     "id": "1147670448268010",
-     "dry": false
-    }
-   },
-   "created": 1798621247.9163985,
-   "after": 0,
-   "handle": "4d2d9183-3ed2-4824-85e8-d556a37a8bf5",
-   "product_url": "https://www.vinzapstore.in/product/4d2d9183-3ed2-4824-85e8-d556a37a8bf5",
-   "file": "98ab508c.mp4",
-   "thumb": "98ab508c_t.jpg",
-   "stories": {
-    "facebook@Vinzap-Finds": {
-     "ok": true,
-     "id": "1171098789024865"
-    }
-   }
-  },
-  {
    "id": "e45a73b4",
    "status": "posted",
    "kind": "image",
@@ -4433,14 +4378,71 @@
    "product_url": "https://www.vinzapstore.in/product/57727602-7727-43dc-94c9-59523bd97cc4",
    "file": "b417e67d.jpg",
    "thumb": "b417e67d.jpg"
+  },
+  {
+   "id": "2c7baa54",
+   "status": "scheduled",
+   "kind": "reel",
+   "style": "sale",
+   "info": {
+    "fest": "general",
+    "headline": "2 In 1 Ceiling Fan With Light For Bedroom",
+    "strip": "Home & Kitchen Sale  |  Home & Kitchen",
+    "price": 1604,
+    "was": 4812,
+    "feats": [
+     "Cash on Delivery available"
+    ],
+    "label2": "SALE",
+    "cta": "Comment LINK to order",
+    "site": "www.vinzapstore.in",
+    "kw": [
+     "trending shorts",
+     "kitchen hacks"
+    ],
+    "yt_title": "2 In 1 Ceiling Fan With Light For Bedroom | Trending Shorts"
+   },
+   "spec": {
+    "theme": "product",
+    "hook": "2 In 1 Ceiling Fan With Light For Bedroom"
+   },
+   "caption": "Everyday finds for your home 🏠\n\n2 In 1 Ceiling Fan With Light For Bedroom\n✔ Cash on Delivery available\n\nOnly ₹1604 (was ₹4812). Comment LINK and we will send it, or order at vinzapstore.in (link in bio).\n\n#kitchenessentials #homekitchen #vinzapstore #trendingshorts #kitchenhacks",
+   "title": "2 In 1 Ceiling Fan With Light For Bedroom | Trending Shorts",
+   "platforms": [
+    "instagram",
+    "facebook",
+    "youtube"
+   ],
+   "posted": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "ts": 1798905653.2423532,
+     "id": "30300568819537929",
+     "dry": false
+    },
+    "youtube": {
+     "ok": true,
+     "ts": 1798905653.2423532,
+     "id": "YJi8H_qaSHY",
+     "dry": false
+    }
+   },
+   "created": 1798905638.5377975,
+   "after": 0,
+   "handle": "3e34088e-ae93-4e8f-a957-cf9195d084fc",
+   "product_url": "https://www.vinzapstore.in/product/3e34088e-ae93-4e8f-a957-cf9195d084fc",
+   "file": "2c7baa54.mp4",
+   "thumb": "2c7baa54_t.jpg",
+   "stories": {
+    "facebook@Vinzap-Finds": {
+     "ok": true,
+     "id": "1804503320639759"
+    }
+   }
   }
  ],
- "last_post": 1798903845.126155,
+ "last_post": 1798905653.2423532,
  "log": [
-  "12:00:46 POSTED facebook@Vijayendra-Singh 5498ee14: 1317760538089559_122146896771480728",
-  "12:31:08 READY 19113bef Mobile Pouch Secure Clear Touchscreen Cover | Home Essentials (auto-approved)",
-  "12:31:14 POSTED facebook@Vinzap-Finds 19113bef: 2384022448999065",
-  "12:31:23 POSTED youtube 19113bef: Baye8BD4gPM",
   "12:31:29 STORY POSTED facebook@Vinzap-Finds 19113bef",
   "13:00:42 READY 17d3d6aa Mix Design Hard Shell Charging Cable (auto-approved)",
   "13:00:46 POSTED facebook@Vinzap-Finds 17d3d6aa: 1428352113685678_122129421513501659",
@@ -4636,13 +4638,17 @@
   "20:31:34 STORY POSTED facebook@Vinzap-Finds f0ee61b9",
   "21:00:45 READY b417e67d Storage Bag 45X30Cm Travel Organizer (auto-approved)",
   "21:00:48 POSTED facebook@Vinzap-Finds b417e67d: 1428352113685678_122129919873501659",
-  "21:00:52 POSTED facebook@Vijayendra-Singh b417e67d: 1317760538089559_122147609799480728"
+  "21:00:52 POSTED facebook@Vijayendra-Singh b417e67d: 1317760538089559_122147609799480728",
+  "21:30:53 READY 2c7baa54 2 In 1 Ceiling Fan With Light For Bedroom | Trending Shorts (auto-approved)",
+  "21:30:56 POSTED facebook@Vinzap-Finds 2c7baa54: 30300568819537929",
+  "21:31:01 POSTED youtube 2c7baa54: YJi8H_qaSHY",
+  "21:31:09 STORY POSTED facebook@Vinzap-Finds 2c7baa54"
  ],
  "last": {
   "instagram@Vinzap-Finds": 1794589262.6487906,
-  "facebook@Vinzap-Finds": 1798903845.126155,
+  "facebook@Vinzap-Finds": 1798905653.2423532,
   "facebook@Vijayendra-Singh": 1798903845.126155,
-  "youtube": 1798894536.4950967
+  "youtube": 1798905653.2423532
  },
- "n": 1582
+ "n": 1583
 }
